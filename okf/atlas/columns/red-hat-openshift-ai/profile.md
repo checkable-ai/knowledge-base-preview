@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id red-hat-openshift-ai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Red Hat's self-managed platform for building, serving and running models and agents on OpenShift, covering OpenShift AI 3.5 (with 3.4 release notes), Red Hat AI Inference, OGX (formerly Llama Stack) and the Connectivity Link MCP gateway.

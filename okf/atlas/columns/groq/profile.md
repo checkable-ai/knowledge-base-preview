@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id groq"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 GroqCloud is a hosted inference API on Groq's LPU hardware. This research covers the GroqCloud API, console, built-in tools and Remote MCP.

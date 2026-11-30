@@ -15,21 +15,26 @@ sources:
     resource: "https://a2a-protocol.org/latest/specification/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "a2a-02"
     resource: "https://a2a-protocol.org/latest/topics/enterprise-ready/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "a2a-03"
     resource: "https://a2a-protocol.org/latest/topics/agent-discovery/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "a2a-04"
     resource: "https://a2a-protocol.org/latest/topics/life-of-a-task/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Agent2Agent (A2A) Protocol cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id microsoft-power-platform"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft low-code suite covering Copilot in Power Apps and Power Automate, plus Power Platform admin and governance controls (environments, data policies, managed environments). Copilot Studio and Dynamics agents are researched separately.

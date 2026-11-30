@@ -15,113 +15,141 @@ sources:
     resource: "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-agent-studio-key-features.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-03"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/use-ai-studios/topics/ml-guardrails.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-04"
     resource: "https://www.cloudera.com/blog/business/eliminating-the-enterprise-ai-governance-bottleneck-with-cloudera-agent-studio-3-0.html"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-05"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/use-ai-studios/topics/ml-shared-responsibility-model.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-06"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/use-ai-studios/topics/ml-auditing-agent-studio.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-07"
     resource: "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-mcp-integration-guide.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-08"
     resource: "https://docs.cloudera.com/machine-learning/cloud/ai-inference/topics/ml-caii-caii-concepts.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-09"
     resource: "https://docs.cloudera.com/machine-learning/cloud/ai-inference/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-10"
     resource: "https://docs.cloudera.com/machine-learning/cloud/using-cloudera-ai-registry/topics/ml-using-model-registry.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-11"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/models/topics/ml-governance-using-atlas.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-12"
     resource: "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-agent-studio-security-recommendations.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-13"
     resource: "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-deploy-workflow-model-endpoint.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-14"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/use-ai-studios/topics/ml-resource-management-audit-logs.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-16"
     resource: "https://docs.cloudera.com/machine-learning/cloud/ai-inference/topics/ml-caii-manage-model-endpoint-permissions-ui.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-18"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/site-administration/topics/ml-monitoring-user-events.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-19"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/ai-inference/topics/ml-caii-key-features.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-22"
     resource: "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-agent-studio-key-components.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-23"
     resource: "https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.5/release-summaries/topics/announcement-202606-155-sp3.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-24"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/site-administration/topics/ml-quotas.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-25"
     resource: "https://docs.cloudera.com/machine-learning/cloud/runtimes-release-notes/topics/ml-runtimes-whats-new-2026-04-1.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-26"
     resource: "https://docs.cloudera.com/machine-learning/cloud/release-notes/topics/ml-whats-new-2026-05-1.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-27"
     resource: "https://docs.cloudera.com/machine-learning/cloud/ai-studios-release-notes/topics/ml-ai-studios-relnotes-agent-studios-latest.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-28"
     resource: "https://docs.cloudera.com/cdp-public-cloud/cloud/release-summaries/topics/announcement-202602.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-r18-01"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/use-ai-studios/topics/ml-shared-responsibility-model.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-r18-02"
     resource: "https://docs.cloudera.com/machine-learning/cloud/use-ai-studios/topics/ml-agent-studio-security-recommendations.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudera-ai-r18-03"
     resource: "https://trust.cloudera.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-2e968d1bbd0b"
     resource: "https://docs.cloudera.com/machine-learning/1.5.5/use-ai-studios/topics/ml-shared-responsibility-model.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Cloudera AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,81 +15,101 @@ sources:
     resource: "https://docs.newrelic.com/docs/service-architecture-intelligence/teams/team-ownership/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2021f9f3e213"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/explore-ai-data/view-ai-responses/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b42d1c0ed1e6"
     resource: "https://docs.newrelic.com/docs/security/security-privacy/compliance/regulatory-audits-new-relic-services"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-02"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/explore-ai-data/view-ai-agents/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-03"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/drop-sensitive-data/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-04"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/view-ai-data/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-05"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/explore-ai-data/view-model-data/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-06"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/customize-agent-ai-monitoring/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-08"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/opentelemetry-ai-monitoring/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-09"
     resource: "https://docs.newrelic.com/docs/ebpf/ai-monitoring/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-10"
     resource: "https://docs.newrelic.com/docs/alerts/create-alert/set-thresholds/anomaly-detection/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-11"
     resource: "https://docs.newrelic.com/docs/data-apis/manage-data/manage-data-retention/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-12"
     resource: "https://newrelic.com/press-release/20251104-0"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-13"
     resource: "https://newrelic.com/blog/ai/beyond-the-black-box-next-gen-agentic-ai-monitoring"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-14"
     resource: "https://newrelic.com/blog/news/introducing-ai-evaluation"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-r18-01"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/intro-to-ai-monitoring/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-r18-02"
     resource: "https://docs.newrelic.com/docs/ai-monitoring/drop-sensitive-data/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-r18-03"
     resource: "https://docs.newrelic.com/docs/security/security-privacy/compliance/certificates-standards-regulations/soc2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "new-relic-ai-monitoring-r18-04"
     resource: "https://docs.newrelic.com/docs/security/security-privacy/compliance/regulatory-audits-new-relic-services.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the New Relic AI Monitoring cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

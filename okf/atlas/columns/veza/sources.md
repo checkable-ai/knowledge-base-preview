@@ -15,133 +15,171 @@ sources:
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/ai-agent-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-f1b616d4b35d"
+    resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/security-faq.md"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "veza-04"
     resource: "https://veza.com/blog/veza-servicenow-the-enterprise-agent-identity-control-plane/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-05"
     resource: "https://veza.com/product/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-08"
     resource: "https://veza.com/company/trust-and-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-10"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/ai-agent-security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-11"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/ai-agent-security/mcp-security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-12"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/ai-agent-security/agentic-ai-architecture.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-13"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/access-agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-14"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/nhi.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-15"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/nhi/nhi-secrets.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-17"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/access-request/approve-access.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-18"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/access-request/manage-policies.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-19"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/access-reviews.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-20"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/insights/risks/manage-risk-exceptions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-21"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/insights/rules-and-alerts.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-22"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/activity-monitoring/activity-monitoring-overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-23"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/administration/administration/audit-log.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-24"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/administration/administration/supported-regions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-25"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-27"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/lifecycle-management/policies-workflows.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-29"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/litellm.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-30"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/anthropic.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-31"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/ai-agent-security/supported-entities.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-33"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/nhi/nhi-disable-accounts.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-36"
     resource: "https://docs.veza.com/4yItIzMvkpAvMVFAamTf/features/insights/remediation-log.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c1-4"
     resource: "https://veza.com/product/access-authz/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c4-1"
     resource: "https://veza.com/product/ai-agent-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c6-11"
     resource: "https://veza.com/product/access-authz/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c6-7"
     resource: "https://veza.com/blog/using-veza-ai-agent-security-to-discover-and-manage-shadow-ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c7-1"
     resource: "https://veza.com/product/access-authz/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c7-2"
     resource: "https://veza.com/product/access-intelligence/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "veza-od-c7-8"
     resource: "https://veza.com/blog/ai-agents-privileged-workforce-ispm/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Veza cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -153,6 +191,14 @@ Every source the Veza cells cite, with its tier from the knowledge base's source
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c1-2](c1-2.md)
+
+### confirm-f1b616d4b35d
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.veza.com/4yItIzMvkpAvMVFAamTf/security-faq.md
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-13](c6-13.md)
 
 ### veza-04
 

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id together-ai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Inference and compute cloud for open models. This research covers serverless, batch and dedicated inference, fine-tuning, the code sandbox and code interpreter, evaluations, and organisation, project, SSO and privacy controls.

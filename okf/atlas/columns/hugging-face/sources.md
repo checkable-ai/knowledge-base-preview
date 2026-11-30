@@ -15,157 +15,196 @@ sources:
     resource: "https://huggingface.co/docs/hub/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-03"
     resource: "https://huggingface.co/docs/hub/security-tokens"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-04"
     resource: "https://huggingface.co/docs/hub/security-resource-groups"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-05"
     resource: "https://huggingface.co/docs/hub/security-malware"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-06"
     resource: "https://huggingface.co/docs/hub/security-pickle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-07"
     resource: "https://huggingface.co/docs/hub/security-secrets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-08"
     resource: "https://huggingface.co/docs/hub/security-protectai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-09"
     resource: "https://huggingface.co/docs/hub/security-jfrog"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-10"
     resource: "https://huggingface.co/docs/hub/enterprise-tokens-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-11"
     resource: "https://huggingface.co/docs/hub/oauth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-12"
     resource: "https://huggingface.co/docs/hub/storage-regions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-13"
     resource: "https://huggingface.co/docs/hub/enterprise-hub-network-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-15"
     resource: "https://huggingface.co/docs/hub/audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-16"
     resource: "https://huggingface.co/docs/hub/enterprise-service-accounts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-17"
     resource: "https://huggingface.co/docs/hub/models-gated"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-18"
     resource: "https://huggingface.co/docs/hub/model-cards"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-19"
     resource: "https://huggingface.co/docs/inference-providers/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-20"
     resource: "https://huggingface.co/docs/inference-providers/pricing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-21"
     resource: "https://huggingface.co/docs/inference-endpoints/guides/foundations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-22"
     resource: "https://huggingface.co/docs/hub/spaces-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-23"
     resource: "https://huggingface.co/docs/inference-endpoints/guides/configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-24"
     resource: "https://huggingface.co/docs/inference-endpoints/guides/analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-25"
     resource: "https://huggingface.co/docs/inference-endpoints/guides/logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-27"
     resource: "https://huggingface.co/docs/hub/enterprise-scim"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-28"
     resource: "https://huggingface.co/docs/hub/security-gpg"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-29"
     resource: "https://huggingface.co/docs/hub/agents-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-30"
     resource: "https://huggingface.co/docs/hub/agents-sdk"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-31"
     resource: "https://huggingface.co/docs/hub/jobs-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-32"
     resource: "https://huggingface.co/docs/hub/enterprise-hub-advanced-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-33"
     resource: "https://huggingface.co/docs/hub/enterprise-gating-group-collections"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-34"
     resource: "https://huggingface.co/docs/hub/enterprise-hub-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-35"
     resource: "https://huggingface.co/docs/hub/repositories-pull-requests-discussions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-36"
     resource: "https://huggingface.co/docs/huggingface_hub/en/concepts/sandbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-37"
     resource: "https://huggingface.co/privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-38"
     resource: "https://huggingface.co/docs/hub/agents-skills"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-r18-01"
     resource: "https://huggingface.co/docs/huggingface_hub/en/concepts/sandbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-r18-02"
     resource: "https://huggingface.co/docs/hub/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hugging-face-r18-03"
     resource: "https://huggingface.co/docs/hub/storage-regions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Hugging Face Hub and Enterprise Hub cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

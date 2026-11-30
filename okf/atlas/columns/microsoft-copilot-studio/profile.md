@@ -14,9 +14,16 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id microsoft-copilot-studio"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft's low-code agent builder in Power Platform (formerly Power Virtual Agents), covering Copilot Studio agents on the standard, GitHub Copilot and Copilot chat harnesses, agent flows and Power Automate, with the Entra Agent ID and Microsoft Defender integrations the Copilot Studio docs point to.

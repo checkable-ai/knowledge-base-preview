@@ -15,137 +15,171 @@ sources:
     resource: "https://vercel.com/docs/ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-02"
     resource: "https://vercel.com/ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-04"
     resource: "https://vercel.com/docs/ai-gateway/security-and-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-05"
     resource: "https://vercel.com/docs/ai-gateway/authentication-and-byok"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-07"
     resource: "https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-08"
     resource: "https://vercel.com/docs/ai-gateway/authentication-and-byok/oidc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-09"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-10"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend/logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-11"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend/budgets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-12"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend/custom-reporting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-13"
     resource: "https://vercel.com/docs/ai-gateway/models-and-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-14"
     resource: "https://vercel.com/docs/ai-gateway/models-and-providers/model-fallbacks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-15"
     resource: "https://vercel.com/docs/ai-gateway/models-and-providers/provider-filtering-and-ordering"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-16"
     resource: "https://vercel.com/docs/ai-gateway/rate-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-17"
     resource: "https://vercel.com/docs/ai-gateway/pricing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-18"
     resource: "https://vercel.com/docs/ai-gateway/coding-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-19"
     resource: "https://vercel.com/docs/ai-gateway/inputs-and-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-20"
     resource: "https://vercel.com/docs/ai-gateway/faq"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-22"
     resource: "https://vercel.com/docs/ai-gateway/security-and-compliance/zdr"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-23"
     resource: "https://vercel.com/docs/ai-gateway/security-and-compliance/provider-allowlist"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-24"
     resource: "https://vercel.com/docs/ai-gateway/security-and-compliance/model-allowlist"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-25"
     resource: "https://vercel.com/docs/ai-gateway/security-and-compliance/disallow-prompt-training"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-26"
     resource: "https://vercel.com/docs/ai-gateway/models-and-providers/routing-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-27"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend/trace-drains"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-28"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-29"
     resource: "https://vercel.com/docs/security/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-30"
     resource: "https://vercel.com/docs/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-31"
     resource: "https://vercel.com/docs/audit-log"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-32"
     resource: "https://vercel.com/docs/ai-gateway/models-and-providers/provider-options"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-34"
     resource: "https://vercel.com/docs/ai-gateway/security-and-compliance/regional-inference"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-35"
     resource: "https://vercel.com/docs/saml"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-36"
     resource: "https://vercel.com/docs/ai-gateway/models-and-providers/virtual-models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-ai-gateway-37"
     resource: "https://vercel.com/docs/ai-gateway/observability-and-spend/usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Vercel AI Gateway cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

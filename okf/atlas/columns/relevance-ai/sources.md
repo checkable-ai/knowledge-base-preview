@@ -15,105 +15,131 @@ sources:
     resource: "https://relevanceai.com/docs/admin/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-02"
     resource: "https://relevanceai.com/docs/build/agents/build-your-agent/tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-03"
     resource: "https://relevanceai.com/docs/build/workforces/workforce-features/approvals-and-escalations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-04"
     resource: "https://relevanceai.com/docs/enterprise/integration-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-06"
     resource: "https://relevanceai.com/docs/enterprise/streaming-events"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-07"
     resource: "https://relevanceai.com/docs/enterprise/user-level-authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-08"
     resource: "https://relevanceai.com/docs/enterprise/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-09"
     resource: "https://relevanceai.com/docs/build/agents/build-your-agent/version-history"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-11"
     resource: "https://relevanceai.com/docs/build/agents/evals/running-evaluations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-12"
     resource: "https://relevanceai.com/docs/build/agents/evals/monitor"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-13"
     resource: "https://relevanceai.com/docs/build/agents/build-your-agent/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-14"
     resource: "https://relevanceai.com/docs/enterprise/data-retention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-15"
     resource: "https://relevanceai.com/docs/build/agents/build-your-agent/agent-settings/language-model"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-16"
     resource: "https://relevanceai.com/docs/enterprise/analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-17"
     resource: "https://relevanceai.com/docs/admin/project-management/usage-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-19"
     resource: "https://relevanceai.com/docs/build/tools/tool-steps/python-code/code-python"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-20"
     resource: "https://relevanceai.com/docs/build/workforces/workforce-features/agent-to-agent-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-21"
     resource: "https://relevanceai.com/docs/get-started/marketplace/relevance-builders/submit-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-22"
     resource: "https://relevanceai.com/docs/admin/project-management/ids"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-23"
     resource: "https://relevanceai.com/docs/enterprise/org-project-level-api-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-24"
     resource: "https://relevanceai.com/docs/build/invent/invent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-r18-01"
     resource: "https://relevanceai.com/docs/build/tools/tool-steps/python-code/code-python"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-r18-02"
     resource: "https://relevanceai.com/docs/build/agents/give-your-agent-tasks/task-queue.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-r18-03"
     resource: "https://relevanceai.com/docs/enterprise/integration-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "relevance-ai-r18-04"
     resource: "https://relevanceai.com/docs/admin/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Relevance AI (AI Workforce and Invent) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

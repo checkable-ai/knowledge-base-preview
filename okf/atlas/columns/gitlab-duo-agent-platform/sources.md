@@ -15,113 +15,141 @@ sources:
     resource: "https://docs.gitlab.com/user/duo_agent_platform/ai_catalog/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-02"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/composite_identity/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-03"
     resource: "https://docs.gitlab.com/user/ai-governance/tool-governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-04"
     resource: "https://docs.gitlab.com/user/ai-governance/ai-audit-events/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-05"
     resource: "https://docs.gitlab.com/user/ai-governance/governance-dashboard/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-06"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/security_threats/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-07"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/sessions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-08"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/ai_catalog/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-09"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/flows/execution/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-10"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/model_selection/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-11"
     resource: "https://docs.gitlab.com/user/gitlab_duo/data_usage/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-12"
     resource: "https://docs.gitlab.com/administration/gitlab_duo_self_hosted/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-13"
     resource: "https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/ai_catalog_mcp_servers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-15"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/turn_on_off/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-16"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/agents/external/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-17"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/flows/custom/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-18"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/environment_sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-19"
     resource: "https://docs.gitlab.com/subscriptions/gitlab_credits_dashboard/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-20"
     resource: "https://docs.gitlab.com/user/analytics/dap_impact_dashboard/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-21"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/agents/custom/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-22"
     resource: "https://docs.gitlab.com/user/compliance/audit_event_streaming/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-r18-01"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/environment_sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-r18-02"
     resource: "https://docs.gitlab.com/editor_extensions/local_sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-r18-03"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/sessions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-r18-04"
     resource: "https://docs.gitlab.com/user/duo_agent_platform/turn_on_off"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-r18-07"
     resource: "https://trust.gitlab.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gitlab-duo-agent-platform-r18-08"
     resource: "https://about.gitlab.com/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the GitLab Duo Agent Platform cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

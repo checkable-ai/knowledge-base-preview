@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id amazon-connect"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 AWS's contact centre service, previously named Amazon Connect, covering Connect Customer AI agents for agentic self-service and agentic assistance, AI prompts and guardrails, MCP tools, A2A collaboration and Agentic CX designer. Documentation checked 2026-10-18, deployment untested.

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id firecrawl"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Firecrawl's web search, scrape, crawl, map, Agent and Interact API with its hosted and open source MCP server, the self-hostable AGPL repository, and the Enterprise security controls (zero data retention, key and IP restrictions, Threat Protection and SIEM audit logging).
@@ -27,16 +29,16 @@ Column group: Agent web access. Facts are agent-run. Cells listed as eligible ar
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 2 |
-| escalated | 9 |
-| not-covered | 25 |
+| covered | 3 |
+| escalated | 8 |
+| not-covered | 26 |
 | out-of-scope | 2 |
-| partial | 8 |
+| partial | 7 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 9 |
-| verified | 37 |
+| contested | 8 |
+| verified | 38 |
 
 ## Products
 
@@ -62,9 +64,9 @@ Column group: Agent web access. Facts are agent-run. Cells listed as eligible ar
 | [Agent Orchestration](c2-1.md) | Runtime | partial | verified | yes |
 | [Inference](c2-2.md) | Runtime | partial | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | partial | verified | yes |
-| [Agent In-Session Memory](c2-4.md) | Runtime | partial | verified | yes |
+| [Agent In-Session Memory](c2-4.md) | Runtime | covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | escalated | contested | no |
-| [Agent Persistent Memory](c2-6.md) | Runtime | escalated | contested | no |
+| [Agent Persistent Memory](c2-6.md) | Runtime | not-covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | partial | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | escalated | contested | no |

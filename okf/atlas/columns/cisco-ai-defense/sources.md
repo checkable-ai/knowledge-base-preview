@@ -15,173 +15,216 @@ sources:
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105473.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-04"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105495.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-05"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105487.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-06"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105486.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-07"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105476.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-08"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/169233.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-09"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/168859.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-10"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/168860.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-11"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/140209.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-12"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/171092.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-13"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/169322.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-14"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97395.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-15"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/170179.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-16"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/168305.dita"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "cisco-ai-defense-17"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/172843.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-18"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/171020.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-19"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97376.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-20"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/171169.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-21"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97361.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-22"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/170600.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-23"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/171224.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-24"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/169818.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-25"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97364.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-26"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97375.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-27"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97372.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-28"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/171190.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-29"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/171171.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-30"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105470.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-31"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/161349.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-32"
     resource: "https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-astrix-security"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-33"
     resource: "https://blogs.cisco.com/ai/introducing-cisco-ai-defense-explorer"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-35"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/170183.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-r18-01"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105487.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-r18-02"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/105495.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-r18-03"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/168860.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-r18-04"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/172843.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-r18-05"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/97372.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cisco-ai-defense-r18-06"
     resource: "https://securitydocs.cisco.com/docs/ai-def/user/160640.dita"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-23a4cf8355e8"
     resource: "https://www.cisco.com/c/en/us/customer-success/video/demo/cisco-ai-defense-mcp-runtime.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b26fa756fd52"
     resource: "https://www.cisco.com/site/us/en/products/security/secure-access/ai-access/index.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b35f3fb9bc76"
     resource: "https://blogs.cisco.com/ai/know-your-ai-stack-introducing-ai-bom-in-cisco-ai-defense"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f845f3f2071a"
     resource: "https://www.cisco.com/c/en/us/products/collateral/security/ai-defense/ai-defense-ds.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Cisco AI Defense cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,213 +15,271 @@ sources:
     resource: "https://docs.openclaw.ai/clawhub/security-audits.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-0cc105ed49c1"
     resource: "https://docs-enterprise.openclaw.org/reference/agents/"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-14c03bd3e8b5"
     resource: "https://docs.openclaw.ai/gateway/security/tool-permissions.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2ad27f91521b"
     resource: "https://docs.openclaw.ai/gateway/sandboxing"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2d0619a839a7"
     resource: "https://docs.openclaw.ai/plugins/reference/policy"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-3bf1d02a9505"
     resource: "https://docs-enterprise.openclaw.org/guides/topics/agent/"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-60de81d42cb5"
     resource: "https://docs.openclaw.ai/tools/lobster"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-74b3f7000d39"
     resource: "https://docs.openclaw.ai/cli/mcp/transports"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8c087ce56142"
     resource: "https://docs.openclaw.ai/gateway/health"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a33e7bf926eb"
     resource: "https://docs.openclaw.ai/concepts/models"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ab9a4e23f05c"
     resource: "https://docs.openclaw.ai/cli/policy.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b4cfc4a2447b"
     resource: "https://docs.openclaw.ai/clawhub/security-audits"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-bb76d16c68a5"
     resource: "https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-cb554c0431bd"
+    resource: "https://docs.openclaw.ai/clawhub/publishing.md"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ee34fb40b7ef"
     resource: "https://docs.openclaw.ai/providers/clawrouter"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "openclaw-01"
     resource: "https://docs.openclaw.ai/gateway/security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-02"
     resource: "https://docs.openclaw.ai/gateway/security/trust-model.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-03"
     resource: "https://docs.openclaw.ai/gateway/security/tool-permissions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-04"
     resource: "https://docs.openclaw.ai/gateway/security/prompt-injection.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-05"
     resource: "https://docs.openclaw.ai/gateway/sandboxing.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-07"
     resource: "https://docs.openclaw.ai/gateway/permission-modes.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-08"
     resource: "https://docs.openclaw.ai/gateway/operator-scopes.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-09"
     resource: "https://docs.openclaw.ai/gateway/audit.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-10"
     resource: "https://docs.openclaw.ai/cli/approvals.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-11"
     resource: "https://docs.openclaw.ai/clawhub/security-audits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-13"
     resource: "https://docs.openclaw.ai/cli/plugins/install.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-14"
     resource: "https://docs.openclaw.ai/cli/policy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-15"
     resource: "https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-16"
     resource: "https://docs.openclaw.ai/concepts/memory-provenance.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-17"
     resource: "https://docs.openclaw.ai/channels/a2a.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-18"
     resource: "https://docs.openclaw.ai/concepts/multi-agent.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-19"
     resource: "https://docs.openclaw.ai/gateway/cloud-workers/security-model.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-20"
     resource: "https://docs.openclaw.ai/gateway/security/operator-incident-response.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-21"
     resource: "https://github.com/openclaw/openclaw/security/advisories"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-22"
     resource: "https://github.com/openclaw/openclaw/security/policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-23"
     resource: "https://docs.openclaw.ai/security/formal-verification.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-24"
     resource: "https://docs.openclaw.ai/gateway/opentelemetry/privacy-and-trace-context.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-25"
     resource: "https://docs.openclaw.ai/concepts/usage-tracking.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-26"
     resource: "https://docs.openclaw.ai/gateway/security/dependency-locking.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-28"
     resource: "https://docs.openclaw.ai/cli/skills.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-29"
     resource: "https://docs.openclaw.ai/gateway/security/browser-control.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-30"
     resource: "https://docs.openclaw.ai/gateway/config-agents/sessions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-31"
     resource: "https://docs.openclaw.ai/gateway/security/secrets-and-storage.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-32"
     resource: "https://docs.openclaw.ai/cli/gateway/query.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-33"
     resource: "https://docs.openclaw.ai/cli/agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-34"
     resource: "https://docs.openclaw.ai/gateway/config-observability.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-35"
     resource: "https://docs.openclaw.ai/concepts/memory.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-36"
     resource: "https://docs.openclaw.ai/clawhub/how-it-works.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-37"
     resource: "https://docs.openclaw.ai/ci/scheduled-workflows.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-38"
     resource: "https://docs.openclaw.ai/cli/update/how-updates-run.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-39"
     resource: "https://docs.openclaw.ai/cli/mcp/registry.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-41"
     resource: "https://github.com/openclaw/openclaw"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openclaw-42"
     resource: "https://openclaw.ai/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OpenClaw cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -329,6 +387,14 @@ Every source the OpenClaw cells cite, with its tier from the knowledge base's so
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c4-2](c4-2.md)
+
+### confirm-cb554c0431bd
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.openclaw.ai/clawhub/publishing.md
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-2](c6-2.md)
 
 ### confirm-ee34fb40b7ef
 

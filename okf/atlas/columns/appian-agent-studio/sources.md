@@ -15,121 +15,151 @@ sources:
     resource: "https://docs.appian.com/suite/help/26.9/agent-studio.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-02"
     resource: "https://docs.appian.com/suite/help/26.9/about-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-03"
     resource: "https://docs.appian.com/suite/help/26.9/ai-agent-reference.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-04"
     resource: "https://docs.appian.com/suite/help/26.9/create-and-configure-ai-agent.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-05"
     resource: "https://docs.appian.com/suite/help/26.9/auditing-ai-agent-usage.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-06"
     resource: "https://docs.appian.com/suite/help/26.9/Logging.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-07"
     resource: "https://docs.appian.com/suite/help/26.9/ai-guardrails.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-08"
     resource: "https://docs.appian.com/suite/help/26.9/monitor-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-09"
     resource: "https://docs.appian.com/suite/help/26.9/evaluate-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-10"
     resource: "https://docs.appian.com/suite/help/26.9/mcp-tools-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-11"
     resource: "https://docs.appian.com/suite/help/26.9/appian-mcp-server.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-12"
     resource: "https://docs.appian.com/suite/help/26.9/make-available-mcp-tools.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-13"
     resource: "https://docs.appian.com/suite/help/26.9/enable-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-14"
     resource: "https://docs.appian.com/suite/help/26.9/admin-ai-services.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-15"
     resource: "https://docs.appian.com/suite/help/26.9/ai-services.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-16"
     resource: "https://docs.appian.com/suite/help/26.9/security-compliance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-17"
     resource: "https://docs.appian.com/suite/help/26.9/deploy-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-18"
     resource: "https://docs.appian.com/suite/help/26.9/conversation-persistence-chat-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-19"
     resource: "https://docs.appian.com/suite/help/26.9/troubleshooting-agent-studio.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-20"
     resource: "https://docs.appian.com/suite/help/26.9/agent-studio-best-practices.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-21"
     resource: "https://docs.appian.com/suite/help/26.9/direct-deployment.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-22"
     resource: "https://docs.appian.com/suite/help/26.9/object-security.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-23"
     resource: "https://docs.appian.com/suite/help/26.9/Execute_AI_Agent_Smart_Service.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-24"
     resource: "https://docs.appian.com/suite/help/26.9/agent-chat-component.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-25"
     resource: "https://docs.appian.com/suite/help/26.9/Appian_Release_Notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-26"
     resource: "https://docs.appian.com/suite/help/26.6/Appian_Release_Notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-27"
     resource: "https://docs.appian.com/suite/help/26.3/Appian_Release_Notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "appian-agent-studio-28"
     resource: "https://docs.appian.com/suite/help/25.4/Appian_Release_Notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "confirm-319256d3eb74"
     resource: "https://docs.appian.com/suite/help/26.9/security-compliance.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Appian Agent Studio cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

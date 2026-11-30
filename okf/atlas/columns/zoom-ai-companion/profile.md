@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id zoom-ai-companion"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Zoom's AI assistant (now documented as ZoomMate), covering the Custom AI Companion add-on with AI Studio custom agents, the Zoom MCP server and client, admin controls over meeting data and Marketplace controls over third-party AI apps.

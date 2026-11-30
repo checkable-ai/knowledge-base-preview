@@ -15,121 +15,151 @@ sources:
     resource: "https://docs.fireworks.ai/guides/security_compliance/data_security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-02"
     resource: "https://docs.fireworks.ai/accounts/zero-data-retention.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-03"
     resource: "https://docs.fireworks.ai/accounts/data-residency.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-04"
     resource: "https://docs.fireworks.ai/guides/security_compliance/audit_logs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-05"
     resource: "https://docs.fireworks.ai/accounts/model-access-policy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-07"
     resource: "https://docs.fireworks.ai/accounts/users.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-08"
     resource: "https://docs.fireworks.ai/accounts/service-accounts.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-10"
     resource: "https://docs.fireworks.ai/nexus/usage-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-11"
     resource: "https://docs.fireworks.ai/nexus/firerouter.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-12"
     resource: "https://docs.fireworks.ai/nexus/fireconnect.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-13"
     resource: "https://docs.fireworks.ai/guides/response-api.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-14"
     resource: "https://docs.fireworks.ai/accounts/sso.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-15"
     resource: "https://docs.fireworks.ai/api-reference/create-api-key.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-16"
     resource: "https://docs.fireworks.ai/api-reference/create-secret.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-17"
     resource: "https://docs.fireworks.ai/deployments/exporting-metrics.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-18"
     resource: "https://docs.fireworks.ai/accounts/exporting-usage-and-costs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-19"
     resource: "https://docs.fireworks.ai/guides/ondemand-deployments.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-20"
     resource: "https://docs.fireworks.ai/serverless/rate-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-22"
     resource: "https://docs.fireworks.ai/deployments/routers.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-24"
     resource: "https://docs.fireworks.ai/nexus/provider-keys.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-25"
     resource: "https://docs.fireworks.ai/fine-tuning/evaluating-fine-tuned-models.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-26"
     resource: "https://docs.fireworks.ai/nexus/metrics.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-28"
     resource: "https://docs.fireworks.ai/guides/security_compliance/data_handling.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-29"
     resource: "https://docs.fireworks.ai/deployments/deployment-tags.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-31"
     resource: "https://docs.fireworks.ai/llms.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-r18-01"
     resource: "https://docs.fireworks.ai/nexus/usage-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-r18-02"
     resource: "https://docs.fireworks.ai/accounts/model-access-policy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-r18-03"
     resource: "https://docs.fireworks.ai/api-reference/delete-api-key.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "fireworks-ai-r18-04"
     resource: "https://docs.fireworks.ai/guides/security_compliance/data_security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Fireworks AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

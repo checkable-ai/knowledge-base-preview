@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id datadog"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Datadog's AI observability and security stack, covering LLM Observability (now labelled Agent Observability in the docs), AI Agent Monitoring, Agent Console, AI Guard, Sensitive Data Scanner, Cloud SIEM (detections, content packs and workflow response for AI workloads) and the Bits AI security features (Bits Security Analyst and Bits Remediation guardrails).
@@ -27,9 +29,9 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 7 |
-| not-covered | 24 |
-| out-of-scope | 14 |
+| covered | 8 |
+| not-covered | 25 |
+| out-of-scope | 12 |
 | partial | 1 |
 
 | Verification state | Cells |
@@ -61,7 +63,7 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
 | [Agent Provisioning](c1-4.md) | Authorisation | out-of-scope | verified | yes |
 | [Agent Orchestration](c2-1.md) | Runtime | not-covered | verified | yes |
-| [Inference](c2-2.md) | Runtime | out-of-scope | verified | yes |
+| [Inference](c2-2.md) | Runtime | not-covered | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | out-of-scope | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | out-of-scope | verified | yes |
 | [Harness](c2-5.md) | Runtime | out-of-scope | verified | yes |
@@ -81,11 +83,11 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | out-of-scope | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | not-covered | verified | yes |
-| [Third-Party Tool Assurance](c7-6.md) | Agentic MLSecOps | out-of-scope | verified | yes |
+| [Third-Party Tool Assurance](c7-6.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Data & Feature Stores](c7-8.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [AI Discovery](c7-9.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | not-covered | verified | yes |
-| [Asset Registries & Inventory](c6-1.md) | Governance | not-covered | verified | yes |
+| [Asset Registries & Inventory](c6-1.md) | Governance | covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | out-of-scope | verified | yes |
 | [Posture & Reporting](c6-3.md) | Governance | not-covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | out-of-scope | verified | yes |

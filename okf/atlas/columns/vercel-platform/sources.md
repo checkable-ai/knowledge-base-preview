@@ -15,161 +15,201 @@ sources:
     resource: "https://vercel.com/docs/deployment-protection/methods-to-bypass-deployment-protection/trusted-sources"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-1c500ae654f0"
     resource: "https://vercel.com/docs/drains/reference/audit-logs"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-275732f2e15d"
     resource: "https://vercel.com/docs/sandbox/concepts/firewall"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-28ec0116e85f"
     resource: "https://vercel.com/docs/sandbox"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2ff7d44d1189"
     resource: "https://vercel.com/docs/oidc/reference"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4b54cfe543de"
     resource: "https://vercel.com/docs/sandbox/concepts/multi-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d8fc174736ea"
     resource: "https://vercel.com/docs/connect"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ea956133e6c8"
     resource: "https://vercel.com/docs/workflows"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f0f2486bb8fe"
     resource: "https://vercel.com/docs/workflows/retention"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "vercel-platform-01"
     resource: "https://vercel.com/docs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-02"
     resource: "https://vercel.com/docs/agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-03"
     resource: "https://vercel.com/docs/agent/pr-review"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-04"
     resource: "https://vercel.com/docs/agent/investigation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-05"
     resource: "https://vercel.com/docs/audit-log"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-07"
     resource: "https://vercel.com/docs/rbac/access-roles"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-08"
     resource: "https://vercel.com/docs/saml"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-09"
     resource: "https://vercel.com/docs/vercel-firewall"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-10"
     resource: "https://vercel.com/docs/vercel-firewall/vercel-waf/custom-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-11"
     resource: "https://vercel.com/docs/agent/chat/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-12"
     resource: "https://vercel.com/docs/agent/chat"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-13"
     resource: "https://vercel.com/docs/environment-variables/sensitive-environment-variables"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-14"
     resource: "https://vercel.com/docs/oidc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-15"
     resource: "https://vercel.com/docs/deployment-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-16"
     resource: "https://vercel.com/docs/instant-rollback"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-17"
     resource: "https://vercel.com/docs/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-18"
     resource: "https://vercel.com/docs/security/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-19"
     resource: "https://vercel.com/docs/drains"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-20"
     resource: "https://vercel.com/docs/rbac/access-groups"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-21"
     resource: "https://vercel.com/docs/activity-log"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-22"
     resource: "https://vercel.com/docs/directory-sync"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-23"
     resource: "https://vercel.com/docs/agent/security-review"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-24"
     resource: "https://vercel.com/docs/agent/pricing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-25"
     resource: "https://vercel.com/docs/spend-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-26"
     resource: "https://vercel.com/docs/alerts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-27"
     resource: "https://vercel.com/docs/networking/secure-compute"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-28"
     resource: "https://vercel.com/docs/vercel-firewall/vercel-waf/managed-rulesets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-29"
     resource: "https://vercel.com/docs/regions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-30"
     resource: "https://vercel.com/docs/agent/chat/dashboard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vercel-platform-31"
     resource: "https://vercel.com/docs/deployment-checks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Vercel (platform and Vercel Agent) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

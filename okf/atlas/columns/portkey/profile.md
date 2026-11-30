@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id portkey"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Portkey's hosted AI gateway and control plane (LLM routing, MCP gateway, agent gateway, guardrails, observability, prompt management) and its MIT-licensed open source gateway that teams host themselves, from portkey.ai pages and its GitHub.
@@ -28,15 +30,15 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | Verdict | Cells |
 | --- | --- |
 | covered | 10 |
-| escalated | 13 |
-| not-covered | 12 |
+| escalated | 10 |
+| not-covered | 15 |
 | out-of-scope | 2 |
 | partial | 9 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 13 |
-| verified | 33 |
+| contested | 10 |
+| verified | 36 |
 
 ## Products
 
@@ -59,8 +61,8 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Agent Local Scopes](c1-1.md) | Authorisation | out-of-scope | verified | yes |
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
-| [Agent Provisioning](c1-4.md) | Authorisation | escalated | contested | no |
-| [Agent Orchestration](c2-1.md) | Runtime | escalated | contested | no |
+| [Agent Provisioning](c1-4.md) | Authorisation | not-covered | verified | yes |
+| [Agent Orchestration](c2-1.md) | Runtime | not-covered | verified | yes |
 | [Inference](c2-2.md) | Runtime | covered | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | out-of-scope | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | escalated | contested | no |
@@ -76,7 +78,7 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Cost & Yield](c5-3.md) | Observability & Explainability | partial | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | partial | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | partial | verified | yes |
-| [Administrative Audit](c7-1.md) | Agentic MLSecOps | escalated | contested | no |
+| [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [SOC Telemetry](c7-2.md) | Agentic MLSecOps | partial | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | escalated | contested | no |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | escalated | contested | no |

@@ -11,220 +11,286 @@ tags:
   - "enterprise-agents"
   - "sources"
 sources:
+  - id: "confirm-0c0c02ee5a58"
+    resource: "https://www.glean.com/blog/glean-ai-gateway"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-16965a0e31da"
     resource: "https://docs.glean.com/administration/protect/sensitive-findings/about"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6a24c656999c"
     resource: "https://docs.glean.com/agents/concepts/agents-draft-version"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-eb47c01bf927"
     resource: "https://www.glean.com/platform/security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "glean-01"
     resource: "https://docs.glean.com/administration/protect/ai-security/agent-access-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-03"
     resource: "https://docs.glean.com/administration/agent-identity/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-04"
     resource: "https://docs.glean.com/administration/managing-agents/review-and-publish-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-05"
     resource: "https://docs.glean.com/administration/managing-agents/independent-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-06"
     resource: "https://docs.glean.com/security/agent-sandbox-ptc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-07"
     resource: "https://docs.glean.com/administration/management/audit-logs/admin-audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-08"
     resource: "https://docs.glean.com/administration/protect/ai-security/introduction"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-09"
     resource: "https://docs.glean.com/administration/protect/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-11"
     resource: "https://docs.glean.com/administration/protect/ai-security/findings-dashboard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-12"
     resource: "https://docs.glean.com/tools/human-in-the-loop-experience-for-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-13"
     resource: "https://docs.glean.com/tools/tools-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-14"
     resource: "https://docs.glean.com/administration/platform/mcp/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-15"
     resource: "https://docs.glean.com/administration/platform/mcp/mcp-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-16"
     resource: "https://docs.glean.com/administration/llms"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-17"
     resource: "https://docs.glean.com/administration/model-exclusion"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-18"
     resource: "https://docs.glean.com/administration/insights/llm-insights"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-19"
     resource: "https://docs.glean.com/administration/insights/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-20"
     resource: "https://docs.glean.com/agents/concepts/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-21"
     resource: "https://docs.glean.com/administration/assistant/configuration/chat-history"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-22"
     resource: "https://docs.glean.com/administration/assistant/configuration/memory-personalization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-23"
     resource: "https://docs.glean.com/agents/concepts/execution-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-24"
     resource: "https://docs.glean.com/administration/tools/managing-tools/managing-role-based-access-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-25"
     resource: "https://docs.glean.com/administration/managing-agents/agent-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-26"
     resource: "https://docs.glean.com/security/secure-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-27"
     resource: "https://docs.glean.com/administration/gce-logs/data-dictionary"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-28"
     resource: "https://www.glean.com/product/governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-29"
     resource: "https://docs.glean.com/administration/platform/a2a-host"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-30"
     resource: "https://docs.glean.com/administration/platform/expose-agents-over-a2a"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-31"
     resource: "https://docs.glean.com/administration/protect/ai-security/policies-and-examples"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-32"
     resource: "https://docs.glean.com/administration/protect/sensitive-findings/about"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-33"
     resource: "https://docs.glean.com/administration/protect/ai-security/configuring-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-34"
     resource: "https://docs.glean.com/administration/protect/ai-security/untrusted-url-monitoring"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-35"
     resource: "https://docs.glean.com/administration/protect/ai-security/restricted-topics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-36"
     resource: "https://docs.glean.com/administration/tools/managing-tools/run-without-user-confirmation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-37"
     resource: "https://docs.glean.com/get-started/prepare/about-deployment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-38"
     resource: "https://docs.glean.com/security/architecture/sdlc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-39"
     resource: "https://docs.glean.com/agents/agent-development-lifecycle/manage-drafts-versions-and-rollbacks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-40"
     resource: "https://docs.glean.com/administration/tools/connect-remote-mcp-servers-to-glean"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-41"
     resource: "https://glean.com/legal"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-42"
     resource: "https://docs.glean.com/administration/model-deprecation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-43"
     resource: "https://docs.glean.com/administration/insights/mcp-insights"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-44"
     resource: "https://docs.glean.com/agents/agent-development-lifecycle/govern-monitor-and-maintain-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-45"
     resource: "https://glean.com/blog/agentic-security-aware"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "glean-r18-01"
     resource: "https://docs.glean.com/security/agent-sandbox-ptc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-r18-02"
     resource: "https://docs.glean.com/administration/managing-agents/independent-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-r18-03"
     resource: "https://docs.glean.com/agents/concepts/execution-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-r18-04"
     resource: "https://docs.glean.com/administration/platform/mcp/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-r18-06"
     resource: "https://www.glean.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "glean-r18-08"
     resource: "https://www.glean.com/perspectives/is-irap-certification-a-must-have-for-enterprise-ai-in-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Glean cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-0c0c02ee5a58
+
+- Title: Quoted by the confirm agents
+- URL: https://www.glean.com/blog/glean-ai-gateway
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-1](c3-1.md)
 
 ### confirm-16965a0e31da
 

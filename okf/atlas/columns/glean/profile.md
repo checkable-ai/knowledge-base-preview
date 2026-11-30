@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id glean"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Enterprise search and agent platform, covering Glean Assistant and Agents (including independent agents and agent identity), Glean Protect and Protect+, the Glean MCP servers and MCP Gateway, A2A support and the Model Hub.
@@ -27,8 +29,8 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 20 |
-| not-covered | 25 |
+| covered | 22 |
+| not-covered | 23 |
 | partial | 1 |
 
 | Verification state | Cells |
@@ -64,7 +66,7 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
-| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
+| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
@@ -74,7 +76,7 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | [Infrastructure](c5-4.md) | Observability & Explainability | not-covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |
 | [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
-| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |
+| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | covered | verified | yes |
 | [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | not-covered | verified | yes |

@@ -15,213 +15,285 @@ sources:
     resource: "https://docs.aws.amazon.com/audit-manager/latest/userguide/concepts.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-card"
     resource: "https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-confirm"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-data"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/data-protection.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-evals"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-evaluation"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-gateway"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-guardduty"
     resource: "https://docs.aws.amazon.com/guardduty/latest/ug/runtime-monitoring.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-guardrails"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-how.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-harness"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-identity"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-inspector"
     resource: "https://docs.aws.amazon.com/inspector/latest/user/scanning-ecr.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-kb"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-memory"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-model-registry"
     resource: "https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry-models.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-models"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-observe"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-policy"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-posture"
     resource: "https://docs.aws.amazon.com/securityhub/latest/userguide/bedrockagentcore-controls.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-01"
     resource: "https://aws.amazon.com/compliance/irap/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-02"
     resource: "https://aws.amazon.com/blogs/security/2026-phase-1a-irap-report-is-now-available-on-aws-artifact-for-australian-customers/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "aws-r18-03"
     resource: "https://aws.amazon.com/compliance/services-in-scope/IRAP/"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "aws-r18-04"
     resource: "https://aws.amazon.com/compliance/iso-42001-faqs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "aws-r18-05"
     resource: "https://aws.amazon.com/compliance/soc-faqs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-06"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-sessions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-07"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/APIReference/API_StopRuntimeSession.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-08"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-vpc.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-09"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-resource-session-management.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-10"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-tool.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-11"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles-support.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-12"
     resource: "https://aws.amazon.com/blogs/machine-learning/run-generative-ai-inference-with-amazon-bedrock-in-asia-pacific-new-zealand/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "aws-r18-13"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/cross-region-inference.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-14"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-15"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/data-protection.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-r18-16"
     resource: "https://www.intelligence.gov.au/news/top-secret-cloud"
     locator: "registry entry"
     tier: 3
+    source_kind: "third-party"
   - id: "aws-registry"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-resource"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/resource-based-policies.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-return"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/agents-returncontrol.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-runtime"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aws-security"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-security-best-practices.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-091562b00ef6"
     resource: "https://docs.aws.amazon.com/audit-manager/latest/userguide/what-is.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2c8a7bc44252"
     resource: "https://docs.aws.amazon.com/securityagent/latest/userguide/security-guidance.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-34e291da1cad"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4208b2b17eef"
     resource: "https://aws.amazon.com/documentation-overview/lake-formation/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-45025b632936"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway-rate-limits.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-45084a6538d2"
     resource: "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4698d0536843"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/example-policies-guardrails.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4c8ac5d4bdab"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/resource-based-policies.html"
     locator: "registry entry"
     tier: null
-  - id: "confirm-ba2c425b1ed7"
-    resource: "https://docs.aws.amazon.com/imagebuilder/latest/userguide/ib-stig.html"
+    source_kind: "vendor-docs"
+  - id: "confirm-7432e335f68b"
+    resource: "https://aws.amazon.com/blogs/machine-learning/can-your-governance-keep-pace-with-your-ai-ambitions-ai-risk-intelligence-in-the-agentic-era/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-854ea676222c"
+    resource: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-configure-stig.html"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-9df5585e9bb2"
+    resource: "https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/S3Export.html"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d5cedfe7ac3b"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-organizations.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e2b11366cfa8"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-tools.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e8a97616cc5f"
     resource: "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/long-term-record-ttl.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "ca"
+  - "cth"
+  - "eu-lu"
+  - "in"
+  - "jp"
+  - "nsw"
+  - "nz"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the AWS cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -610,13 +682,29 @@ Every source the AWS cells cite, with its tier from the knowledge base's source 
 - Checked: not recorded
 - Cited by: [c3-4](c3-4.md), [c4-4](c4-4.md)
 
-### confirm-ba2c425b1ed7
+### confirm-7432e335f68b
 
 - Title: Quoted by the confirm agents
-- URL: https://docs.aws.amazon.com/imagebuilder/latest/userguide/ib-stig.html
+- URL: https://aws.amazon.com/blogs/machine-learning/can-your-governance-keep-pace-with-your-ai-ambitions-ai-risk-intelligence-in-the-agentic-era/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-3](c6-3.md)
+
+### confirm-854ea676222c
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-configure-stig.html
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c7-4](c7-4.md)
+
+### confirm-9df5585e9bb2
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/S3Export.html
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c7-1](c7-1.md)
 
 ### confirm-d5cedfe7ac3b
 

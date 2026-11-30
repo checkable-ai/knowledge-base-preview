@@ -15,177 +15,221 @@ sources:
     resource: "https://docs.uipath.com/delegate/standalone/latest/user-guide/security-settings"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-636d6bdef4d3"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/about-a2a-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "uipath-01"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/agents-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-02"
     resource: "https://docs.uipath.com/automation-ops/automation-cloud/latest/user-guide/settings-for-ai-trust-layer-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-03"
     resource: "https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/about-ai-trust-layer"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-04"
     resource: "https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/viewing-audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-05"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/agent-traces"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-06"
     resource: "https://docs.uipath.com/automation-ops/automation-cloud/latest/user-guide/settings-for-studio-web-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-07"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-08"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/tool-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-09"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/agent-escalations-and-agent-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-10"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/agent-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-11"
     resource: "https://docs.uipath.com/maestro/automation-cloud/latest/user-guide/process-overview-homepage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-12"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/about-agent-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-13"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/mcp-compliance-guidelines"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-14"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/managing-uipath-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-15"
     resource: "https://docs.uipath.com/coding-agents/standalone/latest/user-guide/governance-and-trust"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-16"
     resource: "https://docs.uipath.com/integration-service/automation-cloud/latest/user-guide/connections"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-17"
     resource: "https://www.uipath.com/platform/agentic-automation/foundation/security-governance"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "uipath-18"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/about-audit"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-19"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/publish-the-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-20"
     resource: "https://docs.uipath.com/automation-hub/automation-cloud/latest/user-guide/agentic-ai-assessment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-21"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/automation-cloud-robots-serverless"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-22"
     resource: "https://docs.uipath.com/solutions-management/automation-cloud/latest/user-guide/upgrading-or-downgrading-a-solution"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-23"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/mcp-servers-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-24"
     resource: "https://docs.uipath.com/activities/other/latest/integration-service/uipath-google-agent2agent-invoke-an-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-25"
     resource: "https://www.uipath.com/blog/product-and-updates/agentic-enterprise-governance-and-security-2025-10-release"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "uipath-26"
     resource: "https://docs.uipath.com/automation-ops/automation-cloud/latest/release-notes/september-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "uipath-27"
     resource: "https://docs.uipath.com/automation-ops/automation-cloud/latest/user-guide/governance-intro"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-28"
     resource: "https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/pii-masking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-29"
     resource: "https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/checking-usage-summary"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-30"
     resource: "https://docs.uipath.com/delegate/standalone/latest/user-guide/introduction"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-31"
     resource: "https://docs.uipath.com/delegate/standalone/latest/release-notes/september-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "uipath-32"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/conversational-agents-deployment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-33"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/integrating-credential-stores"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-34"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/conversational-agents-design"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-35"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/conversational-agents-limitations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-36"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/agent-score"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-r18-01"
     resource: "https://docs.uipath.com/agents/automation-cloud/latest/user-guide/mcp-servers-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-r18-02"
     resource: "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/job-states"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-r18-03"
     resource: "https://docs.uipath.com/delegate/standalone/latest/user-guide/local-security-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-r18-04"
     resource: "https://www.uipath.com/legal/trust-and-security/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "uipath-r18-05"
     resource: "https://www.uipath.com/platform/agentic-automation/foundation/security-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the UiPath Agentic Automation cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

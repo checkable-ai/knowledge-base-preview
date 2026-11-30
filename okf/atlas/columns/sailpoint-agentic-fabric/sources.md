@@ -15,121 +15,151 @@ sources:
     resource: "https://documentation.sailpoint.com/saas/help/policy_center/gateway_access.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c0f11e32fcfb"
     resource: "https://documentation.sailpoint.com/saas/help/policy_center/endpoint_agent_authz.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-02"
     resource: "https://www.sailpoint.com/products/agentic-ai-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-04"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-05"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/onboarding/getting_started.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-06"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/nhi/agent_registry.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-07"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/nhi/mcp_servers.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-08"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/nhi/credentials.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-09"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/audit_compliance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-10"
     resource: "https://documentation.sailpoint.com/saas/help/requests/config_agent_approvals.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-12"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/onboarding/sources.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-13"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/onboarding/siem_connection.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-14"
     resource: "https://documentation.sailpoint.com/saas/help/agent/agent_mgmt.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-15"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/business_apps.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-16"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/onboarding/sensors/endpoint_sensor.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-17"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/onboarding/sensors/browser_sensor/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-18"
     resource: "https://www.sailpoint.com/products/agentic-fabric/protect"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-19"
     resource: "https://www.sailpoint.com/products/agentic-fabric/govern"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-20"
     resource: "https://www.sailpoint.com/products/agentic-fabric/discover"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-22"
     resource: "https://documentation.sailpoint.com/saas/help/access/jit_access_provisioning.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-23"
     resource: "https://documentation.sailpoint.com/saas/help/requests/requests_for_machine_identities.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-24"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/nhi/non_human_accounts.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-28"
     resource: "https://documentation.sailpoint.com/saas/help/identity_graph/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-r18-01"
     resource: "https://www.sailpoint.com/products/agentic-fabric/protect"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-r18-02"
     resource: "https://documentation.sailpoint.com/saas/help/agentic_fabric/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-r18-03"
     resource: "https://documentation.sailpoint.com/saas/help/policy_center/gateway_access.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-r18-04"
     resource: "https://documentation.sailpoint.com/saas/help/policy_center/endpoint_agent_authz.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-r18-05"
     resource: "https://www.sailpoint.com/why-us/trust"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sailpoint-agentic-fabric-r18-06"
     resource: "https://itwire.com/guest-articles/company-news/sailpoint-completes-irap-assessment,-empowers-australian-government-agencies-to-automate-and-secure-access-to-critical-data-and-resources"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the SailPoint Agentic Fabric cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

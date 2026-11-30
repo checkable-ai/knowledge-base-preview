@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id palo-alto-cortex-xsiam"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Palo Alto Networks SOC platform (XSIAM), XDR including Agentic Endpoint Security, and AgentiX agentic automation, with the Cloud AI Security and SaaS AI Agent Security modules.

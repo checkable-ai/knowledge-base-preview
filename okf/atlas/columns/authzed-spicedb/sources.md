@@ -15,181 +15,226 @@ sources:
     resource: "https://authzed.com/llms.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-03"
     resource: "https://authzed.com/docs/authzed/concepts/audit-logging"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-04"
     resource: "https://authzed.com/docs/authzed/concepts/restricted-api-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-05"
     resource: "https://authzed.com/docs/authzed/concepts/rate-limiting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-06"
     resource: "https://authzed.com/docs/authzed/concepts/security-embargo"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-07"
     resource: "https://authzed.com/docs/authzed/concepts/workload-isolation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-08"
     resource: "https://authzed.com/docs/authzed/concepts/management-dashboard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-11"
     resource: "https://authzed.com/ai-authorization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-12"
     resource: "https://authzed.com/docs/spicedb/concepts/expiring-relationships"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-13"
     resource: "https://authzed.com/docs/spicedb/modeling/access-control-audit"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-14"
     resource: "https://authzed.com/docs/spicedb/concepts/watch"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-15"
     resource: "https://authzed.com/docs/spicedb/concepts/caveats"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-16"
     resource: "https://authzed.com/docs/spicedb/ops/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-18"
     resource: "https://authzed.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-19"
     resource: "https://authzed.com/docs/authzed/concepts/update-channels"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-21"
     resource: "https://authzed.com/blog/open-agent-primitives"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-22"
     resource: "https://authzed.com/docs/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-24"
     resource: "https://authzed.com/pricing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-25"
     resource: "https://authzed.com/docs/spicedb/concepts/schema"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-26"
     resource: "https://authzed.com/blog/spicedb-dev-and-spicebox-add-permissions-for-ai-coding-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-28"
     resource: "https://authzed.com/docs/mcp/authzed/authzed-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-30"
     resource: "https://authzed.com/docs/spicedb/getting-started/faq"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-31"
     resource: "https://authzed.com/products/authzed-cloud"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-33"
     resource: "https://authzed.com/docs/spicedb/getting-started/first-steps"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-34"
     resource: "https://authzed.com/blog/spicedb-secures-authorization-for-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-35"
     resource: "https://authzed.com/docs/spicedb/integrations/langchain-spicedb"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "authzed-spicedb-37"
     resource: "https://authzed.com/ai-authorization/rag-demo"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-0731feb5e6c8"
     resource: "https://openap.org/docs/sandboxed-execution"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-0f89c3f378ad"
     resource: "https://openap.org/docs/giving-credentials"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-249f0b7d87c3"
     resource: "https://openap.org/docs/toolspec-validation"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-280e0a1313f4"
     resource: "https://openap.org/docs/crd-agentidentity"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-2920b5bb3289"
     resource: "https://openap.org/docs/settings-config"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-3187604da3a8"
     resource: "https://openap.org/docs/artifact-annotations"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-3c1dfc61c244"
     resource: "https://openap.org/docs/admin-audit"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-6da72c0fd847"
     resource: "https://openap.org/docs/health-upgrades"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-7ecd0e4d2936"
     resource: "https://openap.org/docs/memory-authorization"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-8125d3af6d79"
     resource: "https://openap.org/docs/revocation"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-842e1e31a329"
     resource: "https://openap.org/docs/agent-definition"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-84727a685ab6"
     resource: "https://openap.org/docs/identity-modes"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-90fba5c6c972"
     resource: "https://openap.org/docs/owasp-top10"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-a0413faf4a0d"
     resource: "https://authzed.com/blog/spicedb-dev-and-spicebox-add-permissions-for-ai-coding-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-bbce78b47d34"
     resource: "https://openap.org/docs/session-lifecycle"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-caae1cd40999"
     resource: "https://openap.org/docs/subagents-delegation"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-da91fa137daf"
     resource: "https://openap.org/docs/information-leakage"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the AuthZed (SpiceDB) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

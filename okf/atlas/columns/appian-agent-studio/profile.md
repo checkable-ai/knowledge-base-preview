@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id appian-agent-studio"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Appian's AI agent builder (process and chat agents) on Appian Cloud, covering Agent Studio, the Execute AI Agent smart service, agent chat component, MCP tools, Appian MCP Server, AI guardrails, AI Services and AI audit logs as of 26.9.

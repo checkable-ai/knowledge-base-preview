@@ -15,85 +15,106 @@ sources:
     resource: "https://aucyber.com.au/managed-ai-services"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-03"
     resource: "https://aucyber.com.au/prompt-by-sentinelone"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-04"
     resource: "https://aucyber.com.au/managed-cybersecurity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-05"
     resource: "https://aucyber.com.au/cloud-services"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-06"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/security_and_governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-07"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/assets/AUCloud_IRAP_Letter_December_2022.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-08"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/assets/AUCloud_%28Sovereign%20Cloud%20Australia%29_Certificate_of_Hosting_Certification.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-09"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/shared_service_model/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-10"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/CRISP/Community_Rules_Information_Security_Policy_%28CRISP%29/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-11"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/portal-new/portal-users-mgmt/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-12"
     resource: "https://docs.aucyber.com.au/latest/Platform_Services/Compute/using-the-api-new/create_vcd_api_token/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-13"
     resource: "https://docs.aucyber.com.au/latest/Platform_Services/Object_Storage/limiting_bucket_access_to_specific_access_keys/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-14"
     resource: "https://docs.aucyber.com.au/latest/Platform_Services/Compute/NSX-T_Networks/create_an_isolated_vdc_network/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-01"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/security_and_governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-02"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/assets/AUCloud_IRAP_Letter_December_2022.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-03"
     resource: "https://docs.aucyber.com.au/latest/Platform_Overview/Security/assets/AUCloud_%28Sovereign%20Cloud%20Australia%29_Certificate_of_Hosting_Certification.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-04"
     resource: "https://www.hostingcertification.gov.au/certified-service-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-05"
     resource: "https://docs.aucyber.com.au/latest/Platform_Services/Compute/NSX-T_Networks/edge_services_gateway/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-06"
     resource: "https://docs.aucyber.com.au/latest/Platform_Services/Compute/NSX-T_Networks/create_an_isolated_vdc_network/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "aucyber-r18-07"
     resource: "https://aucyber.com.au/managed-ai-services"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the AUCyber managed AI and sovereign cloud cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

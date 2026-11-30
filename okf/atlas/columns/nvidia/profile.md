@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id nvidia"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 NVIDIA AI Enterprise software for self-hosted inference and agents. This research covers NIM microservices and NIM Operator, NeMo Guardrails, NeMo Agent Toolkit and NVIDIA security guidance.
@@ -27,8 +29,8 @@ Column group: Self-hosted and hybrid. Facts are agent-run. Cells listed as eligi
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 9 |
-| not-covered | 29 |
+| covered | 10 |
+| not-covered | 28 |
 | out-of-scope | 8 |
 
 | Verification state | Cells |
@@ -52,7 +54,7 @@ Column group: Self-hosted and hybrid. Facts are agent-run. Cells listed as eligi
 | [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
 | [Delegation (OBO)](c4-3.md) | Identity | covered | verified | yes |
 | [A2A](c4-4.md) | Identity | covered | verified | yes |
-| [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
+| [Agent Local Scopes](c1-1.md) | Authorisation | covered | verified | yes |
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
 | [Agent Provisioning](c1-4.md) | Authorisation | not-covered | verified | yes |

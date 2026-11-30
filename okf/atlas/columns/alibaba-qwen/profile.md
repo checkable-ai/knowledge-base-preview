@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id alibaba-qwen"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Alibaba's Qwen model family as served through Alibaba Cloud Model Studio (international site) and QwenCloud, plus the open-weight Qwen releases on GitHub, Hugging Face and ModelScope, covering model APIs, built-in tools, workspaces, monitoring, data retention and the preview agent application features.

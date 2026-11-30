@@ -14,9 +14,14 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id openai"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Responses, Agents SDK and managed Agents API controls, with separate application and hosted-runtime responsibilities.
@@ -27,9 +32,9 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 16 |
+| covered | 17 |
 | not-covered | 28 |
-| partial | 2 |
+| partial | 1 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -91,6 +96,6 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 | [Data Lifecycle Governance](c6-10.md) | Governance | covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | not-covered | verified | yes |
 | [Third-Party Governance](c6-12.md) | Governance | not-covered | verified | yes |
-| [Independent Assurance & Authorisation](c6-13.md) | Governance | partial | verified | yes |
+| [Independent Assurance & Authorisation](c6-13.md) | Governance | covered | verified | yes |
 
 Sources are in the [source registry](sources.md).

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id relevance-ai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Relevance AI's hosted no-code agent platform, covering Agents, Tools, Knowledge, Workforces (multi-agent systems), Invent, Evals, Chat and the Enterprise admin features, as described in Relevance AI documentation.

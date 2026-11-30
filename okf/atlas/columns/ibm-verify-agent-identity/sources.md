@@ -15,45 +15,56 @@ sources:
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=overview-concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-03"
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=tasks-onboarding-ai-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-04"
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=tasks-securing-access-ai-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-05"
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=agent-generate-obo-token-agents-act-behalf-user"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-06"
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=tasks-monitoring-ai-agent-querying-events-by-agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-07"
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=use-cases"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-08"
     resource: "https://community.ibm.com/community/user/blogs/dinesh-jain/2026/09/01/ibm-agent-identity-public-preview"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-09"
     resource: "https://www.ibm.com/de-de/new/product-blog/agentic-ai-meets-identity-security-with-ibm-verify-identity-protection"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-r18-01"
     resource: "https://www.ibm.com/docs/en/agent-identity?topic=overview-concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-verify-agent-identity-r18-02"
     resource: "https://www.ibm.com/products/verify-saas"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the IBM Verify Agent Identity cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

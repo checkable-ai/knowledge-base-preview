@@ -14,9 +14,17 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id github"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-ca"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Copilot cloud agent, CLI, SDK and enterprise controls. Repository, client, sandbox and policy boundaries differ.

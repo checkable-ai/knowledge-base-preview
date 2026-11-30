@@ -15,165 +15,206 @@ sources:
     resource: "https://architecture.learning.sap.com/docs/ref-arch/jfhsd9"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "sap-02"
     resource: "https://help.sap.com/docs/joule/serviceguide/authentication-of-requests"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-03"
     resource: "https://help.sap.com/docs/joule/serviceguide/data-protection-and-privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-04"
     resource: "https://help.sap.com/docs/joule/serviceguide/joule-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-05"
     resource: "https://help.sap.com/docs/joule/serviceguide/joule-admin-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-06"
     resource: "https://help.sap.com/docs/joule/serviceguide/joule-analytics-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-07"
     resource: "https://help.sap.com/docs/joule/serviceguide/enabling-features-with-joule-admin-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-08"
     resource: "https://help.sap.com/docs/joule/serviceguide/joule-admin-center-scenario-visibility"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-09"
     resource: "https://help.sap.com/docs/joule/joule-development-guide-ba88d1ec6a1b442098863d577c19b0c0/content-based-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-10"
     resource: "https://help.sap.com/docs/joule/joule-development-guide-ba88d1ec6a1b442098863d577c19b0c0/agent-configuration-properties"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-11"
     resource: "https://help.sap.com/docs/joule/joule-development-guide-ba88d1ec6a1b442098863d577c19b0c0/code-based-agents-bring-your-own-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-12"
     resource: "https://help.sap.com/docs/joule/joule-development-guide-ba88d1ec6a1b442098863d577c19b0c0/role-based-scenario-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-13"
     resource: "https://help.sap.com/docs/joule/serviceguide/troubleshooting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-14"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/input-filtering-4446382.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-15"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/data-masking-8b87002.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-16"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/model-restriction-4d499ee.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-17"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/rate-limit-management-6cbc230.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-18"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/auditing-and-logging-information-e19844a.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-19"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/inference-observability-8e9dacc.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-20"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/prompt-template-management-e21c3e5.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-21"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/orchestration-config-management-332bd1e.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-22"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/model-lifecycle-313fe25.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-23"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/orchestration-with-fallbacks-ff33cb8.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-24"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/metering-and-pricing-for-generative-ai-41e8d85.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-25"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/multitenancy-ee90fe1.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-26"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/kubernetes-security-3864a9c.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-27"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/ai-content-security-d1cd77f.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-28"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/configuration-data-and-secrets-869b2b1.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-29"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/deletion-44d7acf.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-30"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/generativeAI/evaluations-14699b0.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-33"
     resource: "https://architecture.learning.sap.com/docs/ref-arch/140bdb"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-34"
     resource: "https://architecture.learning.sap.com/docs/ref-arch/76ec36"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-35"
     resource: "https://architecture.learning.sap.com/docs/ref-arch/137800"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-36"
     resource: "https://architecture.learning.sap.com/docs/ref-arch/219c07"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-37"
     resource: "https://architecture.learning.sap.com/docs/ref-arch/jkg4j2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-38"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/change-logging-and-read-access-logging-7cf1455.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-r18-01"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/kubernetes-security-3864a9c.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-r18-02"
     resource: "https://github.com/SAP-docs/sap-artificial-intelligence/blob/main/docs/sap-ai-core/predictiveAI/stop-a-single-deployment-1fa8955.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "sap-r18-03"
     resource: "https://news.sap.com/2025/10/sap-business-ai-release-highlights-q3-2025/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "sap-r18-04"
     resource: "https://news.sap.com/australia/2025/09/03/sap-expands-australian-sovereign-cloud-capabilities-as-part-of-ongoing-public-sector-investment/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the SAP Business AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

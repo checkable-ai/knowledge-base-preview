@@ -14,9 +14,14 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id claude-code"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Anthropic's agentic coding tool (CLI, IDE extensions, desktop Code tab, cloud and self-hosted sessions) with the Claude Agent SDK and the Claude apps gateway built into the same binary, researched from the public Claude Code documentation.

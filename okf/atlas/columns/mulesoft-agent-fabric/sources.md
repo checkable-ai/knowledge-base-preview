@@ -11,132 +11,228 @@ tags:
   - "ai-gateways"
   - "sources"
 sources:
+  - id: "confirm-4fbf4f9b15e8"
+    resource: "https://docs.mulesoft.com/agent-fabric/scanners-add-from-providers"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-811ba557fb7b"
+    resource: "https://docs.mulesoft.com/agent-fabric/rogue-agents-detect-and-contain"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-8d0d67f0938f"
+    resource: "https://docs.mulesoft.com/agent-fabric/model-proxy"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-938a1cee5744"
+    resource: "https://docs.mulesoft.com/gateway/latest/policies-included-mcp-pii-detector"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-a223c3753efa"
+    resource: "https://docs.mulesoft.com/agent-fabric/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a31f8524ae9e"
     resource: "https://www.salesforce.com/news/stories/mulesoft-completes-australian-security-assessment-to-keep-customer-data-safe-and-enable-more-government-departments-to-innovate-faster-deliver-superior-customer-experiences/?bc=DB"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e41001ac7ebb"
     resource: "https://docs.mulesoft.com/gateway/latest/agent-policies"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-01"
     resource: "https://docs.mulesoft.com/general/agent-fabric-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-02"
     resource: "https://docs.mulesoft.com/control-planes/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-03"
     resource: "https://docs.mulesoft.com/hosting-home/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-05"
     resource: "https://docs.mulesoft.com/hyperforce/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-06"
     resource: "https://docs.mulesoft.com/agent-network/latest/af-define-your-agent-network-specification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-07"
     resource: "https://docs.mulesoft.com/general/exp-scanners-add-from-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-08"
     resource: "https://docs.mulesoft.com/general/model-proxy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-09"
     resource: "https://docs.mulesoft.com/general/exp-services-create-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-10"
     resource: "https://docs.mulesoft.com/mcp-connector/latest/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-11"
     resource: "https://docs.mulesoft.com/a2a-connector/latest/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-13"
     resource: "https://docs.mulesoft.com/mulesoft-ai-chain-connector/latest/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-14"
     resource: "https://docs.mulesoft.com/mulesoft-inference-connector/latest/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-17"
     resource: "https://docs.mulesoft.com/control-planes/creating-and-deploying-mule-apps"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-18"
     resource: "https://docs.mulesoft.com/general/exp-detect-and-contain-rogue-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-19"
     resource: "https://docs.mulesoft.com/general/exp-vaults-manage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-20"
     resource: "https://docs.mulesoft.com/gateway/latest/flex-agent-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-21"
     resource: "https://docs.mulesoft.com/gateway/latest/policies-included-mcp-global-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-22"
     resource: "https://docs.mulesoft.com/gateway/latest/policies-included-mcp-attribute-access-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-01"
     resource: "https://docs.mulesoft.com/general/exp-detect-and-contain-rogue-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-02"
     resource: "https://docs.mulesoft.com/general/agent-fabric-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-03"
     resource: "https://docs.mulesoft.com/gateway/latest/policies-outbound-oauth-obo"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-04"
     resource: "https://docs.mulesoft.com/gateway/latest/policies-included-mcp-schema-validation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-05"
     resource: "https://docs.mulesoft.com/general/exp-governance-govern-third-party-apis"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-06"
     resource: "https://docs.mulesoft.com/general/exp-akamai-risk-correlation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-07"
     resource: "https://docs.mulesoft.com/cloudhub-2/ch2-architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-08"
     resource: "https://compliance.salesforce.com/documents/a006e000011PyyNAAS"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-09"
     resource: "https://www.salesforce.com/news/?p=68170"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "mulesoft-agent-fabric-r18-10"
     resource: "https://docs.mulesoft.com/agent-network/latest/af-define-your-agent-network-specification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the MuleSoft Agent Fabric and Omni Gateway cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-4fbf4f9b15e8
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.mulesoft.com/agent-fabric/scanners-add-from-providers
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c7-9](c7-9.md)
+
+### confirm-811ba557fb7b
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.mulesoft.com/agent-fabric/rogue-agents-detect-and-contain
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c5-2](c5-2.md)
+
+### confirm-8d0d67f0938f
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.mulesoft.com/agent-fabric/model-proxy
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-1](c3-1.md)
+
+### confirm-938a1cee5744
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.mulesoft.com/gateway/latest/policies-included-mcp-pii-detector
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-3](c3-3.md)
+
+### confirm-a223c3753efa
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.mulesoft.com/agent-fabric/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-4](c1-4.md), [c5-4](c5-4.md), [c6-1](c6-1.md)
 
 ### confirm-a31f8524ae9e
 
@@ -152,7 +248,7 @@ Every source the MuleSoft Agent Fabric and Omni Gateway cells cite, with its tie
 - URL: https://docs.mulesoft.com/gateway/latest/agent-policies
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c4-4](c4-4.md)
+- Cited by: [c3-2](c3-2.md), [c4-4](c4-4.md)
 
 ### mulesoft-agent-fabric-01
 

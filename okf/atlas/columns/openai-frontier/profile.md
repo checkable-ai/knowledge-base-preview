@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id openai-frontier"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 OpenAI's enterprise platform to build, deploy and manage AI agents (AI coworkers) with shared business context, agent identity and permissions and an agent execution environment. Covers the Frontier platform only, not the OpenAI APIs.

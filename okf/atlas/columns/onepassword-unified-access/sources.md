@@ -15,129 +15,161 @@ sources:
     resource: "https://1password.com/blog/introducing-1password-credential-broker"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-03"
     resource: "https://1password.com/press/2026/july/privileged-access"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-04"
     resource: "https://1password.com/platform"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-05"
     resource: "https://www.1password.dev/get-started/secure-ai-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-07"
     resource: "https://www.1password.dev/environments/nvidia-openshell"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-08"
     resource: "https://www.1password.dev/environments/mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-09"
     resource: "https://support.1password.com/1password-claude-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-10"
     resource: "https://www.1password.dev/agentic-autofill/partners"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-11"
     resource: "https://support.1password.com/saas-manager-review-your-ai-spend-and-consumption/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-12"
     resource: "https://1password.com/solutions/shadow-it"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-13"
     resource: "https://support.1password.com/device-trust-insights/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-14"
     resource: "https://www.1password.dev/get-started/get-data-and-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-15"
     resource: "https://www.1password.dev/service-accounts/get-started"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-16"
     resource: "https://1password.com/product/privileged-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-17"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/apono-agent-privilege-guard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-18"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/apono-agent-privilege-guard-reference/model-context-protocol-mcp-servers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-19"
     resource: "https://docs.apono.io/docs/access-requests-and-approvals/apono-agentic"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-20"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/apono-agent-privilege-guard-reference/ai-agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-21"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/apono-agent-privilege-guard-reference/ai-sessions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-22"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/apono-agentic-gateway.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-23"
     resource: "https://docs.apono.io/docs/architecture-and-security/anomalies.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-24"
     resource: "https://docs.apono.io/docs/audits-and-reports/activity-overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-25"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/set-up-apono-agent-privilege-guard/apono-agent-privilege-guard-for-aws/restrict-ai-agents-to-apono-agent-privilege-guard-for-aws.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-26"
     resource: "https://1password.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-27"
     resource: "https://support.1password.com/saas-manager-manage-access-to-apps/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-r18-01"
     resource: "https://www.1password.dev/environments/nvidia-openshell"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-r18-02"
     resource: "https://www.1password.dev/service-accounts/get-started"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-r18-03"
     resource: "https://1password.com/product/privileged-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-r18-04"
     resource: "https://docs.apono.io/docs/agent-privilege-guard/apono-agent-privilege-guard-reference/ai-sessions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-r18-05"
     resource: "https://1password.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onepassword-unified-access-r18-06"
     resource: "https://support.1password.com/regions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the 1Password Unified Access cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

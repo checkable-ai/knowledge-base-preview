@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id technologyone-plus"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 TechnologyOne's agentic AI layer over its SaaS ERP on the CiA interface from the 26A release, with Guide for residents and students, as described on technology1.com at October 2026.

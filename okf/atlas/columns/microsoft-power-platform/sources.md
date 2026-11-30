@@ -15,165 +15,206 @@ sources:
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/monitoring/monitoring-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-60e36a43edc4"
     resource: "https://learn.microsoft.com/en-us/power-automate/desktop-flows/hosted-machine-groups"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-741b87d6229f"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b29a50300b93"
     resource: "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c75c232b13a2"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-27001"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e80f1bce3345"
     resource: "https://learn.microsoft.com/en-us/power-automate/prevent-data-loss"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f981375b71fb"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-01"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-02"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-03"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-04"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-05"
     resource: "https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/ai-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-06"
     resource: "https://learn.microsoft.com/en-us/power-automate/create-cloud-flow-using-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-07"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/activity-logging-auditing/activity-logs-power-platform-admin"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-08"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/environments-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-09"
     resource: "https://learn.microsoft.com/en-us/power-platform/faqs-copilot-data-security-privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-10"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/environment-groups"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-11"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/copilot/copilot-hub"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-12"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/business-applications/solution-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-13"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/cloud-services-in-audit-scope"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-14"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-sharing-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-15"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-16"
     resource: "https://learn.microsoft.com/en-us/power-platform/guidance/coe/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-17"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/customer-managed-key"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-18"
     resource: "https://learn.microsoft.com/en-us/power-platform/responsible-ai-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-19"
     resource: "https://learn.microsoft.com/en-us/power-automate/modern-approvals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-20"
     resource: "https://learn.microsoft.com/en-us/power-automate/create-team-flows"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-21"
     resource: "https://learn.microsoft.com/en-us/power-platform/alm/pipelines"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-22"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/prevent-data-loss"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-24"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-usage-insights"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-25"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-26"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/activity-logging-auditing/activity-logs-power-automate"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-27"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/activity-logging-auditing/activity-logs-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-28"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/geographical-availability-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-29"
     resource: "https://learn.microsoft.com/en-us/power-apps/maker/common/faq-plan-designer"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-30"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/wp-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-31"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/database-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-32"
     resource: "https://learn.microsoft.com/en-us/power-platform/guidance/adoption/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-33"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/about-lockbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-power-platform-34"
     resource: "https://learn.microsoft.com/en-us/power-automate/limits-and-config"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Power Platform (Power Apps and Power Automate) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

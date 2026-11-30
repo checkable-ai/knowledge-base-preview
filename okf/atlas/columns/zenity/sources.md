@@ -15,81 +15,101 @@ sources:
     resource: "https://zenity.io/platform/ai-security-posture-management"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-3d6d3d901eee"
     resource: "https://zenity.io/platform/ai-exposure-management"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-43479c72ea30"
     resource: "https://zenity.io/platform/mcp-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8cc03fdc95ab"
     resource: "https://zenity.io/platform/runtime-boundaries"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9420a5f9f0fc"
     resource: "https://zenity.io/use-cases/business-needs/ai-agents-compliance"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e84185163840"
     resource: "https://zenity.io/platform/ai-detection-and-response"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-fe987cf0364f"
     resource: "https://zenity.io/platform/ai-observability"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "zenity-01"
     resource: "https://zenity.io/platform"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-02"
     resource: "https://www.zenity.io/platform/ai-security-posture-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-03"
     resource: "https://www.zenity.io/platform/ai-detection-and-response"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-04"
     resource: "https://www.zenity.io/platform/ai-observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-05"
     resource: "https://www.zenity.io/platform/runtime-boundaries"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-06"
     resource: "https://www.zenity.io/platform/mcp-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-07"
     resource: "https://www.zenity.io/platform/agentic-identity-and-access-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-08"
     resource: "https://www.zenity.io/platform/ai-exposure-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-10"
     resource: "https://www.zenity.io/use-cases/business-needs/compliance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-11"
     resource: "https://zenity.io/company/trust-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-r18-01"
     resource: "https://www.zenity.io/platform/runtime-boundaries"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zenity-r18-02"
     resource: "https://zenity.io/company/trust-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Zenity cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -11,124 +11,192 @@ tags:
   - "observability"
   - "sources"
 sources:
+  - id: "confirm-0cc6742a9a56"
+    resource: "https://langfuse.com/docs/gateway/overview"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-82676642fa45"
+    resource: "https://langfuse.com/docs/gateway/features/budgets"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-9d0560d2a9db"
+    resource: "https://langfuse.com/docs/gateway/concepts"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "langfuse-01"
     resource: "https://langfuse.com/docs/administration/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-02"
     resource: "https://langfuse.com/docs/administration/audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-03"
     resource: "https://langfuse.com/docs/administration/data-retention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-04"
     resource: "https://langfuse.com/docs/observability/features/masking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-05"
     resource: "https://langfuse.com/docs/prompt-management/features/prompt-version-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-06"
     resource: "https://langfuse.com/docs/observability/features/token-and-cost-tracking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-07"
     resource: "https://langfuse.com/docs/evaluation/evaluation-methods/annotation-queues"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-08"
     resource: "https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-09"
     resource: "https://langfuse.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-10"
     resource: "https://langfuse.com/docs/observability/features/sessions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-11"
     resource: "https://langfuse.com/docs/metrics/features/alerts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-12"
     resource: "https://langfuse.com/docs/observability/features/agent-graphs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-14"
     resource: "https://langfuse.com/docs/administration/scim-and-org-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-15"
     resource: "https://langfuse.com/docs/administration/llm-connection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-17"
     resource: "https://langfuse.com/docs/observability/features/observation-types"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-19"
     resource: "https://langfuse.com/docs/security-and-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-20"
     resource: "https://langfuse.com/docs/evaluation/experiments/datasets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-21"
     resource: "https://langfuse.com/security/data-regions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-22"
     resource: "https://langfuse.com/self-hosting/configuration/encryption"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-23"
     resource: "https://langfuse.com/docs/api-and-data-platform/features/export-to-blob-storage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-24"
     resource: "https://langfuse.com/docs/prompt-management/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-25"
     resource: "https://langfuse.com/docs/administration/data-deletion"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-26"
     resource: "https://langfuse.com/docs/metrics/features/custom-dashboards"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-27"
     resource: "https://langfuse.com/docs/api-and-data-platform/features/mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-r18-01"
     resource: "https://langfuse.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-r18-02"
     resource: "https://langfuse.com/security/soc2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-r18-03"
     resource: "https://langfuse.com/self-hosting/configuration/hardening"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langfuse-r18-04"
     resource: "https://langfuse.com/docs/administration/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Langfuse cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-0cc6742a9a56
+
+- Title: Quoted by the confirm agents
+- URL: https://langfuse.com/docs/gateway/overview
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-6](c2-6.md)
+
+### confirm-82676642fa45
+
+- Title: Quoted by the confirm agents
+- URL: https://langfuse.com/docs/gateway/features/budgets
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-1](c3-1.md)
+
+### confirm-9d0560d2a9db
+
+- Title: Quoted by the confirm agents
+- URL: https://langfuse.com/docs/gateway/concepts
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c4-2](c4-2.md)
 
 ### langfuse-01
 

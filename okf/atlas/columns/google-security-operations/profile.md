@@ -14,9 +14,15 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id google-security-operations"
+    source_kind: "kb-record"
+jurisdictions:
+  - "in"
+  - "us"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Google's cloud SIEM and SOAR (formerly Chronicle), covering its Gemini features, Triage and Investigation Agent, Detection Engineering Agent, agentic playbook steps and the Google-hosted remote MCP server.

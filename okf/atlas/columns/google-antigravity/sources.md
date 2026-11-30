@@ -15,129 +15,165 @@ sources:
     resource: "https://antigravity.google/docs/commands/learn/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "google-antigravity-01"
     resource: "https://antigravity.google/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-02"
     resource: "https://antigravity.google/docs/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-03"
     resource: "https://antigravity.google/docs/permissions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-04"
     resource: "https://antigravity.google/docs/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-05"
     resource: "https://antigravity.google/docs/ide/allowlist-denylist/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-06"
     resource: "https://antigravity.google/docs/mcp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-07"
     resource: "https://antigravity.google/docs/hooks/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-08"
     resource: "https://antigravity.google/docs/sdk/policies/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-09"
     resource: "https://antigravity.google/docs/subagents/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-10"
     resource: "https://antigravity.google/docs/cli/conversations/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-11"
     resource: "https://antigravity.google/docs/settings/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-15"
     resource: "https://antigravity.google/docs/artifact-review/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-16"
     resource: "https://antigravity.google/docs/cli/headless/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-17"
     resource: "https://antigravity.google/docs/features/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-18"
     resource: "https://antigravity.google/docs/rules/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-20"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-21"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-metrics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-22"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/quotas-and-overages"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-23"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-creating-custom-roles"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-24"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-track-token-usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-25"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/locations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-26"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-turn-off"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-29"
     resource: "https://itbrief.com.au/story/google-adds-antigravity-to-gemini-enterprise-subscriptions"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
   - id: "google-antigravity-r18-01"
     resource: "https://antigravity.google/docs/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-r18-02"
     resource: "https://antigravity.google/docs/permissions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-r18-03"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-r18-04"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-turn-off"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-r18-05"
     resource: "https://antigravity.google/docs/cli/using"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-r18-06"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-antigravity-r18-07"
     resource: "https://cloud.google.com/security/compliance/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "in"
+  - "us"
+  - "us-ca"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Google Antigravity and Gemini Code Assist cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

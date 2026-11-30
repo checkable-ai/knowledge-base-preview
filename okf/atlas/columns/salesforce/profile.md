@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id salesforce"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Salesforce's hosted agent platform, covering Agentforce agents, the Einstein Trust Layer, Agentforce Testing Center, observability and related platform governance, with MuleSoft Agent Fabric where noted. The MuleSoft Agent Fabric and Omni Gateway column (mulesoft-agent-fabric) holds the fuller MuleSoft research.
@@ -27,8 +29,8 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 14 |
-| not-covered | 17 |
+| covered | 15 |
+| not-covered | 16 |
 | out-of-scope | 3 |
 | partial | 12 |
 
@@ -85,7 +87,7 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Asset Registries & Inventory](c6-1.md) | Governance | covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | partial | verified | yes |
-| [Posture & Reporting](c6-3.md) | Governance | not-covered | verified | yes |
+| [Posture & Reporting](c6-3.md) | Governance | covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | out-of-scope | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
 | [Ownership & Accountability](c6-6.md) | Governance | not-covered | verified | yes |

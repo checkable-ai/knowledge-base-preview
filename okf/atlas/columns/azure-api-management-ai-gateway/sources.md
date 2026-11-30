@@ -15,133 +15,166 @@ sources:
     resource: "https://learn.microsoft.com/en-au/azure/api-management/genai-gateway-capabilities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-02"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/ai-gateway-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-04"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/agent-365"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-05"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/agent-to-agent-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-06"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/mcp-server-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-07"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/secure-mcp-servers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-08"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/llm-token-limit-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-09"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/llm-content-safety-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-10"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/llm-semantic-cache-lookup-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-12"
     resource: "https://techcommunity.microsoft.com/blog/integrationsonazureblog/ai-gateway-tier-of-api-management-now-in-public-preview/4540170"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-13"
     resource: "https://learn.microsoft.com/en-au/azure/ai-gateway/concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-14"
     resource: "https://learn.microsoft.com/en-au/azure/ai-gateway/policy-tool-threat"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-15"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/credentials-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-16"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/api-management-howto-use-managed-service-identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-17"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/monitor-api-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-19"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/virtual-network-concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-21"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/llm-emit-token-metric-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-22"
     resource: "https://learn.microsoft.com/en-au/azure/api-center/register-discover-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-23"
     resource: "https://learn.microsoft.com/en-au/azure/api-center/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-27"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/api-management-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-28"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/expose-existing-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-29"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/export-rest-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-30"
     resource: "https://learn.microsoft.com/en-au/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-31"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/protect-with-defender-for-apis"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-api-management-ai-gateway-33"
     resource: "https://learn.microsoft.com/en-au/microsoft-agent-365/admin/manage-tools-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-27a61f420cb7"
     resource: "https://learn.microsoft.com/en-us/azure/api-center/metadata"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-38daabc8b1e7"
     resource: "https://learn.microsoft.com/en-us/azure/api-management/api-management-revisions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5e4aab67cfd3"
     resource: "https://learn.microsoft.com/en-us/azure/api-center/key-concepts"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6b07396763d9"
     resource: "https://learn.microsoft.com/en-us/azure/api-management/mcp-server-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-79bfa83c4cb9"
     resource: "https://learn.microsoft.com/en-au/azure/api-management/genai-gateway-capabilities"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a3b752dcb2ec"
     resource: "https://learn.microsoft.com/en-us/azure/api-management/security-controls-policy"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-bbf496af9acd"
     resource: "https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Azure API Management AI Gateway cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

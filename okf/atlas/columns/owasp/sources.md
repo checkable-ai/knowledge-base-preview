@@ -15,57 +15,71 @@ sources:
     resource: "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/2026/final/LLM01_PromptInjection.md"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-170a4ec1420e"
     resource: "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-Security-Corpus/main/corpus/_extracted/mcp-security/Cheat-Sheet-Securely-Using-Third-Party-MCP-Servers-v1.0.pdf.txt"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-205acd90a6f2"
     resource: "https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-Security-Corpus/main/corpus/_extracted/agentic-top10/2026-final/OWASP-Top-10-for-Agentic-Applications-2026-v1.0.pdf.txt"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-5b2cde247c42"
     resource: "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-72cc2e83dd97"
     resource: "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d82a50b06081"
     resource: "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d9cd908d7c71"
     resource: "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ed191ad14c57"
     resource: "https://genai.owasp.org/llmrisk/llm032025-supply-chain/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "owasp-01"
     resource: "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "owasp-02"
     resource: "https://genai.owasp.org/download/56857/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "owasp-04"
     resource: "https://genai.owasp.org/download/52117/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "owasp-06"
     resource: "https://github.com/GenAI-Security-Project/agent-control-standard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "owasp-08"
     resource: "https://genai.owasp.org/download/51928/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OWASP GenAI Security Project (LLM Top 10 and Agentic AI guidance) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

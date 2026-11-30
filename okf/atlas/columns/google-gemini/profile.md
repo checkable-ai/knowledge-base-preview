@@ -14,9 +14,16 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id google-gemini"
+    source_kind: "kb-record"
+jurisdictions:
+  - "cth"
+  - "in"
+  - "us"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Google's first-party Gemini offerings: the Gemini API and Google AI Studio (including the Interactions API and managed agents), Gemini Enterprise (formerly Agentspace), Gemini CLI and Jules, excluding Vertex AI and Gemini Enterprise Agent Platform controls covered by the Google Cloud column.
@@ -28,8 +35,8 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 | Verdict | Cells |
 | --- | --- |
 | covered | 21 |
-| not-covered | 20 |
-| out-of-scope | 4 |
+| not-covered | 21 |
+| out-of-scope | 3 |
 | partial | 1 |
 
 | Verification state | Cells |
@@ -84,7 +91,7 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Asset Registries & Inventory](c6-1.md) | Governance | not-covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | covered | verified | yes |
-| [Posture & Reporting](c6-3.md) | Governance | out-of-scope | verified | yes |
+| [Posture & Reporting](c6-3.md) | Governance | not-covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | out-of-scope | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
 | [Ownership & Accountability](c6-6.md) | Governance | not-covered | verified | yes |

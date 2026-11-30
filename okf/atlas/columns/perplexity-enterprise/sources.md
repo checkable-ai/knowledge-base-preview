@@ -15,161 +15,201 @@ sources:
     resource: "https://www.perplexity.ai/help-center/en/articles/13901210-computer-for-enterprise"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-01"
     resource: "https://www.perplexity.ai/help-center/en/articles/12310544-what-is-enterprise-max"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-02"
     resource: "https://www.perplexity.ai/help-center/en/articles/10517443-enterprise-security-hub-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-03"
     resource: "https://www.perplexity.ai/help-center/en/articles/11652604-scim-based-user-account-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-04"
     resource: "https://www.perplexity.ai/help-center/en/articles/11652701-data-retention-for-enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-05"
     resource: "https://www.perplexity.ai/help-center/en/articles/11652747-audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-06"
     resource: "https://www.perplexity.ai/help-center/en/articles/11187754-enterprise-roles-and-permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-07"
     resource: "https://www.perplexity.ai/help-center/en/articles/11187708-data-retention-and-privacy-for-enterprise-organizations-and-users"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-08"
     resource: "https://www.perplexity.ai/help-center/en/articles/11844346-enterprise-usage-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-09"
     resource: "https://www.perplexity.ai/help-center/en/articles/12781449-comet-for-enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-10"
     resource: "https://www.perplexity.ai/help-center/en/articles/13529668-comet-policies-and-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-11"
     resource: "https://www.perplexity.ai/help-center/en/articles/13531023-managing-comet-assistant-permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-12"
     resource: "https://www.perplexity.ai/help-center/en/articles/13617928-comet-telemetry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-13"
     resource: "https://www.perplexity.ai/help-center/en/articles/13654357-memory-for-enterprise-organizations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-14"
     resource: "https://www.perplexity.ai/help-center/en/articles/13901210-computer-for-enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-15"
     resource: "https://www.perplexity.ai/help-center/en/articles/13915507-adding-custom-remote-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-16"
     resource: "https://www.perplexity.ai/help-center/en/articles/14092010-configuring-network-firewall-policy-for-computer"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-17"
     resource: "https://www.perplexity.ai/help-center/en/articles/14855310-computer-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-18"
     resource: "https://www.perplexity.ai/help-center/en/articles/20260716-using-custom-api-credentials-in-computer"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-19"
     resource: "https://www.perplexity.ai/help-center/en/articles/14017067-understanding-the-data-map"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-20"
     resource: "https://www.perplexity.ai/help-center/en/articles/13901296-how-credits-work-for-enterprise-organizations-admin-guide"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-21"
     resource: "https://www.perplexity.ai/help-center/en/articles/12067853-introduction-to-organization-admins"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-22"
     resource: "https://www.perplexity.ai/help-center/en/articles/10673197-perplexity-connectors-for-enterprise-frequently-asked-questions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-23"
     resource: "https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-24"
     resource: "https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-25"
     resource: "https://www.perplexity.ai/help-center/en/articles/14714627-getting-started-with-fedramp-20x-secure-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-26"
     resource: "https://www.perplexity.ai/help-center/comet/en/articles/12867415-comet-assistant-privacy-data-use"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-27"
     resource: "https://www.perplexity.ai/help-center/en/articles/12569435-microsoft-365-connector-sharepoint-and-onedrive"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-28"
     resource: "https://www.perplexity.ai/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-29"
     resource: "https://www.perplexity.ai/changelog/computer-in-email-gpt-5-6-terra-luna-and-grok-4-6"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-30"
     resource: "https://www.perplexity.ai/changelog/effort-mode-gpt-6-astra-and-skills-marketplace"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-31"
     resource: "https://www.perplexity.ai/changelog/what-we-shipped---february-6th-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-32"
     resource: "https://www.perplexity.ai/changelog/improved-computer-models-and-enterprise-updates---may-4-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-33"
     resource: "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-34"
     resource: "https://www.perplexity.ai/help-center/en/articles/19700001-what-is-brain"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-35"
     resource: "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-36"
     resource: "https://www.perplexity.ai/changelog"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-37"
     resource: "https://www.perplexity.ai/help-center/en/articles/19800004-work-with-local-files-and-folders"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "perplexity-enterprise-38"
     resource: "https://www.perplexity.ai/changelog/deep-research-command-panel-forking-inline-actions-and-enterprise-controls"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Perplexity Enterprise and Comet cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

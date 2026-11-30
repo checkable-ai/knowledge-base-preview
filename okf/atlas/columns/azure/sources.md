@@ -15,157 +15,211 @@ sources:
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/enable-agent-to-agent-endpoint"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-ai-gateway"
     resource: "https://learn.microsoft.com/en-us/azure/api-management/ai-gateway-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-compliance"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/control-plane/how-to-manage-compliance-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-containers"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-introduction"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-discovery"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-security-posture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-evals"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-hosted"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-identity"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-lifecycle"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/development-lifecycle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-mcp"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/model-context-protocol"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-memory"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-network"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/networking-options"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-overview"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-owner"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/agent-owners-sponsors-managers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-publish"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/agent-applications"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-redteam"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-runtime"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-search"
     resource: "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-toolbox"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "az-trace"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-r18-01"
     resource: "https://learn.microsoft.com/en-us/azure/container-apps/sessions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-r18-02"
     resource: "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/virtual-networks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-r18-03"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/disable-agent-identities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-r18-04"
     resource: "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/code-interpreter"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-r18-05"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-ccsl-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "azure-r18-06"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "azure-r18-07"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-0195b7e4a5b8"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-inventory"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2c976683a113"
     resource: "https://learn.microsoft.com/en-us/purview/data-governance-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4f0680f84561"
     resource: "https://learn.microsoft.com/en-us/azure/machine-learning/concept-vulnerability-management?view=azureml-api-2"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7d8ea5a387d4"
     resource: "https://learn.microsoft.com/en-us/security/security-for-ai/discover"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-93cea7073958"
+    resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a6262a47bcb0"
     resource: "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/logs-data-export"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b882741c6a91"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/regulatory-compliance-dashboard"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-c20ab1cdc313"
+    resource: "https://learn.microsoft.com/en-us/purview/ai-azure-foundry"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-cc1bb2109ce4"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/human-evaluation?view=foundry"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d42c7787fb8a"
     resource: "https://learn.microsoft.com/en-us/azure/ai-gateway/concepts"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ee49fbb6802f"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/faq"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f57d655cf374"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-fb2abdf30794"
     resource: "https://learn.microsoft.com/en-us/azure/governance/policy/concepts/exemption-structure"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Azure cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -418,6 +472,14 @@ Every source the Azure cells cite, with its tier from the knowledge base's sourc
 - Checked: not recorded
 - Cited by: [c7-9](c7-9.md)
 
+### confirm-93cea7073958
+
+- Title: Quoted by the confirm agents
+- URL: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c7-2](c7-2.md)
+
 ### confirm-a6262a47bcb0
 
 - Title: Quoted by the confirm agents
@@ -433,6 +495,14 @@ Every source the Azure cells cite, with its tier from the knowledge base's sourc
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c6-11](c6-11.md)
+
+### confirm-c20ab1cdc313
+
+- Title: Quoted by the confirm agents
+- URL: https://learn.microsoft.com/en-us/purview/ai-azure-foundry
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-3](c3-3.md)
 
 ### confirm-cc1bb2109ce4
 

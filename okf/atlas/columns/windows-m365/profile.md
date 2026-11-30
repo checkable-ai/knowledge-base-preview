@@ -14,9 +14,16 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id windows-m365"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Copilot Studio, Agent 365, Microsoft 365, Purview and Windows controls, including the announced Microsoft 365 Copilot in-country data processing for Australia. Product, licence and tenant boundaries are recorded per finding.
@@ -27,8 +34,8 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 26 |
-| not-covered | 19 |
+| covered | 27 |
+| not-covered | 18 |
 | partial | 1 |
 
 | Verification state | Cells |
@@ -72,7 +79,7 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | [Infrastructure](c5-4.md) | Observability & Explainability | covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | covered | verified | yes |
 | [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
-| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |
+| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | covered | verified | yes |
 | [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | not-covered | verified | yes |

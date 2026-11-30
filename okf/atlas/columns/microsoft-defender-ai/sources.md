@@ -15,105 +15,136 @@ sources:
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-01"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-02"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-security-posture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-04"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-05"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-06"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-inventory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-07"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-08"
     resource: "https://learn.microsoft.com/en-us/security/security-for-ai/security-dashboard-for-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-10"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-ai-workloads"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-11"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-model-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-12"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-13"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-14"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-15"
     resource: "https://learn.microsoft.com/en-us/defender-cloud-apps/applications-inventory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-16"
     resource: "https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-17"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/governance-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-18"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-19"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-regulatory-compliance-standards"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-20"
     resource: "https://learn.microsoft.com/en-us/azure/defender-for-cloud/gain-end-user-context-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-r18-01"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-r18-02"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-r18-03"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-r18-04"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-defender-ai-r18-05"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "microsoft-defender-ai-r18-06"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/data-storage-privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Defender for AI and Defender XDR cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

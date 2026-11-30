@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id cloudflare-ai-security"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Cloudflare AI Gateway for model traffic, MCP server portals with Access and Gateway (including DLP and shadow MCP detection), and AI Security for Apps (formerly Firewall for AI) on the WAF, as documented at October 2026.

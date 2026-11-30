@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id mulesoft-agent-fabric"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 MuleSoft's (Salesforce) Agent Fabric (Agent Registry and provider scanners, Agent Broker, Agent Visualizer, rogue agent detection and kill switch, external vault credentials) and Omni Gateway (Model Proxy, MCP, A2A and LLM policies), with the MCP Bridge, MCP and A2A connectors and Australia Cloud hosting. The Salesforce Agentforce column (salesforce) also holds earlier MuleSoft Agent Fabric findings for c3-4, c4-4, c5-5, c6-1 and c7-9.
@@ -27,8 +29,8 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 10 |
-| not-covered | 31 |
+| covered | 12 |
+| not-covered | 29 |
 | out-of-scope | 5 |
 
 | Verification state | Cells |
@@ -59,7 +61,7 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Agent Local Scopes](c1-1.md) | Authorisation | out-of-scope | verified | yes |
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
-| [Agent Provisioning](c1-4.md) | Authorisation | not-covered | verified | yes |
+| [Agent Provisioning](c1-4.md) | Authorisation | covered | verified | yes |
 | [Agent Orchestration](c2-1.md) | Runtime | not-covered | verified | yes |
 | [Inference](c2-2.md) | Runtime | not-covered | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | not-covered | verified | yes |
@@ -69,7 +71,7 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
-| [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
+| [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | not-covered | verified | yes |
 | [Behavioural](c5-2.md) | Observability & Explainability | covered | verified | yes |

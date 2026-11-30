@@ -15,125 +15,156 @@ sources:
     resource: "https://docs.hiddenlayer.ai/docs/integrations/overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-02"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agentic/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-03"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agentic/policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-04"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agentic/sessions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-05"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agentic/policy_outcomes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-06"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agentic/integrations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-07"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agent_harness/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-08"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agent_harness/architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-09"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-10"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/projects"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-11"
     resource: "https://docs.hiddenlayer.ai/docs/products/supply-chain/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-12"
     resource: "https://docs.hiddenlayer.ai/docs/products/supply-chain/console/supply_chain_policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-13"
     resource: "https://docs.hiddenlayer.ai/docs/products/supply-chain/aibom/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-14"
     resource: "https://docs.hiddenlayer.ai/docs/products/supply-chain/console/supply_chain_model_intelligence"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-15"
     resource: "https://docs.hiddenlayer.ai/docs/products/supply-chain/console/supply_chain_models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-16"
     resource: "https://docs.hiddenlayer.ai/docs/products/console/asset_discovery_discovered_assets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-17"
     resource: "https://docs.hiddenlayer.ai/docs/products/console/releasenotes_discovery"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-18"
     resource: "https://docs.hiddenlayer.ai/docs/products/console/audit_log"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-19"
     resource: "https://docs.hiddenlayer.ai/docs/products/console/reports_overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-20"
     resource: "https://docs.hiddenlayer.ai/docs/products/console/users"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-21"
     resource: "https://docs.hiddenlayer.ai/docs/integrations/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-22"
     resource: "https://docs.hiddenlayer.ai/docs/resources/data_privacy/runtime_data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-24"
     resource: "https://docs.hiddenlayer.ai/docs/products/ai-attack-simulation/console/attack_simulation_red_teaming"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-25"
     resource: "https://docs.hiddenlayer.ai/docs/products/ai-attack-simulation/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-26"
     resource: "https://docs.hiddenlayer.ai/docs/products/ai-attack-simulation/console/attack_simulation_red_teaming_objectives"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-28"
     resource: "https://docs.hiddenlayer.ai/docs/products/supply-chain/releasenotes"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-r18-01"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agent_harness/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-r18-02"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agent_harness/architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-r18-03"
     resource: "https://docs.hiddenlayer.ai/docs/products/runtime/agentic/policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hiddenlayer-r18-04"
     resource: "https://www.hiddenlayer.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the HiddenLayer cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

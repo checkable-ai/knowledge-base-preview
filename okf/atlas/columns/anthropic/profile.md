@@ -14,9 +14,14 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id anthropic"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Claude APIs, Agent SDK, Claude Code and Managed Agents beta. Hosted and self-hosted responsibilities are assessed separately.
@@ -27,9 +32,9 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 19 |
+| covered | 20 |
 | not-covered | 25 |
-| partial | 2 |
+| partial | 1 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -61,7 +66,7 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
-| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | partial | verified | yes |
+| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |

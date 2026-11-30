@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id openclaw"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 The open source (MIT) OpenClaw personal agent Gateway and runtime from the OpenClaw Foundation, with its sandboxing, tool policy, exec approvals, memory, A2A channel, Policy plugin, ClawHub skills and plugin registry, and the pre-1.0 OpenClaw Enterprise control plane.
@@ -27,15 +29,15 @@ Column group: Agent frameworks. Facts are agent-run. Cells listed as eligible ar
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 16 |
-| escalated | 4 |
-| not-covered | 10 |
-| partial | 16 |
+| covered | 18 |
+| escalated | 2 |
+| not-covered | 11 |
+| partial | 15 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 4 |
-| verified | 42 |
+| contested | 2 |
+| verified | 44 |
 
 ## Products
 
@@ -65,7 +67,7 @@ Column group: Agent frameworks. Facts are agent-run. Cells listed as eligible ar
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
-| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | partial | verified | yes |
+| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | escalated | contested | no |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | partial | verified | yes |
@@ -80,11 +82,11 @@ Column group: Agent frameworks. Facts are agent-run. Cells listed as eligible ar
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | escalated | contested | no |
 | [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | partial | verified | yes |
 | [Third-Party Tool Assurance](c7-6.md) | Agentic MLSecOps | partial | verified | yes |
-| [Data & Feature Stores](c7-8.md) | Agentic MLSecOps | escalated | contested | no |
+| [Data & Feature Stores](c7-8.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [AI Discovery](c7-9.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Asset Registries & Inventory](c6-1.md) | Governance | partial | verified | yes |
-| [Registration & Approval Workflows](c6-2.md) | Governance | escalated | contested | no |
+| [Registration & Approval Workflows](c6-2.md) | Governance | covered | verified | yes |
 | [Posture & Reporting](c6-3.md) | Governance | partial | verified | yes |
 | [Policy Management](c6-4.md) | Governance | not-covered | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | partial | verified | yes |

@@ -11,76 +11,132 @@ tags:
   - "ai-usage-control"
   - "sources"
 sources:
+  - id: "confirm-61f513672427"
+    resource: "https://www.paloaltonetworks.com/sase/prisma-browser-secure-agentic-browsing"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-967ee2b4dff5"
+    resource: "https://www.paloaltonetworks.com/blog/sase/ai-agent-browser-security-for-desktop-agents-prisma-browser/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-a0721dc4d3e1"
+    resource: "https://www.paloaltonetworks.com/blog/2025/05/advancing-cybersecurity-in-australia/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-01"
     resource: "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/prisma-browser/prisma-browser-administration.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-02"
     resource: "https://docs.paloaltonetworks.com/prisma-browser/administration/manage-prisma-browser-policy-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-03"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/getting-started/introducing-ai-access-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-04"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/administration/discover-risks-posed-by-genai-apps"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-05"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/administration/create-custom-security-policy-rules-to-control-genai-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-06"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/administration/tag-genai-apps"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-07"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/administration/generate-an-ai-access-security-report"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-08"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/administration/genai-prompt-analysis"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-09"
     resource: "https://docs.paloaltonetworks.com/ai-access-security/new-features/by-date/ai-access-security/august-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-11"
     resource: "https://www.paloaltonetworks.com/blog/sase/prisma-browser-where-agentic-ai-meets-enterprise-grade-security"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-12"
     resource: "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-unveils-the-industry-s-most-secure-browser-built-for-agentic-ai"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-r18-01"
     resource: "https://www.paloaltonetworks.com/blog/sase/prisma-browser-where-agentic-ai-meets-enterprise-grade-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-r18-02"
     resource: "https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/prisma-browser/prisma-browser-administration.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-r18-03"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-r18-04"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-browser-sase-ai-access-r18-05"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/iso-27000-series"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Prisma Browser and Prisma SASE AI Access Security cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-61f513672427
+
+- Title: Quoted by the confirm agents
+- URL: https://www.paloaltonetworks.com/sase/prisma-browser-secure-agentic-browsing
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-3](c1-3.md)
+
+### confirm-967ee2b4dff5
+
+- Title: Quoted by the confirm agents
+- URL: https://www.paloaltonetworks.com/blog/sase/ai-agent-browser-security-for-desktop-agents-prisma-browser/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-2](c1-2.md), [c4-3](c4-3.md)
+
+### confirm-a0721dc4d3e1
+
+- Title: Quoted by the confirm agents
+- URL: https://www.paloaltonetworks.com/blog/2025/05/advancing-cybersecurity-in-australia/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-13](c6-13.md)
 
 ### prisma-browser-sase-ai-access-01
 

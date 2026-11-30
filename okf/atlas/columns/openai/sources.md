@@ -15,145 +15,184 @@ sources:
     resource: "https://developers.openai.com/api/docs/guides/agents/sandboxes"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-741ffdc189ae"
     resource: "https://developers.openai.com/api/docs/guides/data-residency"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9c17bb90d9fd"
     resource: "https://developers.openai.com/api/docs/guides/safety-checks/misalignment-monitoring"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-fdb2743cf863"
     resource: "https://developers.openai.com/api/reference/resources/beta/subresources/agents/methods/list"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "oa-admin"
     resource: "https://developers.openai.com/api/docs/guides/admin-apis"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-agents"
     resource: "https://developers.openai.com/api/docs/guides/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-approvals"
     resource: "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-architecture"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-computer"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-controls"
     resource: "https://developers.openai.com/api/docs/guides/terraform/project-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-data"
     resource: "https://developers.openai.com/api/docs/guides/your-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-evals"
     resource: "https://developers.openai.com/api/docs/guides/agent-evals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-federation"
     resource: "https://developers.openai.com/api/docs/guides/workload-identity-federation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-hosted"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-mcp"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-models"
     resource: "https://developers.openai.com/api/docs/models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-rbac"
     resource: "https://developers.openai.com/api/docs/guides/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-redteam"
     resource: "https://developers.openai.com/api/docs/guides/red-teaming"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-response-mcp"
     resource: "https://developers.openai.com/api/docs/guides/tools-connectors-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-sandbox"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/environments/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-sdk"
     resource: "https://developers.openai.com/api/docs/guides/agents/sdk"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-sessions"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/sessions/manage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-state"
     resource: "https://developers.openai.com/api/docs/guides/conversation-state"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-trace"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/tracing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-usage"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oa-vault"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/tools/vaults"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-od-c6-13"
     resource: "https://trust.openai.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-01"
     resource: "https://developers.openai.com/codex/sandboxing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-02"
     resource: "https://developers.openai.com/codex/cloud/internet-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-03"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/environments/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-04"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-05"
     resource: "https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-06"
     resource: "https://developers.openai.com/api/docs/guides/background"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-r18-07"
     resource: "https://openai.com/security-and-privacy/"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "openai-r18-08"
     resource: "https://openai.com/product-compliance-status/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OpenAI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

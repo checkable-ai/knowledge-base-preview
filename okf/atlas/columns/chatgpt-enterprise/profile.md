@@ -14,9 +14,14 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id chatgpt-enterprise"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 OpenAI ChatGPT Business (formerly Team), Enterprise and Edu workspaces, covering chat, projects, memory, GPTs, apps and custom MCP, ChatGPT Work and workspace agents, Codex, the Admin Console and the Compliance Platform.

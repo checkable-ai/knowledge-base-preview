@@ -12,7 +12,7 @@ tags:
 sources: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 These rules govern every page in this tree. The tree is generated, so a page is never edited by hand. A rerun on the

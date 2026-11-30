@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id snyk-ai-security"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Snyk Evo covering AI-SPM, Agentic Development Security (Agent Supply Chain Security, Agent Behavior Governance and Snyk Studio), Continuous Offensive Security with AI pentesting, the Claude Enterprise integration and the open-source Agent Scan from the Invariant Labs acquisition.

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id veza"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Veza's identity security and governance platform, built on the Access Graph, covering AI Agent Security, NHI Security, Access Agents, Access Requests, Access Reviews and Lifecycle Management. Veza is now part of ServiceNow and is described as the agent identity control plane for ServiceNow AI Control Tower.
@@ -27,15 +29,15 @@ Column group: Identity, access and secrets. Facts are agent-run. Cells listed as
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 6 |
-| escalated | 8 |
-| not-covered | 24 |
-| partial | 8 |
+| covered | 7 |
+| escalated | 7 |
+| not-covered | 25 |
+| partial | 7 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 8 |
-| verified | 38 |
+| contested | 7 |
+| verified | 39 |
 
 ## Products
 
@@ -87,13 +89,13 @@ Column group: Identity, access and secrets. Facts are agent-run. Cells listed as
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Asset Registries & Inventory](c6-1.md) | Governance | covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | not-covered | verified | yes |
-| [Posture & Reporting](c6-3.md) | Governance | partial | verified | yes |
+| [Posture & Reporting](c6-3.md) | Governance | covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | not-covered | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
 | [Ownership & Accountability](c6-6.md) | Governance | covered | verified | yes |
 | [Risk Assessment & Classification](c6-7.md) | Governance | partial | verified | yes |
 | [Change & Release Governance](c6-8.md) | Governance | not-covered | verified | yes |
-| [Exceptions & Risk Acceptance](c6-9.md) | Governance | escalated | contested | no |
+| [Exceptions & Risk Acceptance](c6-9.md) | Governance | not-covered | verified | yes |
 | [Data Lifecycle Governance](c6-10.md) | Governance | not-covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | partial | verified | yes |
 | [Third-Party Governance](c6-12.md) | Governance | not-covered | verified | yes |

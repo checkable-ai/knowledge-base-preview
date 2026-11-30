@@ -14,9 +14,15 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id chrome-enterprise-premium"
+    source_kind: "kb-record"
+jurisdictions:
+  - "in"
+  - "us"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Google's paid enterprise browser security tier, researched with the Chrome Enterprise Core policies and Gemini in Chrome enterprise controls it relies on, from release notes Chrome 141 to 156.

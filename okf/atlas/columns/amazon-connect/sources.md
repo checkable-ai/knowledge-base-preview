@@ -15,161 +15,209 @@ sources:
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/connect-ai-agent.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-03"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-in-connect.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-04"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/use-orchestration-ai-agent.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-05"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-mcp-tools.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-06"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/3p-apps-mcp-server.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-07"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-security-profile-permissions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-08"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/create-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-09"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/create-ai-guardrails.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-10"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/a2a-setup-external.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-11"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/a2a-setup-1p.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-13"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/a2a-trace-enforcement.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-14"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-traces.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-15"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/monitor-ai-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-16"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-metrics.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-17"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/upgrade-models-ai-prompts-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-18"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-session.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-19"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/acxd.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-20"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/acxd-versioning.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-21"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/acxd-audit.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-22"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/acxd-guardrails.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-23"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/acxd-testing.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-24"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/testing-simulation.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-25"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/redaction-message-processing.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-26"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/compliance-validation.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-27"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/logging-using-cloudtrail.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-28"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/agentic-self-service.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-29"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/load-and-penetration-testing.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-30"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/multiple-knowledge-base-setup-and-content-segmentation.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-31"
     resource: "https://docs.aws.amazon.com/connect/latest/APIReference/API_amazon-q-connect_UserInteractionConfiguration.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-32"
     resource: "https://docs.aws.amazon.com/connect/latest/APIReference/API_amazon-q-connect_ToolConfiguration.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-34"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/generative-ai-performance-evaluations.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-35"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/agentic-assistance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-r18-01"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-security-profile-permissions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-r18-02"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/agentic-self-service.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-r18-03"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-mcp-tools.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-connect-r18-04"
     resource: "https://aws.amazon.com/compliance/services-in-scope/IRAP/"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "amazon-connect-r18-06"
     resource: "https://aws.amazon.com/blogs/security/2026-phase-1a-irap-report-is-now-available-on-aws-artifact-for-australian-customers/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "amazon-connect-r18-07"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-in-connect.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-9a111824c930"
     resource: "https://docs.aws.amazon.com/connect/latest/adminguide/ai-agent-mcp-tools.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "ca"
+  - "cth"
+  - "eu-lu"
+  - "in"
+  - "jp"
+  - "nsw"
+  - "nz"
+  - "us-wa"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Amazon Connect Customer cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

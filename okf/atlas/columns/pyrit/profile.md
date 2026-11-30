@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id pyrit"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft's open-source Python Risk Identification Tool for generative AI red teaming (docs version 1.1.0), including the CoPyRIT GUI and its use inside the Microsoft Foundry AI Red Teaming Agent.

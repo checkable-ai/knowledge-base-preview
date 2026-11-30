@@ -15,121 +15,151 @@ sources:
     resource: "https://mlflow.org/docs/latest/genai/mcp-registry/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-df91aa942c79"
     resource: "https://mlflow.org/docs/latest/genai/eval-monitor/ai-insights/detect-issues/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "mlflow-01"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-02"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/guardrails/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-03"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/budget-alerts-limits/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-04"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/usage-tracking/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-05"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/api-keys/create-and-manage/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-06"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/traffic-routing-fallbacks/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-07"
     resource: "https://mlflow.org/docs/latest/self-hosting/security/basic-http-auth/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-09"
     resource: "https://mlflow.org/docs/latest/genai/tracing/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-10"
     resource: "https://mlflow.org/docs/latest/genai/tracing/observe-with-traces/masking/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-11"
     resource: "https://mlflow.org/docs/latest/genai/tracing/track-users-sessions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-13"
     resource: "https://mlflow.org/docs/latest/genai/tracing/opentelemetry/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-14"
     resource: "https://mlflow.org/docs/latest/genai/tracing/observe-with-traces/archive-traces/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-15"
     resource: "https://mlflow.org/docs/latest/genai/assessments/feedback/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-16"
     resource: "https://mlflow.org/docs/latest/genai/assessments/review-queues/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-17"
     resource: "https://mlflow.org/docs/latest/genai/eval-monitor/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-18"
     resource: "https://mlflow.org/docs/latest/genai/eval-monitor/automatic-evaluations/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-19"
     resource: "https://mlflow.org/docs/latest/genai/eval-monitor/scorers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-20"
     resource: "https://mlflow.org/docs/latest/genai/prompt-registry/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-21"
     resource: "https://mlflow.org/docs/latest/ml/model-registry/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-22"
     resource: "https://mlflow.org/docs/latest/self-hosting/webhooks/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-23"
     resource: "https://mlflow.org/docs/latest/genai/version-tracking/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-24"
     resource: "https://mlflow.org/docs/latest/genai/mcp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-25"
     resource: "https://docs.databricks.com/aws/en/ai-gateway/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-26"
     resource: "https://docs.databricks.com/aws/en/machine-learning/manage-model-lifecycle/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-r18-01"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/budget-alerts-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-r18-02"
     resource: "https://mlflow.org/docs/latest/genai/governance/ai-gateway/endpoints/create-and-manage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mlflow-r18-03"
     resource: "https://docs.databricks.com/aws/en/security/privacy/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the MLflow cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

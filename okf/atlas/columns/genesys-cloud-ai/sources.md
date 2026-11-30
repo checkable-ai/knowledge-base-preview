@@ -15,157 +15,201 @@ sources:
     resource: "https://help.genesys.cloud/articles/set-up-tools-for-an-agentic-virtual-agent/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-937b592d29eb"
+    resource: "https://help.genesys.cloud/articles/configure-the-external-a2a-server-integration/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-01"
     resource: "https://help.genesys.cloud/378859"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-02"
     resource: "https://help.genesys.cloud/409064"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-03"
     resource: "https://help.genesys.cloud/409108"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-04"
     resource: "https://help.genesys.cloud/408935"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-05"
     resource: "https://help.genesys.cloud/408957"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-06"
     resource: "https://help.genesys.cloud/articles/configure-a2a-connections-for-an-agentic-virtual-agent/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-07"
     resource: "https://help.genesys.cloud/426754"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-08"
     resource: "https://help.genesys.cloud/articles/about-external-agentic-integrations/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-09"
     resource: "https://help.genesys.cloud/425106"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-10"
     resource: "https://help.genesys.cloud/409104"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-11"
     resource: "https://help.genesys.cloud/409057"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-12"
     resource: "https://help.genesys.cloud/409012"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-13"
     resource: "https://help.genesys.cloud/articles/manage-an-agentic-virtual-agent/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-14"
     resource: "https://help.genesys.cloud/427881"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-15"
     resource: "https://github.com/purecloudlabs/genesys-ava-skills"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-17"
     resource: "https://help.genesys.cloud/379241"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-18"
     resource: "https://help.genesys.cloud/376765"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-19"
     resource: "https://help.genesys.cloud/faqs/how-does-genesys-cloud-copilot-ensure-trust-and-control/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-20"
     resource: "https://help.genesys.cloud/articles/about-genesys-cloud-copilot/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-21"
     resource: "https://help.genesys.cloud/426624"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-22"
     resource: "https://help.genesys.cloud/418357"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-23"
     resource: "https://help.genesys.cloud/articles/about-the-audit-log-viewer/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-24"
     resource: "https://help.genesys.cloud/faqs/category/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-25"
     resource: "https://help.genesys.cloud/faqs/how-does-genesys-cloud-handle-credentials/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-26"
     resource: "https://help.genesys.cloud/articles/create-an-oauth-client/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-27"
     resource: "https://help.genesys.cloud/articles/supported-security-standards/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-28"
     resource: "https://help.genesys.cloud/articles/retention-period-for-analytics-data-and-recording/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-29"
     resource: "https://help.genesys.cloud/articles/ai-token-billing/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-30"
     resource: "https://help.genesys.cloud/311798"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-31"
     resource: "https://help.genesys.cloud/articles/view-version-history-call-flow/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-36"
     resource: "https://help.genesys.cloud/announcements/genesys-cloud/copilot-administrators-can-manage-ai-agents-in-ai-studio/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-r18-01"
     resource: "https://help.genesys.cloud/articles/supported-security-standards/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-r18-02"
     resource: "https://www.genesys.com/en-sg/company/newsroom/announcements/genesys-cloud-cx-can-now-be-operated-to-irap-protected-level-to-optimise-customer-experience-for-australian-government-agencies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-r18-03"
     resource: "https://www.genesys.com/en-sg/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-r18-05"
     resource: "https://help.genesys.cloud/announcements/genesys-cloud/copilot-administrators-can-manage-ai-agents-in-ai-studio/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-r18-06"
     resource: "https://help.genesys.cloud/faqs/how-does-genesys-cloud-copilot-ensure-trust-and-control/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "genesys-cloud-ai-r18-07"
     resource: "https://help.genesys.cloud/articles/manage-an-agentic-virtual-agent/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Genesys Cloud AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -177,6 +221,14 @@ Every source the Genesys Cloud AI cells cite, with its tier from the knowledge b
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c3-2](c3-2.md)
+
+### confirm-937b592d29eb
+
+- Title: Quoted by the confirm agents
+- URL: https://help.genesys.cloud/articles/configure-the-external-a2a-server-integration/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c4-4](c4-4.md)
 
 ### genesys-cloud-ai-01
 

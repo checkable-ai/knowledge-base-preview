@@ -15,121 +15,151 @@ sources:
     resource: "https://www.alibabacloud.com/help/en/model-studio/permission-management-overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-02"
     resource: "https://www.alibabacloud.com/help/en/model-studio/data-retention-policy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-03"
     resource: "https://www.alibabacloud.com/help/en/model-studio/privacy-notice.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-04"
     resource: "https://www.alibabacloud.com/help/en/model-studio/regions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-05"
     resource: "https://www.alibabacloud.com/help/en/model-studio/model-telemetry.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-06"
     resource: "https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-08"
     resource: "https://www.alibabacloud.com/help/en/model-studio/mcp.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-09"
     resource: "https://www.alibabacloud.com/help/en/model-studio/qwen-code-interpreter.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-10"
     resource: "https://www.alibabacloud.com/help/en/model-studio/single-agent-application.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-11"
     resource: "https://www.alibabacloud.com/help/en/model-studio/workflow-application.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-12"
     resource: "https://www.alibabacloud.com/help/en/model-studio/model-routing.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-13"
     resource: "https://www.alibabacloud.com/help/en/model-studio/openai-compatible-conversations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-14"
     resource: "https://www.alibabacloud.com/help/en/model-studio/bill-query-and-cost-management.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-15"
     resource: "https://www.alibabacloud.com/help/en/model-studio/plugins.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-16"
     resource: "https://www.alibabacloud.com/help/en/model-studio/custom-plug-ins.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-17"
     resource: "https://www.alibabacloud.com/help/en/model-studio/qwen-and-wan-training-data-disclosure.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-18"
     resource: "https://www.alibabacloud.com/help/en/model-studio/model-release-notes.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-19"
     resource: "https://docs.qwencloud.com/developer-guides/administration/workspace.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-20"
     resource: "https://docs.qwencloud.com/developer-guides/administration/api-keys.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-22"
     resource: "https://docs.qwencloud.com/developer-guides/security-compliance/audit-logs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-24"
     resource: "https://docs.qwencloud.com/developer-guides/evaluation/overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-25"
     resource: "https://docs.qwencloud.com/token-plan/team/team-management.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-26"
     resource: "https://github.com/QwenLM/Qwen3.8"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-27"
     resource: "https://www.alibabacloud.com/help/en/model-studio/update-model-rate-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-r18-01"
     resource: "https://docs.qwencloud.com/developer-guides/administration/api-keys.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-r18-02"
     resource: "https://www.alibabacloud.com/help/en/model-studio/qwen-code-interpreter.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-r18-03"
     resource: "https://www.alibabacloud.com/help/en/model-studio/permission-management-overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "alibaba-qwen-r18-04"
     resource: "https://www.alibabacloud.com/trust-center/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-80b6b20bc4ac"
     resource: "https://www.alibabacloud.com/help/en/model-studio/privacy-notice.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Alibaba Qwen (Model Studio and QwenCloud) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

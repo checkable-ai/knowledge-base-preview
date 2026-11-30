@@ -15,157 +15,196 @@ sources:
     resource: "https://learn.chatgpt.com/docs/hooks"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "openai-codex-01"
     resource: "https://learn.chatgpt.com/docs/enterprise/admin-setup"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-02"
     resource: "https://learn.chatgpt.com/docs/enterprise/managed-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-03"
     resource: "https://learn.chatgpt.com/docs/enterprise/agent-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-04"
     resource: "https://learn.chatgpt.com/docs/agent-approvals-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-05"
     resource: "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-06"
     resource: "https://learn.chatgpt.com/docs/environments/cloud-environments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-07"
     resource: "https://learn.chatgpt.com/docs/enterprise/compliance-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-08"
     resource: "https://learn.chatgpt.com/docs/enterprise/access-tokens"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-09"
     resource: "https://learn.chatgpt.com/docs/enterprise/service-accounts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-10"
     resource: "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-11"
     resource: "https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-12"
     resource: "https://learn.chatgpt.com/docs/enterprise/prisma-airs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-13"
     resource: "https://learn.chatgpt.com/docs/enterprise/governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-14"
     resource: "https://learn.chatgpt.com/docs/enterprise/usage-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-15"
     resource: "https://learn.chatgpt.com/docs/enterprise/analytics-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-16"
     resource: "https://learn.chatgpt.com/docs/enterprise/cloud-local-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-17"
     resource: "https://learn.chatgpt.com/docs/agent-configuration/subagents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-18"
     resource: "https://learn.chatgpt.com/docs/customization/memories"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-19"
     resource: "https://learn.chatgpt.com/docs/hooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-20"
     resource: "https://learn.chatgpt.com/docs/extend/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-21"
     resource: "https://learn.chatgpt.com/docs/sandboxing/auto-review"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-22"
     resource: "https://learn.chatgpt.com/docs/config-file/config-advanced"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-23"
     resource: "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-24"
     resource: "https://learn.chatgpt.com/docs/enterprise/user-lifecycle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-25"
     resource: "https://learn.chatgpt.com/docs/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-26"
     resource: "https://learn.chatgpt.com/docs/code-review"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-27"
     resource: "https://learn.chatgpt.com/docs/enterprise/plugin-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-28"
     resource: "https://learn.chatgpt.com/docs/enterprise/manage-app-updates"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-29"
     resource: "https://learn.chatgpt.com/docs/cloud/internet-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-01"
     resource: "https://learn.chatgpt.com/docs/agent-approvals-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-02"
     resource: "https://learn.chatgpt.com/docs/enterprise/agent-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-03"
     resource: "https://learn.chatgpt.com/docs/enterprise/user-lifecycle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-04"
     resource: "https://learn.chatgpt.com/docs/enterprise/access-tokens"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-05"
     resource: "https://learn.chatgpt.com/docs/developer-commands.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-06"
     resource: "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-07"
     resource: "https://trust.openai.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-codex-r18-08"
     resource: "https://openai.com/product-compliance-status/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OpenAI Codex cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

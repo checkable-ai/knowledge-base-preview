@@ -15,53 +15,66 @@ sources:
     resource: "https://doc.workday.com/admin-guide/en-us/workday-ai/agent-security/concept--agent-security.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "workday-01"
     resource: "https://doc.workday.com/content/dam/fmdita-outputs/pdfs/admin-guide/en-us/Admin-Guide-Workday-AI.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-02"
     resource: "https://doc.workday.com/admin-guide/en-us/workday-ai/agents/agent-security/concept--agent-security.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-03"
     resource: "https://doc.workday.com/admin-guide/en-us/workday-ai/agents/setup-considerations--agent-system-of-record.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-04"
     resource: "https://doc.workday.com/admin-guide/en-us/workday-ai/agents/agent-security/concept--agent-interaction-policy.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-05"
     resource: "https://www.workday.com/content/dam/web/en-us/documents/datasheets/asor-datasheet-enus.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-06"
     resource: "https://www.workday.com/en-us/artificial-intelligence/responsible-ai-practices.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-07"
     resource: "https://www.workday.com/en-au/artificial-intelligence/responsible-ai.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-08"
     resource: "https://newsroom.workday.com/2025-06-12-Workday-Achieves-Top-AI-Certifications,-Reinforcing-Commitment-to-Responsible-AI"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "workday-r18-01"
     resource: "https://doc.workday.com/content/dam/fmdita-outputs/pdfs/admin-guide/en-us/Admin-Guide-Workday-AI.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-r18-02"
     resource: "https://doc.workday.com/admin-guide/en-us/workday-ai/agents/agent-security/concept--agent-security.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "workday-r18-03"
     resource: "https://www.workday.com/en-au/why-workday/trust/compliance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Workday AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

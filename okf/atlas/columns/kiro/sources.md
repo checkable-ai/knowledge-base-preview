@@ -15,189 +15,244 @@ sources:
     resource: "https://kiro.dev/docs/custom-agents/configuration-reference/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-12f62608f953"
     resource: "https://kiro.dev/docs/crew/bots/manage-bots/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5e8f78759a08"
     resource: "https://kiro.dev/docs/enterprise/enterprise-management/getting-started/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9aba3e32fcb6"
     resource: "https://kiro.dev/docs/mcp/security/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a1fac708a3df"
     resource: "https://kiro.dev/docs/web/using-the-agent/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b610b4c9daff"
     resource: "https://kiro.dev/docs/memory/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "kiro-01"
     resource: "https://kiro.dev/enterprise/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-03"
     resource: "https://kiro.dev/docs/enterprise/governance/permissions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-04"
     resource: "https://kiro.dev/docs/enterprise/governance/mcp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-05"
     resource: "https://kiro.dev/docs/enterprise/governance/model/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-06"
     resource: "https://kiro.dev/docs/enterprise/governance/web-tools/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-07"
     resource: "https://kiro.dev/docs/enterprise/governance/api-keys/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-08"
     resource: "https://kiro.dev/docs/permissions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-09"
     resource: "https://kiro.dev/docs/enterprise/monitor-and-track/user-activity/opentelemetry/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-10"
     resource: "https://kiro.dev/docs/enterprise/monitor-and-track/prompt-logging/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-11"
     resource: "https://kiro.dev/docs/enterprise/monitor-and-track/user-activity/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-12"
     resource: "https://kiro.dev/docs/enterprise/monitor-and-track/dashboard/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-13"
     resource: "https://kiro.dev/docs/enterprise/monitor-and-track/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-14"
     resource: "https://kiro.dev/docs/privacy-and-security/data-protection/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-15"
     resource: "https://kiro.dev/docs/privacy-and-security/compliance-validation/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-16"
     resource: "https://kiro.dev/docs/enterprise/iam/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-17"
     resource: "https://kiro.dev/docs/enterprise/subscription-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-20"
     resource: "https://kiro.dev/docs/privacy-and-security/vpc-endpoints/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-21"
     resource: "https://kiro.dev/docs/enterprise/managed-updates/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-22"
     resource: "https://kiro.dev/docs/mcp/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-23"
     resource: "https://kiro.dev/docs/powers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-24"
     resource: "https://kiro.dev/docs/steering/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-25"
     resource: "https://kiro.dev/docs/hooks/types/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-26"
     resource: "https://kiro.dev/docs/cli/v3/agent-config/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-27"
     resource: "https://kiro.dev/docs/cli/chat/session-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-28"
     resource: "https://kiro.dev/docs/web/memory/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-29"
     resource: "https://kiro.dev/docs/web/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-30"
     resource: "https://kiro.dev/docs/web/sandbox/internet-access/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-31"
     resource: "https://kiro.dev/docs/web/sandbox/environment-variables/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-32"
     resource: "https://kiro.dev/docs/web/github/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-33"
     resource: "https://kiro.dev/docs/web/autonomous-mode/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-34"
     resource: "https://kiro.dev/docs/crew/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-36"
     resource: "https://kiro.dev/docs/crew/features/subagents/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-37"
     resource: "https://kiro.dev/docs/models/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-01"
     resource: "https://kiro.dev/docs/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-02"
     resource: "https://kiro.dev/docs/web/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-03"
     resource: "https://kiro.dev/docs/web/sandbox/internet-access/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-04"
     resource: "https://kiro.dev/docs/crew/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-05"
     resource: "https://kiro.dev/docs/enterprise/subscription-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-06"
     resource: "https://kiro.dev/docs/privacy-and-security/compliance-validation/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "kiro-r18-07"
     resource: "https://aws.amazon.com/compliance/services-in-scope/IRAP/"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "ca"
+  - "cth"
+  - "eu-lu"
+  - "in"
+  - "jp"
+  - "nsw"
+  - "nz"
+  - "us-wa"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Kiro cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,101 +15,126 @@ sources:
     resource: "https://docs.firecrawl.dev/features/threat-protection"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "firecrawl-01"
     resource: "https://docs.firecrawl.dev/security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-02"
     resource: "https://docs.firecrawl.dev/enterprise.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-04"
     resource: "https://docs.firecrawl.dev/features/key-restrictions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-05"
     resource: "https://docs.firecrawl.dev/features/threat-protection.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-06"
     resource: "https://docs.firecrawl.dev/features/siem.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-07"
     resource: "https://docs.firecrawl.dev/dashboard.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-09"
     resource: "https://docs.firecrawl.dev/features/scrape.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-10"
     resource: "https://docs.firecrawl.dev/features/crawl.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-12"
     resource: "https://docs.firecrawl.dev/features/agent.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-13"
     resource: "https://docs.firecrawl.dev/features/interact.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-15"
     resource: "https://docs.firecrawl.dev/rate-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-16"
     resource: "https://docs.firecrawl.dev/billing.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-17"
     resource: "https://docs.firecrawl.dev/mcp-server/tools.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-18"
     resource: "https://docs.firecrawl.dev/mcp-server/local.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-19"
     resource: "https://docs.firecrawl.dev/contributing/self-host.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-20"
     resource: "https://docs.firecrawl.dev/contributing/open-source-or-cloud.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-21"
     resource: "https://www.firecrawl.dev/privacy-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-22"
     resource: "https://docs.firecrawl.dev/features/pii-redaction.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-23"
     resource: "https://docs.firecrawl.dev/authentication.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-24"
     resource: "https://docs.firecrawl.dev/features/fast-scraping.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-25"
     resource: "https://docs.firecrawl.dev/webhooks/overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-26"
     resource: "https://github.com/firecrawl/firecrawl"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "firecrawl-28"
     resource: "https://docs.firecrawl.dev/features/change-tracking.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Firecrawl cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,137 +15,171 @@ sources:
     resource: "https://learn.microsoft.com/en-us/purview/compliance-manager"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-56d8d6572137"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-573bf427303a"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-map?view=o365-worldwide"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ab184f1eea2f"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-db04c2d4f10a"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f5fc11b6a322"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-actions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-02"
     resource: "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-03"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-registry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-04"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-map"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-06"
     resource: "https://learn.microsoft.com/en-us/purview/ai-agent-365"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-08"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-09"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-10"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-11"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/tooling"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-12"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-tools-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-13"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-14"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/microsoft-opentelemetry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-15"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-tools-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-16"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-17"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-inventory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-18"
     resource: "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-secure-web-ai-gateway-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-19"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-plugins-skills-mcp-servers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-20"
     resource: "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-21"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-byo-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-22"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-details"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-23"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-24"
     resource: "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-25"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-r18-01"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-r18-02"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-r18-03"
     resource: "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-r18-04"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/data-residency-protection-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-365-r18-05"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Agent 365 cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

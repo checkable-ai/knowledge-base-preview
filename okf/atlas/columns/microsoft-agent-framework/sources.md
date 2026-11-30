@@ -15,125 +15,161 @@ sources:
     resource: "https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2aace2774753"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-395e2347a53f"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/manage-hosted-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7ac5809e035d"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-01"
     resource: "https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-02"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/tools/tool-approval"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-03"
     resource: "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/safety"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-04"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-05"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-06"
     resource: "https://learn.microsoft.com/en-us/agent-framework/hosting/foundry-hosted-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-07"
     resource: "https://learn.microsoft.com/en-us/agent-framework/workflows/checkpoints"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-08"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/middleware/purview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-09"
     resource: "https://learn.microsoft.com/en-us/agent-framework/hosting/self-hosting/a2a/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-11"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/tools/shell-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-12"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/tools/controlling-tool-availability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-13"
     resource: "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/runtime-model-routing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-14"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/tools/local-mcp-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-15"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/tools/foundry-toolbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-16"
     resource: "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/conversations/storage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-17"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/evaluation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-18"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/context-providers/hyperlight"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-19"
     resource: "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/conversations/chat-history-memory-provider"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-20"
     resource: "https://learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-21"
     resource: "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/middleware/termination"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-22"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/agent-services/a2a"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-23"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-26"
     resource: "https://learn.microsoft.com/en-us/agent-framework/agents/declarative"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-r18-01"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/tools/shell-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-r18-02"
     resource: "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/context-providers/hyperlight"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-agent-framework-r18-03"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Agent Framework cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

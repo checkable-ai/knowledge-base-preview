@@ -14,9 +14,14 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id claude-enterprise"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Anthropic's Claude Team and Claude Enterprise plans, covering the Claude apps, projects, memory, connectors, skills and plugins, Cowork, Claude in Chrome, Claude Code as included in the plans, and the organisation admin, audit, Compliance API, retention and network controls.
@@ -28,8 +33,8 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | Verdict | Cells |
 | --- | --- |
 | covered | 22 |
-| not-covered | 22 |
-| partial | 2 |
+| not-covered | 21 |
+| partial | 3 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -78,7 +83,7 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | [SOC Telemetry](c7-2.md) | Agentic MLSecOps | covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | not-covered | verified | yes |
-| [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | not-covered | verified | yes |
+| [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | partial | verified | yes |
 | [Third-Party Tool Assurance](c7-6.md) | Agentic MLSecOps | partial | verified | yes |
 | [Data & Feature Stores](c7-8.md) | Agentic MLSecOps | covered | verified | yes |
 | [AI Discovery](c7-9.md) | Agentic MLSecOps | not-covered | verified | yes |

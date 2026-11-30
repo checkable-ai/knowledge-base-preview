@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id databricks"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Databricks Data Intelligence Platform AI features, covering Agent Bricks (Agent Bricks CLI, Agent Runtime, DurableAgentServer, managed memory and sessions, Databricks Sandbox), legacy Mosaic AI Agent Framework on Model Serving, Model Serving and Foundation Model APIs, Unity Gateway (formerly AI Gateway) with MCP services, service policies and skills, MLflow tracing and evaluation, AI Search (formerly Vector Search), and the Unity Catalog, identity, network and audit controls that apply to them, as documented for AWS with Azure and GCP differences noted where found.
@@ -28,8 +30,8 @@ Column group: Data and AI platforms. Facts are agent-run. Cells listed as eligib
 | Verdict | Cells |
 | --- | --- |
 | covered | 21 |
-| not-covered | 24 |
-| partial | 1 |
+| not-covered | 23 |
+| partial | 2 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -86,7 +88,7 @@ Column group: Data and AI platforms. Facts are agent-run. Cells listed as eligib
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Asset Registries & Inventory](c6-1.md) | Governance | covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | covered | verified | yes |
-| [Posture & Reporting](c6-3.md) | Governance | not-covered | verified | yes |
+| [Posture & Reporting](c6-3.md) | Governance | partial | verified | yes |
 | [Policy Management](c6-4.md) | Governance | not-covered | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
 | [Ownership & Accountability](c6-6.md) | Governance | covered | verified | yes |

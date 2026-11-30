@@ -15,53 +15,66 @@ sources:
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-04"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-05"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-metrics.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-06"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-token-metrics.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-07"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-events.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-08"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/mcp.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-09"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/registry/attributes/gen-ai.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-10"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/registry/entities/gen-ai.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-11"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/client-inference.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-r18-01"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-r18-02"
     resource: "https://opentelemetry.io/docs/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "opentelemetry-genai-r18-03"
     resource: "https://github.com/open-telemetry/semantic-conventions-genai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OpenTelemetry GenAI semantic conventions cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

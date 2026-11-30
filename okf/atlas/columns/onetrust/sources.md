@@ -15,61 +15,81 @@ sources:
     resource: "https://www.onetrust.com/blog/third-party-risk-management/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6014a7bf2bca"
     resource: "https://www.onetrust.com/solutions/ai-governance/ai-policy-management/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-7de8f108362d"
+    resource: "https://www.onetrust.com/solutions/ai-governance/agent-governance/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "onetrust-01"
     resource: "https://www.onetrust.com/solutions/ai-governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-02"
     resource: "https://www.onetrust.com/solutions/ai-governance/ai-discovery-and-registry/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-03"
     resource: "https://www.onetrust.com/solutions/ai-governance/runtime-controls/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-04"
     resource: "https://www.onetrust.com/news/onetrust-expands-ai-governance-to-meet-the-demands-of-scalable-real-time-ai/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "onetrust-05"
     resource: "https://www.onetrust.com/news/onetrust-introduces-corie-to-govern-ai-agents-at-machine-speed/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "onetrust-06"
     resource: "https://www.onetrust.com/news/onetrust-unveils-platform-and-product-innovations-to-govern-ai-at-enterprise-scale/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "onetrust-07"
     resource: "https://developer.onetrust.com/onetrust/docs/ai-guard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-08"
     resource: "https://www.onetrust.com/solutions/third-party-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-09"
     resource: "https://www.onetrust.com/solutions/eu-ai-act-compliance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-r18-01"
     resource: "https://www.onetrust.com/solutions/ai-governance/runtime-controls/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "onetrust-r18-02"
     resource: "https://www.onetrust.com/news/onetrust-introduces-corie-to-govern-ai-agents-at-machine-speed/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "onetrust-r18-03"
     resource: "https://www.onetrust.com/trust/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OneTrust AI Governance cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -88,7 +108,15 @@ Every source the OneTrust AI Governance cells cite, with its tier from the knowl
 - URL: https://www.onetrust.com/solutions/ai-governance/ai-policy-management/
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c6-4](c6-4.md)
+- Cited by: [c6-4](c6-4.md), [c6-9](c6-9.md)
+
+### confirm-7de8f108362d
+
+- Title: Quoted by the confirm agents
+- URL: https://www.onetrust.com/solutions/ai-governance/agent-governance/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c5-5](c5-5.md)
 
 ### onetrust-01
 

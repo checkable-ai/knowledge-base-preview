@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id n8n"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Workflow automation platform with LangChain-based AI agent nodes, covering n8n Cloud and self-hosted Community, Business and Enterprise editions.
@@ -28,8 +30,9 @@ Column group: Agent frameworks. Facts are agent-run. Cells listed as eligible ar
 | Verdict | Cells |
 | --- | --- |
 | covered | 13 |
-| not-covered | 28 |
+| not-covered | 27 |
 | out-of-scope | 5 |
+| partial | 1 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -50,7 +53,7 @@ Column group: Agent frameworks. Facts are agent-run. Cells listed as eligible ar
 | [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
 | [Delegation (OBO)](c4-3.md) | Identity | covered | verified | yes |
 | [A2A](c4-4.md) | Identity | not-covered | verified | yes |
-| [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
+| [Agent Local Scopes](c1-1.md) | Authorisation | covered | verified | yes |
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | covered | verified | yes |
 | [Agent Provisioning](c1-4.md) | Authorisation | covered | verified | yes |
@@ -86,7 +89,7 @@ Column group: Agent frameworks. Facts are agent-run. Cells listed as eligible ar
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
 | [Ownership & Accountability](c6-6.md) | Governance | not-covered | verified | yes |
 | [Risk Assessment & Classification](c6-7.md) | Governance | out-of-scope | verified | yes |
-| [Change & Release Governance](c6-8.md) | Governance | covered | verified | yes |
+| [Change & Release Governance](c6-8.md) | Governance | partial | verified | yes |
 | [Exceptions & Risk Acceptance](c6-9.md) | Governance | out-of-scope | verified | yes |
 | [Data Lifecycle Governance](c6-10.md) | Governance | covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | not-covered | verified | yes |

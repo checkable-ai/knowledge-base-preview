@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id noma-security"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Commercial AI security platform covering AI discovery and posture (AI-SPM), Agent Access Control, runtime detection and response (AI-DR) and AI red teaming, researched from the public product pages and the Claude Code guardrails plugin README.

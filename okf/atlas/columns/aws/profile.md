@@ -14,9 +14,20 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id aws"
+    source_kind: "kb-record"
+jurisdictions:
+  - "ca"
+  - "cth"
+  - "eu-lu"
+  - "in"
+  - "jp"
+  - "nsw"
+  - "nz"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Bedrock and AgentCore runtime, identity, tools, memory and AWS operating controls, plus the AWS Top Secret cloud for Australia being built with ASD for the National Intelligence Community and Defence. Documentation checked 2026-10-18, deployment untested.
@@ -27,8 +38,8 @@ Column group: Cloud platforms. Facts are agent-run. Cells listed as eligible are
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 31 |
-| not-covered | 15 |
+| covered | 33 |
+| not-covered | 13 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -70,7 +81,7 @@ Column group: Cloud platforms. Facts are agent-run. Cells listed as eligible are
 | [Cost & Yield](c5-3.md) | Observability & Explainability | not-covered | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |
-| [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
+| [Administrative Audit](c7-1.md) | Agentic MLSecOps | covered | verified | yes |
 | [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | covered | verified | yes |
@@ -81,7 +92,7 @@ Column group: Cloud platforms. Facts are agent-run. Cells listed as eligible are
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | covered | verified | yes |
 | [Asset Registries & Inventory](c6-1.md) | Governance | covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | covered | verified | yes |
-| [Posture & Reporting](c6-3.md) | Governance | not-covered | verified | yes |
+| [Posture & Reporting](c6-3.md) | Governance | covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | not-covered | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
 | [Ownership & Accountability](c6-6.md) | Governance | not-covered | verified | yes |

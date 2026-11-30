@@ -11,284 +11,381 @@ tags:
   - "enterprise-agents"
   - "sources"
 sources:
-  - id: "confirm-0a43a06c406f"
-    resource: "https://www.salesforce.com/blog/agentforce-observability/?bc=DB"
+  - id: "confirm-061a9b9b2b6b"
+    resource: "https://docs.mulesoft.com/agent-fabric/get-started"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-222d23aaebf0"
     resource: "https://docs.mulesoft.com/gateway/1.12/flex-agent-policies"
     locator: "registry entry"
     tier: null
-  - id: "confirm-5db53f653312"
-    resource: "https://docs.mulesoft.com/general/af-get-started"
+    source_kind: "third-party"
+  - id: "confirm-37080339fe14"
+    resource: "https://docs.mulesoft.com/agent-network/latest/agent-network-a2a"
     locator: "registry entry"
     tier: null
-  - id: "confirm-7a504faabcaf"
-    resource: "https://docs.mulesoft.com/agent-network/latest/af-a2a-agent-network"
+    source_kind: "third-party"
+  - id: "confirm-7b261e38a0f9"
+    resource: "https://www.salesforce.com/blog/connect-agentforce-external-mcp-servers/?bc=DB"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-7bcbe8493b73"
+    resource: "https://docs.mulesoft.com/release-notes/api-governance/api-governance-release-notes"
+    locator: "registry entry"
+    tier: null
+    source_kind: "third-party"
   - id: "confirm-9af2303898bf"
     resource: "https://www.salesforce.com/data/governance/?bc=DB"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9c545754944e"
     resource: "https://docs.mulesoft.com/gateway/1.9/policies-included-a2a-schema-validation"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-ad4fda6a3084"
     resource: "https://help.salesforce.com/s/articleView?id=sales.sales_agent_sdr_lead_process.htm&language=en_US&type=5"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-ae691f0d600c"
+    resource: "https://www.salesforce.com/agentforce/observability/?bc=DB"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-bcf841638757"
+    resource: "https://trailhead.salesforce.com/content/learn/modules/mcp-for-agentforce-quick-look/discover-mcp-for-agentforce"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-c0d11b2d5c53"
+    resource: "https://www.salesforce.com/agentforce/levels-of-determinism/?bc=DB"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-d3e94eff8b5c"
+    resource: "https://www.salesforce.com/agentforce/how-it-works/?bc=DB"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-dbef44b0755f"
+    resource: "https://www.salesforce.com/blog/agentforce-memory-update/?bc=DB"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-dd4d9810e23f"
     resource: "https://www.salesforce.com/artificial-intelligence/trusted-ai/?bc=DB"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f6f92b01114e"
     resource: "https://docs.mulesoft.com/gateway/latest/policies-included-llm-token-rate-limit"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "salesforce-01"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_layer.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-02"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_user.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-03"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_execution_data.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-04"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agentforce_gateway_policies.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-05"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agentforce_gateway_policy_templates.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-06"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_mcp_registration_manage_risk_score.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-07"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_mcp_connect_register.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-08"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_multi_orch_auth.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-09"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_multi_orch.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-10"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_testing_center.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-11"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_session_trace_about.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-12"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_audit_trail.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-13"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_versions_lifecycle.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-14"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-15"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_monitor_health.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-16"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_memory.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-17"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_model_deprecation_rerouting.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-18"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_trust_prompt_injection_detection.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-19"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_plan_trust.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-20"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_builder_reasoning_engine.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-21"
     resource: "https://help.salesforce.com/s/articleView?id=ai.copilot_actions_custom.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-22"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agentforce_diagnostic_data_model.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-23"
     resource: "https://help.salesforce.com/s/articleView?id=ai.service_agent_managers.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-24"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_trust_data_masking.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-25"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_model_provider.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-26"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_platform_geo_aware_routing.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-27"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_feedback_about.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-28"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_large_language_model_support.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-29"
     resource: "https://docs.mulesoft.com/general/agent-fabric-release-notes"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "salesforce-30"
     resource: "https://help.salesforce.com/s/articleView?id=ai.copilot_setup_enhanced_event_logs.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-31"
     resource: "https://help.salesforce.com/s/articleView?id=ai.generative_ai_platform_trace.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-32"
     resource: "https://help.salesforce.com/s/articleView?id=ai.service_agent_escalation.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-33"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_asset_filters.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-34"
     resource: "https://help.salesforce.com/s/articleView?id=ai.agent_guardrails_monitor.htm&type=5"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-35"
     resource: "https://developer.salesforce.com/docs/ai/agentforce/guide/trust.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c1-2"
     resource: "https://trailhead.salesforce.com/content/learn/modules/mcp-for-agentforce-quick-look/discover-mcp-for-agentforce"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c1-3"
     resource: "https://architect.salesforce.com/docs/architect/fundamentals/guide/agentic-patterns.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c2-1"
     resource: "https://engineering.salesforce.com/agentforces-agent-graph-toward-guided-determinism-with-hybrid-reasoning/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c2-4"
     resource: "https://www.salesforce.com/agentforce/levels-of-determinism/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c2-5"
     resource: "https://www.salesforce.com/agentforce/levels-of-determinism/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c2-6"
     resource: "https://www.salesforce.com/blog/agentforce-memory-update/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c3-3"
     resource: "https://www.salesforce.com/agentforce/how-it-works/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c4-1"
     resource: "https://architect.salesforce.com/docs/architect/well-architected/guide/agentic-enterprise.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c4-3"
     resource: "https://www.salesforce.com/blog/connect-agentforce-external-mcp-servers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c5-2"
     resource: "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/trust-your-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c5-3"
     resource: "https://www.salesforce.com/agentforce/observability/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c6-10"
     resource: "https://trailhead.salesforce.com/content/learn/modules/the-einstein-trust-layer/follow-the-response-journey"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c6-11"
     resource: "https://www.salesforce.com/agentforce/how-it-works/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c6-2"
     resource: "https://trailhead.salesforce.com/content/learn/modules/mcp-for-agentforce-quick-look/discover-mcp-for-agentforce"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c6-8"
     resource: "https://architect.salesforce.com/docs/architect/fundamentals/guide/agent-development-lifecycle.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-od-c7-1"
     resource: "https://trailhead.salesforce.com/content/learn/modules/the-einstein-trust-layer/follow-the-response-journey"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-r18-01"
     resource: "https://compliance.salesforce.com/en/categories/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-r18-02"
     resource: "https://compliance.salesforce.com/en/documents/a00Kd00000z7F96IAE"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-r18-03"
     resource: "https://www.salesforce.com/au/news/stories/irap-assessment-agentforce-platform-2025/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "salesforce-r18-04"
     resource: "https://compliance.salesforce.com/en/categories/iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-r18-05"
     resource: "https://compliance.salesforce.com/en/categories/soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "salesforce-r18-06"
     resource: "https://compliance.salesforce.com/en/categories/external-security-assessments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Salesforce Agentforce cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
 
-### confirm-0a43a06c406f
+### confirm-061a9b9b2b6b
 
 - Title: Quoted by the confirm agents
-- URL: https://www.salesforce.com/blog/agentforce-observability/?bc=DB
+- URL: https://docs.mulesoft.com/agent-fabric/get-started
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c5-4](c5-4.md)
+- Cited by: [c6-1](c6-1.md)
 
 ### confirm-222d23aaebf0
 
@@ -298,21 +395,29 @@ Every source the Salesforce Agentforce cells cite, with its tier from the knowle
 - Checked: not recorded
 - Cited by: [c3-2](c3-2.md)
 
-### confirm-5db53f653312
+### confirm-37080339fe14
 
 - Title: Quoted by the confirm agents
-- URL: https://docs.mulesoft.com/general/af-get-started
-- Source tier: not yet rated
-- Checked: not recorded
-- Cited by: [c6-1](c6-1.md)
-
-### confirm-7a504faabcaf
-
-- Title: Quoted by the confirm agents
-- URL: https://docs.mulesoft.com/agent-network/latest/af-a2a-agent-network
+- URL: https://docs.mulesoft.com/agent-network/latest/agent-network-a2a
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c4-4](c4-4.md)
+
+### confirm-7b261e38a0f9
+
+- Title: Quoted by the confirm agents
+- URL: https://www.salesforce.com/blog/connect-agentforce-external-mcp-servers/?bc=DB
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c4-3](c4-3.md)
+
+### confirm-7bcbe8493b73
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.mulesoft.com/release-notes/api-governance/api-governance-release-notes
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-3](c6-3.md)
 
 ### confirm-9af2303898bf
 
@@ -337,6 +442,46 @@ Every source the Salesforce Agentforce cells cite, with its tier from the knowle
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c5-1](c5-1.md)
+
+### confirm-ae691f0d600c
+
+- Title: Quoted by the confirm agents
+- URL: https://www.salesforce.com/agentforce/observability/?bc=DB
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c5-3](c5-3.md), [c5-4](c5-4.md)
+
+### confirm-bcf841638757
+
+- Title: Quoted by the confirm agents
+- URL: https://trailhead.salesforce.com/content/learn/modules/mcp-for-agentforce-quick-look/discover-mcp-for-agentforce
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-5](c2-5.md)
+
+### confirm-c0d11b2d5c53
+
+- Title: Quoted by the confirm agents
+- URL: https://www.salesforce.com/agentforce/levels-of-determinism/?bc=DB
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-4](c2-4.md)
+
+### confirm-d3e94eff8b5c
+
+- Title: Quoted by the confirm agents
+- URL: https://www.salesforce.com/agentforce/how-it-works/?bc=DB
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-3](c3-3.md), [c6-11](c6-11.md)
+
+### confirm-dbef44b0755f
+
+- Title: Quoted by the confirm agents
+- URL: https://www.salesforce.com/blog/agentforce-memory-update/?bc=DB
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-6](c2-6.md)
 
 ### confirm-dd4d9810e23f
 

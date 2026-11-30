@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id microsoft-entra-agent-id"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft Entra Agent ID is the Entra ID identity type for AI agents (agent identity blueprints, agent identities and agents' user accounts), and this research covers it with the Entra Conditional Access, ID Protection, ID Governance and Global Secure Access features that Microsoft documents for agents, plus the Copilot Studio integration.

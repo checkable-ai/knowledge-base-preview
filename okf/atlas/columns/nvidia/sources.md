@@ -11,96 +11,131 @@ tags:
   - "self-hosted"
   - "sources"
 sources:
+  - id: "confirm-c0a8e3fdc998"
+    resource: "https://docs.nvidia.com/nemo/guardrails/run-guardrailed-inference/using-hooks-server/overview"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "nvidia-01"
     resource: "https://docs.nvidia.com/nim/large-language-models/latest/reference/model-signature-verification.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-02"
     resource: "https://developer.nvidia.com/blog/securely-deploy-ai-models-with-nvidia-nim/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "nvidia-03"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/1.8/components/auth/mcp-auth/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-04"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/components/auth/a2a-auth.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-05"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/components/functions/code-execution.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-06"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/build-workflows/advanced/interactive-workflows.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-07"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/build-workflows/advanced/middleware.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-08"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/run-workflows/observe/observe.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-09"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/build-workflows/memory.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-10"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/improve-workflows/profiler.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-11"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/improve-workflows/evaluate.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-12"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/resources/security-considerations.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-13"
     resource: "https://docs.nvidia.com/nemo/guardrails/latest/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-14"
     resource: "https://github.com/NVIDIA/NeMo-Guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-15"
     resource: "https://docs.nvidia.com/ai-enterprise/planning-resource/release-branches/latest/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-16"
     resource: "https://docs.nvidia.com/nim-operator/latest/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-17"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/build-workflows/mcp-client.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-r18-01"
     resource: "https://docs.nvidia.com/nemo/agent-toolkit/latest/components/functions/code-execution.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-r18-02"
     resource: "https://docs.nvidia.com/openshell/latest/about/architecture.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-r18-03"
     resource: "https://www.nvidia.com/en-us/ai-trust-center/security-compliance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "nvidia-r18-04"
     resource: "https://www.nvidia.com/en-us/ai-trust-center/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the NVIDIA AI Enterprise cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-c0a8e3fdc998
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.nvidia.com/nemo/guardrails/run-guardrailed-inference/using-hooks-server/overview
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-1](c1-1.md)
 
 ### nvidia-01
 

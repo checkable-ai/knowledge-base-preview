@@ -15,85 +15,106 @@ sources:
     resource: "https://developer.hashicorp.com/vault/docs/secrets/aws"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-94655d04879d"
     resource: "https://developer.hashicorp.com/vault/ai/iam"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-02"
     resource: "https://developer.hashicorp.com/vault/docs/ai/iam"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-04"
     resource: "https://www.hashicorp.com/blog/hashicorp-vault-agentic-iam-is-now-generally-available"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-05"
     resource: "https://developer.hashicorp.com/vault/api-docs/secret/agent-registry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-06"
     resource: "https://developer.hashicorp.com/vault/docs/concepts/native-ai-agent-support/rich-authorization-requests"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-07"
     resource: "https://developer.hashicorp.com/vault/docs/enterprise/control-groups"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-08"
     resource: "https://developer.hashicorp.com/vault/docs/audit"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-09"
     resource: "https://developer.hashicorp.com/vault/docs/concepts/lease"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-10"
     resource: "https://developer.hashicorp.com/vault/docs/agent-and-proxy/agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-11"
     resource: "https://developer.hashicorp.com/vault/docs/concepts/identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-12"
     resource: "https://developer.hashicorp.com/vault/docs/internals/telemetry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-13"
     resource: "https://developer.hashicorp.com/vault/docs/enterprise/sentinel"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-14"
     resource: "https://developer.hashicorp.com/vault/docs/concepts/policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-15"
     resource: "https://developer.hashicorp.com/vault/docs/enterprise/namespaces"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-16"
     resource: "https://developer.hashicorp.com/vault/docs/ai/mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-r18-01"
     resource: "https://developer.hashicorp.com/vault/docs/concepts/lease"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-r18-02"
     resource: "https://developer.hashicorp.com/vault/docs/commands/token/revoke"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-r18-03"
     resource: "https://developer.hashicorp.com/vault/api-docs/secret/identity/entity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "hashicorp-vault-r18-04"
     resource: "https://developer.hashicorp.com/vault/api-docs/secret/agent-registry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the HashiCorp Vault cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

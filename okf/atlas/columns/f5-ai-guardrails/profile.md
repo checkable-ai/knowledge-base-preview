@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id f5-ai-guardrails"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 F5 AI Security Platform products from the CalypsoAI acquisition (closed September 2025): AI Guardrails and AI Red Team (generally available January 2026, SaaS and self-hosted), plus the F5 AI Gateway with Model Gateway and MCP Gateway as announced in August 2026.

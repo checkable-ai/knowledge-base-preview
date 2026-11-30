@@ -15,181 +15,221 @@ sources:
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/faq-code-interpreter"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6655e5cdd71b"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/publication-channels-mcp-agent-to-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-cb2aee83ee14"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-requests?view=o365-worldwide"
     locator: "registry entry"
     tier: null
-  - id: "confirm-ec888edd996a"
-    resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
-    locator: "registry entry"
-    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ed7e3898cce7"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-rest-api"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f78e7104a225"
     resource: "https://learn.microsoft.com/en-us/dynamics365/get-started/security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-01"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-use-entra-agent-identities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-02"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/govern-agents-identities-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-03"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-04"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-05"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-06"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-07"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-08"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-agent-runtime-view"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-09"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-logging-copilot-studio"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-10"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-scan"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-11"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-add-other-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-12"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-tools-custom-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-13"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-agent-agent-to-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-14"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-15"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/external-security-provider"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-16"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-17"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-18"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-agent-inventory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-19"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-cost-savings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-20"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-21"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-22"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/alm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-23"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/geo-data-residency"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-24"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-api-quarantine"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-25"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-certification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-26"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-27"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-28"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-29"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-where-computer-use-runs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-30"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-transcripts-powerapps"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-31"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-bot-framework-composer-capture-telemetry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-32"
     resource: "https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-r18-01"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-api-quarantine"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-r18-02"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-r18-03"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-r18-04"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-r18-05"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-certification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-copilot-studio-r18-06"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Copilot Studio cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -217,14 +257,6 @@ Every source the Microsoft Copilot Studio cells cite, with its tier from the kno
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c6-2](c6-2.md)
-
-### confirm-ec888edd996a
-
-- Title: Quoted by the confirm agents
-- URL: https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model
-- Source tier: not yet rated
-- Checked: not recorded
-- Cited by: [c6-8](c6-8.md)
 
 ### confirm-ed7e3898cce7
 

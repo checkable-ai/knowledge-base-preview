@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id fireworks-ai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Inference and training platform for open models. This research covers serverless and dedicated deployments, the Responses API, fine-tuning, Enterprise account controls and the Nexus tools (FireRouter, FireConnect, Provider Keys, Spend Limits).

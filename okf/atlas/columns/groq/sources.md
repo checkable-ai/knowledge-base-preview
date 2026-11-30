@@ -15,45 +15,56 @@ sources:
     resource: "https://console.groq.com/docs/your-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-02"
     resource: "https://console.groq.com/docs/projects"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-03"
     resource: "https://console.groq.com/docs/model-permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-04"
     resource: "https://console.groq.com/docs/rate-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-05"
     resource: "https://console.groq.com/docs/spend-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-06"
     resource: "https://console.groq.com/docs/production-readiness/security-onboarding"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-07"
     resource: "https://console.groq.com/docs/tool-use/remote-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-08"
     resource: "https://console.groq.com/docs/prometheus-metrics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-09"
     resource: "https://console.groq.com/docs/tool-use/built-in-tools/code-execution"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "groq-10"
     resource: "https://console.groq.com/docs/legal"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Groq (GroqCloud) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,93 +15,116 @@ sources:
     resource: "https://developer.pingidentity.com/identity-for-ai/release-notes/idai-whats-new.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-03"
     resource: "https://docs.pingidentity.com/pinggateway/2026/mcp/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-04"
     resource: "https://docs.pingidentity.com/pingone/ai_agents/p1_ai_agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-05"
     resource: "https://docs.pingidentity.com/pingone/ai_agents/p1_managing_ai_agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-06"
     resource: "https://docs.pingidentity.com/pingoneaic/identity-for-ai/ai-agent-identities.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-07"
     resource: "https://docs.pingidentity.com/pingoneaic/identity-for-ai/ai-agent-identities-ui.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-09"
     resource: "https://docs.pingidentity.com/pinggateway/latest/reference/McpAuditFilter.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-10"
     resource: "https://developer.pingidentity.com/identity-for-ai/identity/idai-token-exchange.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-11"
     resource: "https://docs.pingidentity.com/pinggateway/latest/mcp/tutorial-pingone.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-12"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/configuration/ai-gateways.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-13"
     resource: "https://docs.pingidentity.com/pingone/threat_protection_using_pingone_protect/p1_protect_risk_predictors.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-14"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/what-is-agent-privilege.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-15"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/use-cases/personal-agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-16"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/configuration/agent-registry.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-17"
     resource: "https://docs.pingidentity.com/pingone/use_cases/p1_configure_ciba_flow.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-18"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/configuration/agentic-apps/remote-agent.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-19"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/use-cases/workload-agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-r18-01"
     resource: "https://docs.pingidentity.com/privilege/agent-privilege/what-is-agent-privilege.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-r18-02"
     resource: "https://docs.pingidentity.com/pingone/ai_agents/p1_ai_agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-r18-03"
     resource: "https://docs.pingidentity.com/pinggateway/2026/mcp/index.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-r18-04"
     resource: "https://docs.pingidentity.com/pingone/ai_agents/p1_deleting_ai_agents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ping-identity-ai-r18-05"
     resource: "https://docs.pingidentity.com/pingoneaic/product-information/security-compliance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Ping Identity for AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

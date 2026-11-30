@@ -15,109 +15,136 @@ sources:
     resource: "https://learn.microsoft.com/en-us/copilot/security/agents-manage"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-3438396bfe23"
     resource: "https://learn.microsoft.com/en-us/entra/security-copilot/conditional-access-agent-optimization-review-suggestions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7b9d706eee3b"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/phishing-triage-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7c2095a5f3d3"
     resource: "https://learn.microsoft.com/en-us/copilot/security/developer/agent-manifest"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d96e130a448f"
     resource: "https://learn.microsoft.com/en-us/copilot/security/security-copilot-application-card-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f278c92d471d"
     resource: "https://learn.microsoft.com/en-us/copilot/security/agents-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-01"
     resource: "https://learn.microsoft.com/en-us/copilot/security/microsoft-security-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-02"
     resource: "https://learn.microsoft.com/en-us/copilot/security/authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-03"
     resource: "https://learn.microsoft.com/en-us/copilot/security/privacy-data-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-05"
     resource: "https://learn.microsoft.com/en-us/copilot/security/manage-usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-06"
     resource: "https://learn.microsoft.com/en-us/copilot/security/agents-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-07"
     resource: "https://learn.microsoft.com/en-us/copilot/security/agents-manage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-08"
     resource: "https://learn.microsoft.com/en-us/copilot/security/security-copilot-application-card-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-09"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-alert-triage-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-10"
     resource: "https://learn.microsoft.com/en-us/entra/security-copilot/entra-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-11"
     resource: "https://learn.microsoft.com/en-us/copilot/security/audit-log"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-12"
     resource: "https://learn.microsoft.com/en-us/copilot/security/owner-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-13"
     resource: "https://learn.microsoft.com/en-us/copilot/security/manage-plugins"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-15"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-16"
     resource: "https://learn.microsoft.com/en-us/copilot/security/whats-new-copilot-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-17"
     resource: "https://learn.microsoft.com/en-us/copilot/security/security-compute-units-capacity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-18"
     resource: "https://learn.microsoft.com/en-us/copilot/security/faq-security-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-20"
     resource: "https://azure.microsoft.com/en-us/blog/microsoft-azure-ai-foundry-models-and-microsoft-security-copilot-achieve-iso-iec-420012023-certification/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-21"
     resource: "https://techcommunity.microsoft.com/blog/securitycopilotblog/microsoft-security-copilot-achieves-soc-2-certification/4295363"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-22"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/phishing-triage-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-security-copilot-23"
     resource: "https://learn.microsoft.com/en-us/copilot/security/plugin-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Security Copilot cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

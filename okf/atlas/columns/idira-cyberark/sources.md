@@ -15,105 +15,131 @@ sources:
     resource: "https://www.paloaltonetworks.com/idira/agentic.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-01"
     resource: "https://www.paloaltonetworks.com/idira/agentic"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-02"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/scope.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-03"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/architecture.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-04"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/registeragent.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-05"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/access-policies.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-06"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/access-policy-inventory.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-07"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/inventory.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-08"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/Register%20MCP%20server.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-09"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/manage%20MCP%20server%20inventory.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-11"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/roles.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-12"
     resource: "https://docs.cyberark.com/manage/latest/en/content/disco/analyze-ai-agents.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-13"
     resource: "https://docs.cyberark.com/manage/latest/en/content/disco/configure-ai-agent-sources.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-14"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/remediate-unmanaged-risk.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-15"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/activity-map-overview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-16"
     resource: "https://docs.cyberark.com/manage/latest/en/content/secureai/use-insights.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-17"
     resource: "https://docs.cyberark.com/whats-new/latest/en/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-18"
     resource: "https://docs.cyberark.com/audit-and-reports/latest/en/content/audit/isp_siem-integration-api.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-19"
     resource: "https://docs.cyberark.com/ispss-access/latest/en/content/db/dpa-database-manage-zsp.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-21"
     resource: "https://github.com/cyberark/agent-guard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-r18-01"
     resource: "https://www.paloaltonetworks.com/idira/agentic.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-r18-02"
     resource: "https://github.com/cyberark/agent-guard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-r18-03"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-r18-04"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/soc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "idira-cyberark-r18-05"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/certifications"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Idira (CyberArk) Secure AI Agents cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

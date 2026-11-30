@@ -15,153 +15,191 @@ sources:
     resource: "https://help.upguard.com/en/work-with-controls-and-checks-"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "upguard-05"
     resource: "https://www.upguard.com/product/user-risk/shadow-ai-monitoring.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-07"
     resource: "https://www.upguard.com/solutions/ai-security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-08"
     resource: "https://help.upguard.com/en/user-risk-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-09"
     resource: "https://help.upguard.com/en/user-risk-adding-apps-manually"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-10"
     resource: "https://help.upguard.com/en/app-usage-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-11"
     resource: "https://help.upguard.com/en/browser-defense-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-12"
     resource: "https://help.upguard.com/en/user-risk-extension-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-13"
     resource: "https://help.upguard.com/en/user-risk-privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-14"
     resource: "https://help.upguard.com/en/user-risk-executive-summary"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-15"
     resource: "https://help.upguard.com/en/app-timeline"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-17"
     resource: "https://www.upguard.com/product/vendor-risk.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-19"
     resource: "https://help.upguard.com/en/articles/6504360-using-the-risk-assessment-framework-in-upguard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-20"
     resource: "https://help.upguard.com/en/articles/5795578-how-to-complete-a-risk-assessment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-22"
     resource: "https://help.upguard.com/en/articles/4862688-how-to-use-vendor-risk-waivers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-23"
     resource: "https://help.upguard.com/en/articles/3883003-how-to-use-risk-waivers-in-breachsight"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-24"
     resource: "https://help.upguard.com/en/articles/5489482-how-to-tier-your-vendors-in-upguard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-26"
     resource: "https://help.upguard.com/en/how-to-assess-your-vendors-using-ai-powered-security-profile-and-instant-risk-assessments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-27"
     resource: "https://help.upguard.com/en/vendor-risk-work-with-evidence-citations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-28"
     resource: "https://help.upguard.com/en/security-profile-assessments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-29"
     resource: "https://help.upguard.com/en/framework-templates"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-31"
     resource: "https://help.upguard.com/en/vendor-onboarding-process"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-32"
     resource: "https://help.upguard.com/en/articles/3777111-how-to-remove-a-vendor"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-34"
     resource: "https://help.upguard.com/en/articles/4443143-what-is-upguard-s-audit-log"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-35"
     resource: "https://help.upguard.com/en/articles/5608272-what-is-compliance-reporting-within-upguard-vendor-risk"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-36"
     resource: "https://help.upguard.com/en/articles/6339293-reporting-in-upguard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-39"
     resource: "https://help.upguard.com/en/articles/7862906-ai-toolkit-faqs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-40"
     resource: "https://help.upguard.com/en/articles/8359996-how-to-use-ai-autofill-for-questionnaires"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-42"
     resource: "https://www.upguard.com/product/risk-automations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-43"
     resource: "https://help.upguard.com/en/part-1-build-your-first-risk-automation-workflow"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-44"
     resource: "https://help.upguard.com/en/articles/8663342-what-is-detected-products"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-49"
     resource: "https://www.upguard.com/releases.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "upguard-50"
     resource: "https://www.upguard.com/releases/new-threat-signal-published-mcp-server-definitions.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "upguard-51"
     resource: "https://www.upguard.com/releases/updated-application-usage-policy-controls.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "upguard-52"
     resource: "https://www.upguard.com/releases/company-name-aliases-for-smarter-detection.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "upguard-r18-01"
     resource: "https://www.upguard.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "upguard-r18-02"
     resource: "https://help.upguard.com/en/browser-defense-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the UpGuard cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

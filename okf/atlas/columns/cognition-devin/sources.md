@@ -15,181 +15,226 @@ sources:
     resource: "https://docs.devin.ai/admin/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-02"
     resource: "https://docs.devin.ai/enterprise/security-access/security/enterprise-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-03"
     resource: "https://docs.devin.ai/product-guides/secrets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-04"
     resource: "https://docs.devin.ai/product-guides/security-profiles"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-05"
     resource: "https://docs.devin.ai/enterprise/features/usage-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-06"
     resource: "https://docs.devin.ai/enterprise/features/ai-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-07"
     resource: "https://docs.devin.ai/enterprise/security-access/custom-roles"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-08"
     resource: "https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-09"
     resource: "https://docs.devin.ai/enterprise/deployment/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-10"
     resource: "https://docs.devin.ai/enterprise/security-access/security/customer-managed-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-11"
     resource: "https://docs.devin.ai/product-guides/oidc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-12"
     resource: "https://docs.devin.ai/product-guides/plugin-ecosystem"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-13"
     resource: "https://docs.devin.ai/product-guides/deployment-capabilities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-14"
     resource: "https://docs.devin.ai/api-reference/personal-access-tokens"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-16"
     resource: "https://docs.devin.ai/desktop/controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-17"
     resource: "https://docs.devin.ai/desktop/devin-local"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-18"
     resource: "https://docs.devin.ai/cli/reference/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-19"
     resource: "https://docs.devin.ai/desktop/cascade/hooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-20"
     resource: "https://docs.devin.ai/cli/extensibility/hooks/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-21"
     resource: "https://docs.devin.ai/desktop/cascade/memories"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-22"
     resource: "https://docs.devin.ai/product-guides/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-23"
     resource: "https://docs.devin.ai/work-with-devin/advanced-capabilities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-24"
     resource: "https://docs.devin.ai/cli/subagents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-25"
     resource: "https://docs.devin.ai/cloud/outposts/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-26"
     resource: "https://docs.devin.ai/product-guides/automations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-27"
     resource: "https://docs.devin.ai/work-with-devin/devin-review"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-28"
     resource: "https://docs.devin.ai/product-guides/session-insights"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-29"
     resource: "https://docs.devin.ai/admin/billing/usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-30"
     resource: "https://docs.devin.ai/enterprise/security-access/scim"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-31"
     resource: "https://docs.devin.ai/api-reference/authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-32"
     resource: "https://docs.devin.ai/integrations/gh"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-33"
     resource: "https://docs.devin.ai/enterprise/environment-management/rollout"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-34"
     resource: "https://docs.devin.ai/cli/models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-36"
     resource: "https://cognition.com/legal/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-37"
     resource: "https://trust.cognition.ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-01"
     resource: "https://docs.devin.ai/product-guides/security-profiles"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-02"
     resource: "https://docs.devin.ai/cli/sandbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-03"
     resource: "https://docs.devin.ai/api-reference/v3/sessions/delete-organizations-sessions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-04"
     resource: "https://docs.devin.ai/enterprise/deployment/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-05"
     resource: "https://docs.devin.ai/admin/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-06"
     resource: "https://trust.cognition.ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cognition-devin-r18-07"
     resource: "https://docs.devin.ai/federal/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-5cfd0058d1b5"
     resource: "https://docs.devin.ai/enterprise/features/usage-policies.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7df549c783d0"
     resource: "https://docs.devin.ai/desktop/devin-local/overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Devin and Devin Desktop cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

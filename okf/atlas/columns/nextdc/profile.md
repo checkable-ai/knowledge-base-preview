@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id nextdc"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 NEXTDC is an Australian data centre operator. This research covers its AI-ready colocation, the ONEDC customer portal, its published certifications, and the planned S7 Sydney campus under an MoU with OpenAI, as published in October 2026.
@@ -28,7 +30,8 @@ Column group: Australian sovereign hosting. Facts are agent-run. Cells listed as
 | Verdict | Cells |
 | --- | --- |
 | covered | 1 |
-| not-covered | 45 |
+| not-covered | 44 |
+| out-of-scope | 1 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -88,7 +91,7 @@ Column group: Australian sovereign hosting. Facts are agent-run. Cells listed as
 | [Risk Assessment & Classification](c6-7.md) | Governance | not-covered | verified | yes |
 | [Change & Release Governance](c6-8.md) | Governance | not-covered | verified | yes |
 | [Exceptions & Risk Acceptance](c6-9.md) | Governance | not-covered | verified | yes |
-| [Data Lifecycle Governance](c6-10.md) | Governance | not-covered | verified | yes |
+| [Data Lifecycle Governance](c6-10.md) | Governance | out-of-scope | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | not-covered | verified | yes |
 | [Third-Party Governance](c6-12.md) | Governance | not-covered | verified | yes |
 | [Independent Assurance & Authorisation](c6-13.md) | Governance | covered | verified | yes |

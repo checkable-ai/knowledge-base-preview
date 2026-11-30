@@ -11,216 +11,291 @@ tags:
   - "observability"
   - "sources"
 sources:
+  - id: "confirm-3237467a9806"
+    resource: "https://docs.langchain.com/langsmith/agent-server"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-33c7d45e0b47"
     resource: "https://docs.langchain.com/langsmith/self-host-observability-dashboards"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4b56a8aa1cdc"
     resource: "https://docs.langchain.com/langsmith/engine-red-teaming"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-56dcd01eb7f9"
+    resource: "https://docs.langchain.com/langsmith/navigate-agents"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-575c7464c15f"
     resource: "https://docs.langchain.com/langsmith/llm-gateway"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-5eae19c4d1f6"
+    resource: "https://docs.langchain.com/langsmith/tool-gateway"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "langsmith-01"
     resource: "https://docs.langchain.com/langsmith/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-02"
     resource: "https://docs.langchain.com/langsmith/create-an-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-03"
     resource: "https://docs.langchain.com/langsmith/agent-environments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-04"
     resource: "https://docs.langchain.com/langsmith/agent-auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-05"
     resource: "https://docs.langchain.com/langsmith/sandbox-auth-proxy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-06"
     resource: "https://docs.langchain.com/langsmith/auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-07"
     resource: "https://docs.langchain.com/langsmith/custom-auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-08"
     resource: "https://docs.langchain.com/langsmith/fleet/agent-identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-09"
     resource: "https://docs.langchain.com/langsmith/server-a2a"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-10"
     resource: "https://docs.langchain.com/langsmith/sandboxes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-11"
     resource: "https://docs.langchain.com/langsmith/sandbox-permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-12"
     resource: "https://docs.langchain.com/langsmith/fleet/essentials"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-13"
     resource: "https://docs.langchain.com/langsmith/add-human-in-the-loop"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-14"
     resource: "https://docs.langchain.com/langsmith/create-account-api-key"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-15"
     resource: "https://docs.langchain.com/langsmith/agent-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-16"
     resource: "https://docs.langchain.com/langsmith/cancel-run"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-17"
     resource: "https://docs.langchain.com/langsmith/double-texting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-18"
     resource: "https://docs.langchain.com/langsmith/llm-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-19"
     resource: "https://docs.langchain.com/langsmith/llm-gateway-spend-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-20"
     resource: "https://docs.langchain.com/langsmith/llm-gateway-rate-limit-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-21"
     resource: "https://docs.langchain.com/langsmith/llm-gateway-model-access-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-22"
     resource: "https://docs.langchain.com/langsmith/llm-gateway-data-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-23"
     resource: "https://docs.langchain.com/langsmith/llm-gateway-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-24"
     resource: "https://docs.langchain.com/langsmith/configure-ttl"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-25"
     resource: "https://docs.langchain.com/langsmith/custom-store"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-26"
     resource: "https://docs.langchain.com/langsmith/annotation-queues"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-27"
     resource: "https://docs.langchain.com/langsmith/online-evaluations-llm-as-judge"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-28"
     resource: "https://docs.langchain.com/langsmith/alerts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-29"
     resource: "https://docs.langchain.com/langsmith/insights"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-30"
     resource: "https://docs.langchain.com/langsmith/cost-tracking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-31"
     resource: "https://docs.langchain.com/langsmith/dashboards"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-32"
     resource: "https://docs.langchain.com/langsmith/audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-33"
     resource: "https://docs.langchain.com/langsmith/data-export"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-34"
     resource: "https://docs.langchain.com/langsmith/engine"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-35"
     resource: "https://docs.langchain.com/langsmith/manage-prompts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-36"
     resource: "https://docs.langchain.com/langsmith/assistants"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-37"
     resource: "https://docs.langchain.com/langsmith/deployment-revisions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-38"
     resource: "https://docs.langchain.com/langsmith/data-purging-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-39"
     resource: "https://docs.langchain.com/langsmith/mask-inputs-outputs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-40"
     resource: "https://docs.langchain.com/langsmith/regions-faq"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-41"
     resource: "https://docs.langchain.com/langsmith/fleet/workspace-admin"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-42"
     resource: "https://docs.langchain.com/langsmith/fleet/manage-agent-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-r18-01"
     resource: "https://docs.langchain.com/langsmith/self-host-sandbox-architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-r18-02"
     resource: "https://docs.langchain.com/langsmith/sandbox-auth-proxy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-r18-03"
     resource: "https://docs.langchain.com/langsmith/sandboxes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-r18-04"
     resource: "https://docs.langchain.com/langsmith/smith-api/sandboxes/delete-a-sandbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-r18-05"
     resource: "https://docs.langchain.com/langsmith/cancel-run"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langsmith-r18-06"
     resource: "https://docs.langchain.com/langsmith/regions-faq"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the LangSmith cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-3237467a9806
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.langchain.com/langsmith/agent-server
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-6](c2-6.md)
 
 ### confirm-33c7d45e0b47
 
@@ -238,6 +313,14 @@ Every source the LangSmith cells cite, with its tier from the knowledge base's s
 - Checked: not recorded
 - Cited by: [c7-10](c7-10.md)
 
+### confirm-56dcd01eb7f9
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.langchain.com/langsmith/navigate-agents
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-1](c6-1.md)
+
 ### confirm-575c7464c15f
 
 - Title: Quoted by the confirm agents
@@ -245,6 +328,14 @@ Every source the LangSmith cells cite, with its tier from the knowledge base's s
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c3-1](c3-1.md)
+
+### confirm-5eae19c4d1f6
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.langchain.com/langsmith/tool-gateway
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-2](c3-2.md)
 
 ### langsmith-01
 

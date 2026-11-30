@@ -11,136 +11,194 @@ tags:
   - "secops"
   - "sources"
 sources:
+  - id: "confirm-0aebaf67db5d"
+    resource: "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-f1664a58cada"
+    resource: "https://www.crowdstrike.com/en-us/platform/falcon-guardian-aidr/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-02"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/changelog/2025/12/15/aidr-general-availability"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-03"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/get-started"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-04"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-05"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/policies/prompt-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-06"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/policies/access-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-08"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/policies/testing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-09"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/policies/configuration-activity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-10"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/agentic"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-11"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/agentic/claude-code"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-12"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/agentic/copilot-studio"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-13"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-14"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/gateway/litellm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-15"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/application"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-16"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/apis"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-17"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/falcon-endpoint"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-19"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/policies/site-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-22"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/visibility/data-flows-and-dashboards"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-23"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/visibility/logs-and-findings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-24"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/visibility/next-gen-siem"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-25"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/administration/settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-26"
     resource: "https://www.crowdstrike.com/en-us/blog/aidr-how-crowdstrike-is-defining-next-era-of-cybersecurity/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-27"
     resource: "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-unveils-falcon-guardian-ai-agent-security"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-28"
     resource: "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-agentic-identity-provider-foundation-for-ai-agent-identity-security/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-29"
     resource: "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-unveils-continuous-identity-for-ai-agents/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-30"
     resource: "https://www.crowdstrike.com/en-us/services/ai-red-team-services/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-r18-01"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/agentic"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-r18-02"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/collectors/agentic/claude-code"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-r18-03"
     resource: "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-unveils-falcon-guardian-ai-agent-security"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-r18-04"
     resource: "https://www.crowdstrike.com/en-us/why-crowdstrike/crowdstrike-compliance-certification/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-r18-05"
     resource: "https://www.crowdstrike.com/press-releases/crowdstrike-falcon-platform-recognized-by-global-governments-for-its-compliance-standards/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "crowdstrike-falcon-aidr-r18-06"
     resource: "https://aidr-docs.crowdstrike.com/docs/aidr/get-started"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the CrowdStrike Falcon (AIDR, Next-Gen SIEM, Identity) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-0aebaf67db5d
+
+- Title: Quoted by the confirm agents
+- URL: https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-1](c1-1.md), [c2-2](c2-2.md), [c3-1](c3-1.md)
+
+### confirm-f1664a58cada
+
+- Title: Quoted by the confirm agents
+- URL: https://www.crowdstrike.com/en-us/platform/falcon-guardian-aidr/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-1](c6-1.md)
 
 ### crowdstrike-falcon-aidr-02
 

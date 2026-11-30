@@ -11,172 +11,231 @@ tags:
   - "agent-frameworks"
   - "sources"
 sources:
+  - id: "confirm-4b56a8aa1cdc"
+    resource: "https://docs.langchain.com/langsmith/engine-red-teaming"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6cb4fd2aa905"
     resource: "https://docs.langchain.com/oss/python/langchain/human-in-the-loop"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-a7e9a975e791"
+    resource: "https://docs.langchain.com/langsmith/tool-gateway-policies"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b16ef55b3a46"
     resource: "https://docs.langchain.com/langsmith/sandbox-auth-proxy"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-be28ccd063ec"
     resource: "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c71df8455a6e"
     resource: "https://docs.langchain.com/langsmith/platform-setup"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f08451b2a0cc"
     resource: "https://docs.langchain.com/langsmith/agent-auth"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "langgraph-01"
     resource: "https://docs.langchain.com/langsmith/auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-02"
     resource: "https://docs.langchain.com/oss/python/langgraph/interrupts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-03"
     resource: "https://docs.langchain.com/oss/python/langgraph/persistence"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-04"
     resource: "https://docs.langchain.com/langsmith/agent-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-05"
     resource: "https://docs.langchain.com/langsmith/server-a2a"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-06"
     resource: "https://docs.langchain.com/langsmith/server-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-07"
     resource: "https://docs.langchain.com/langsmith/audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-08"
     resource: "https://docs.langchain.com/langsmith/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-09"
     resource: "https://docs.langchain.com/langsmith/cost-tracking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-10"
     resource: "https://docs.langchain.com/langsmith/alerts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-11"
     resource: "https://docs.langchain.com/langsmith/mask-inputs-outputs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-12"
     resource: "https://docs.langchain.com/langsmith/configure-ttl"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-13"
     resource: "https://docs.langchain.com/langsmith/data-purging-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-14"
     resource: "https://docs.langchain.com/langsmith/assistants"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-15"
     resource: "https://docs.langchain.com/langsmith/agent-auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-16"
     resource: "https://docs.langchain.com/langsmith/hosting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-19"
     resource: "https://docs.langchain.com/oss/python/langchain/middleware/built-in"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-20"
     resource: "https://www.langchain.com/blog/langsmith-sandboxes-generally-available"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "langgraph-21"
     resource: "https://docs.langchain.com/langsmith/shared-responsibility-model"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-22"
     resource: "https://docs.langchain.com/langsmith/manage-prompts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-23"
     resource: "https://docs.langchain.com/langsmith/deployment-revisions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-24"
     resource: "https://docs.langchain.com/langsmith/evaluation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-25"
     resource: "https://docs.langchain.com/langsmith/annotation-queues"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-26"
     resource: "https://docs.langchain.com/langsmith/control-plane"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-27"
     resource: "https://docs.langchain.com/oss/python/langgraph/graph-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-28"
     resource: "https://github.com/langchain-ai/langgraph/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-29"
     resource: "https://www.langchain.com/blog/langsmith-llm-gateway-runtime-controls-for-production-agents"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "langgraph-30"
     resource: "https://docs.langchain.com/langsmith/encryption"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-31"
     resource: "https://docs.langchain.com/langsmith/studio"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-32"
     resource: "https://docs.langchain.com/oss/python/langgraph/add-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-r18-01"
     resource: "https://docs.langchain.com/langsmith/sandboxes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-r18-02"
     resource: "https://www.langchain.com/blog/langsmith-sandboxes-generally-available"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "langgraph-r18-03"
     resource: "https://docs.langchain.com/langsmith/agent-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-r18-04"
     resource: "https://docs.langchain.com/langsmith/double-texting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "langgraph-r18-05"
     resource: "https://docs.langchain.com/langsmith/shared-responsibility-model"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the LangGraph cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-4b56a8aa1cdc
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.langchain.com/langsmith/engine-red-teaming
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c7-10](c7-10.md)
 
 ### confirm-6cb4fd2aa905
 
@@ -185,6 +244,14 @@ Every source the LangGraph cells cite, with its tier from the knowledge base's s
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c1-2](c1-2.md)
+
+### confirm-a7e9a975e791
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.langchain.com/langsmith/tool-gateway-policies
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-2](c3-2.md)
 
 ### confirm-b16ef55b3a46
 

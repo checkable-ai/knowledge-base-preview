@@ -15,133 +15,171 @@ sources:
     resource: "https://developers.cloudflare.com/ai-gateway/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-02"
     resource: "https://developers.cloudflare.com/ai-gateway/features/dlp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-03"
     resource: "https://developers.cloudflare.com/ai-gateway/features/dlp/set-up-dlp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-04"
     resource: "https://developers.cloudflare.com/ai-gateway/features/guardrails/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-05"
     resource: "https://developers.cloudflare.com/ai-gateway/features/spend-limits/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-06"
     resource: "https://developers.cloudflare.com/ai-gateway/features/rate-limiting/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-07"
     resource: "https://developers.cloudflare.com/ai-gateway/features/dynamic-routing/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-08"
     resource: "https://developers.cloudflare.com/ai-gateway/configuration/bring-your-own-keys/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-09"
     resource: "https://developers.cloudflare.com/ai-gateway/configuration/cloudflare-access/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-10"
     resource: "https://developers.cloudflare.com/ai-gateway/observability/logging/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-11"
     resource: "https://developers.cloudflare.com/ai-gateway/observability/logging/logpush/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-13"
     resource: "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-14"
     resource: "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/secure-mcp-servers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-15"
     resource: "https://developers.cloudflare.com/cloudflare-one/traffic-policies/http-policies/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-16"
     resource: "https://developers.cloudflare.com/cloudflare-one/tutorials/detect-mcp-traffic-gateway-logs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-17"
     resource: "https://developers.cloudflare.com/cloudflare-one/insights/analytics/shadow-it-discovery/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-18"
     resource: "https://developers.cloudflare.com/cloudflare-one/team-and-resources/app-library/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-19"
     resource: "https://developers.cloudflare.com/cloudflare-one/data-loss-prevention/dlp-profiles/predefined-profiles/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-20"
     resource: "https://developers.cloudflare.com/waf/detections/ai-security-for-apps/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-21"
     resource: "https://developers.cloudflare.com/fundamentals/account/account-security/audit-logs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-22"
     resource: "https://developers.cloudflare.com/changelog/post/2026-03-20-mcp-portal-gateway-routing/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-23"
     resource: "https://developers.cloudflare.com/changelog/post/2026-08-12-mcp-detection-and-dashboard/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-24"
     resource: "https://developers.cloudflare.com/changelog/post/2026-06-26-mcp-portal-service-tokens/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-25"
     resource: "https://developers.cloudflare.com/changelog/post/2026-07-31-mcp-portal-manual-oauth/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-26"
     resource: "https://blog.cloudflare.com/enterprise-mcp/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-r18-01"
     resource: "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-r18-02"
     resource: "https://developers.cloudflare.com/cloudflare-one/traffic-policies/http-policies/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-r18-03"
     resource: "https://blog.cloudflare.com/irap-protected-assessment/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cloudflare-ai-security-r18-04"
     resource: "https://www.cloudflare.com/trust-hub/compliance-resources/soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-15ab6de85740"
     resource: "https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-52c87dc3b16c"
     resource: "https://www.cloudflare.com/trust-hub/compliance-resources/soc-2/"
     locator: "registry entry"
     tier: null
-  - id: "confirm-aebb45466f82"
-    resource: "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/"
+    source_kind: "vendor-docs"
+  - id: "confirm-db04548e6246"
+    resource: "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/secure-mcp-servers/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-fab5f45c7369"
+    resource: "https://developers.cloudflare.com/agents/tools/codemode/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Cloudflare AI Gateway and Firewall for AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -394,10 +432,18 @@ Every source the Cloudflare AI Gateway and Firewall for AI cells cite, with its 
 - Checked: not recorded
 - Cited by: [c6-13](c6-13.md)
 
-### confirm-aebb45466f82
+### confirm-db04548e6246
 
 - Title: Quoted by the confirm agents
-- URL: https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/
+- URL: https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/secure-mcp-servers/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-2](c1-2.md)
+
+### confirm-fab5f45c7369
+
+- Title: Quoted by the confirm agents
+- URL: https://developers.cloudflare.com/agents/tools/codemode/
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c2-5](c2-5.md)

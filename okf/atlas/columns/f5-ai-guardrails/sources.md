@@ -15,105 +15,131 @@ sources:
     resource: "https://www.f5.com/company/blog/f5-ai-gateway-single-control-point-for-all-enterprise-ai"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f7171700bc20"
     resource: "https://www.f5.com/company/trust-center/soc-2-type-ii"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-01"
     resource: "https://www.f5.com/products/ai-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-02"
     resource: "https://www.f5.com/products/ai-red-team"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-03"
     resource: "https://www.f5.com/products/ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-04"
     resource: "https://docs.aisecurity.f5.com/use-cases/use-fingerprints.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-05"
     resource: "https://docs.aisecurity.f5.com/api-docs/getting-audit-logs.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-06"
     resource: "https://docs.aisecurity.f5.com/api-docs/permissions-in-calypsoai.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-07"
     resource: "https://docs.aisecurity.f5.com/api-docs/creating-provider.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-08"
     resource: "https://docs.aisecurity.f5.com/use-cases/create-project.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-09"
     resource: "https://docs.aisecurity.f5.com/red-team/managing-campaigns.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-10"
     resource: "https://docs.aisecurity.f5.com/red-team/review-reports.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-11"
     resource: "https://docs.aisecurity.f5.com/reference/roles-permissions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-12"
     resource: "https://docs.aisecurity.f5.com/hubspot/prompt-logs.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-13"
     resource: "https://docs.aisecurity.f5.com/guardrails/guardrails-dashboard.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-14"
     resource: "https://docs.aisecurity.f5.com/api-docs/creating-custom-scanner.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-15"
     resource: "https://docs.aisecurity.f5.com/get-started/ai-security-install.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-16"
     resource: "https://docs.aisecurity.f5.com/integrations/proxy.claude-code.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-17"
     resource: "https://docs.aisecurity.f5.com/api-docs/prompts-scans.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-18"
     resource: "https://docs.aisecurity.f5.com/operations/get_agent_sessions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-19"
     resource: "https://docs.aisecurity.f5.com/release-notes/2026-09-30-saas.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-21"
     resource: "https://itwire.com/business-it-news/data/f5-unleashes-next-generation-agentic-ready-ai-gateway-to-optimise-the-economics-and-governance-of-enterprise-ai-costs"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
   - id: "f5-ai-guardrails-23"
     resource: "https://docs.aisecurity.f5.com/operations/patch_scans_scanRequestId.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-r18-01"
     resource: "https://www.f5.com/products/ai-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "f5-ai-guardrails-r18-02"
     resource: "https://www.f5.com/products/ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the F5 AI Guardrails and AI Red Team cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

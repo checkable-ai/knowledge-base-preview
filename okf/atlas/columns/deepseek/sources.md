@@ -15,149 +15,186 @@ sources:
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/sandbox.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "deepseek-01"
     resource: "https://api-docs.deepseek.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-02"
     resource: "https://api-docs.deepseek.com/quick_start/pricing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-03"
     resource: "https://api-docs.deepseek.com/quick_start/rate_limit"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-04"
     resource: "https://api-docs.deepseek.com/quick_start/token_usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-05"
     resource: "https://api-docs.deepseek.com/guides/tool_calls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-06"
     resource: "https://api-docs.deepseek.com/guides/kv_cache"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-07"
     resource: "https://api-docs.deepseek.com/guides/anthropic_api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-08"
     resource: "https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-09"
     resource: "https://api-docs.deepseek.com/updates"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "deepseek-10"
     resource: "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-11"
     resource: "https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-12"
     resource: "https://status.deepseek.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-13"
     resource: "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-14"
     resource: "https://github.com/deepseek-ai/deepseek-harness"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-15"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-16"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/sandbox.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-17"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/approval.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-18"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/permission-presets.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-19"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/credentials.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-20"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/mcp.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-21"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/persistence.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-22"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/subagent.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-23"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/agent-team.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-24"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/tool-catalog.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-25"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/tool-execution-pipeline.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-26"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/network-proxy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-27"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/otel.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-28"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/mcp-memory.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-30"
     resource: "https://www.protectivesecurity.gov.au/system/files/2025-02/PSPF-Direction-001-2025_1.pdf"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "deepseek-r18-01"
     resource: "https://deepseek-harness.github.io/deepseek-harness/en/reference/subsystems/sandbox.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-r18-02"
     resource: "https://deepseek-harness.github.io/deepseek-harness/en/reference/subsystems/permission-presets.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-r18-03"
     resource: "https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-r18-04"
     resource: "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-r18-05"
     resource: "https://www.protectivesecurity.gov.au/system/files/2025-02/PSPF-Direction-001-2025_1.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "deepseek-r18-06"
     resource: "https://deepseek-harness.github.io/deepseek-harness/en/reference/subsystems/approval.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the DeepSeek cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

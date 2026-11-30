@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id elastic"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Elastic makes Elasticsearch and Kibana, and this research covers Elasticsearch as a retrieval store with RBAC and document-level security, Elastic Agent Builder, Elastic Security for AI workloads and Elastic Observability LLM and agent monitoring (LLM integrations, the Amazon Bedrock AgentCore integration and Agent Builder traces).

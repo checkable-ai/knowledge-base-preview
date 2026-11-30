@@ -15,65 +15,81 @@ sources:
     resource: "https://www.technology1.com/resources/media-releases/technologyone-builds-trust-at-scale-with-global-ai-management-standard-iso-42001"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-01"
     resource: "https://www.technology1.com/products/plus"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-02"
     resource: "https://www.technology1.com/resources/articles/what-is-plus-and-how-does-it-work"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-03"
     resource: "https://www.technology1.com/resources/articles/ai-enabled-products"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-04"
     resource: "https://www.technology1.com/saas-plus/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-05"
     resource: "https://www.technology1.com/__data/assets/pdf_file/0011/295229/TechnologyOne_AI-Policy.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-06"
     resource: "https://www.technology1.com/resources/media-releases/technologyone-builds-trust-at-scale-with-global-ai-management-standard-iso-42001"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-07"
     resource: "https://www.technology1.com/resources/media-releases/technologyone-unleashes-game-changing-ai-revolution-in-enterprise-software"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-09"
     resource: "https://www.technology1.com/products/guide/guide-for-students"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-r18-01"
     resource: "https://www.technology1.com/products/plus"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-r18-02"
     resource: "https://www.technology1.com/resources/articles/what-is-plus-and-how-does-it-work"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-r18-03"
     resource: "https://www.technology1.com/products/payroll"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-r18-04"
     resource: "https://www.technology1.com/saas-plus/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "technologyone-plus-r18-05"
     resource: "https://www.technology1.com/saas-plus/software-releases/2026a"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "technologyone-plus-r18-07"
     resource: "https://www.technology1.com/products/human-resources"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the TechnologyOne Plus cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

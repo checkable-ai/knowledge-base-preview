@@ -15,157 +15,196 @@ sources:
     resource: "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-107f8398da2d"
     resource: "https://docs.github.com/en/copilot/concepts/customizations/mcp"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2b78f55b9c5a"
     resource: "https://docs.github.com/en/copilot/concepts/customizations/hooks"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2c7aab143498"
     resource: "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/prepare-for-custom-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-35852f415d7b"
     resource: "https://docs.github.com/en/copilot/concepts/prompting-and-context/copilot-memory"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-68f6f66c07ac"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/agent-loop"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c23546367a96"
     resource: "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/session-data"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e0f08fbb5fd2"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ec1b443285af"
     resource: "https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "gh-audit"
     resource: "https://docs.github.com/en/copilot/reference/enterprise-administrators/agentic-audit-log-events"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-billing"
     resource: "https://docs.github.com/en/billing/concepts/product-billing/github-copilot-billing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-budgets"
     resource: "https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/budgets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-cloud"
     resource: "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-custom"
     resource: "https://docs.github.com/en/copilot/reference/custom-agents-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-deploy-policy"
     resource: "https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/deploy-managed-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-firewall"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-guardrails"
     resource: "https://docs.github.com/en/copilot/tutorials/cloud-agent/build-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-hooks"
     resource: "https://docs.github.com/en/copilot/reference/hooks-reference"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-management"
     resource: "https://docs.github.com/en/copilot/concepts/enterprise/agent-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-mcp"
     resource: "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/mcp-and-cloud-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-memory"
     resource: "https://docs.github.com/en/copilot/concepts/agents/copilot-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-models"
     resource: "https://docs.github.com/en/copilot/reference/ai-models/supported-models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-otel"
     resource: "https://docs.github.com/en/copilot/concepts/enterprise/opentelemetry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-permissions"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/allowing-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-policy"
     resource: "https://docs.github.com/en/copilot/reference/enterprise-administrators/enterprise-managed-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-sandbox"
     resource: "https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-sdk"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-sdk"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-secrets"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/configure-secrets-and-variables"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-security"
     resource: "https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "gh-sessions"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "github-r18-01"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "github-r18-02"
     resource: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "github-r18-03"
     resource: "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/risks-and-mitigations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "github-r18-04"
     resource: "https://docs.github.com/en/enterprise-cloud@latest/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/accessing-compliance-reports-for-your-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "github-r18-05"
     resource: "https://github.blog/changelog/2024-12-06-the-latest-github-and-github-copilot-soc-reports-are-now-available/"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "github-r18-06"
     resource: "https://github.blog/changelog/2026-04-13-copilot-data-residency-in-us-eu-and-fedramp-compliance-now-available"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "owasp"
     resource: "https://genai.owasp.org/llm-top-10/"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
   - id: "self-redteam"
     resource: "https://www.promptfoo.dev/docs/red-team/"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the GitHub Copilot cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

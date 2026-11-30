@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id mlflow"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 MLflow is an open-source platform for GenAI tracing, evaluation, model and prompt registries and an AI gateway, and this research covers MLflow open source with Databricks managed MLflow noted where it differs.

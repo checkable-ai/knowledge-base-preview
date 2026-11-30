@@ -15,177 +15,221 @@ sources:
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/chat"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-11168bffa033"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/glossary"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2fedc9e79322"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/collect-traces"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-47046095740e"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/elastic-agent-builder"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-519bfbbcb688"
     resource: "https://www.elastic.co/docs/reference/ingest-processor/htmlstrip-processor"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6bd04f5e6fed"
     resource: "https://www.elastic.co/docs/reference/integrations/osquery_manager"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7536f68d067c"
     resource: "https://www.elastic.co/docs/explore-analyze/workflows/authoring-techniques/pass-data-handle-errors"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7d3516974173"
     resource: "https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/integrations/aws_bedrock/aws_bedrock_guardrails_multiple_violations_by_single_user"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8b61ac4809a3"
     resource: "https://www.elastic.co/docs/reference/kibana/connectors-kibana/elastic-managed-llm"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "elastic-01"
     resource: "https://www.elastic.co/docs/deploy-manage/users-roles/cluster-or-deployment-auth/controlling-access-at-document-field-level"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-03"
     resource: "https://www.elastic.co/docs/solutions/search/elastic-agent-builder"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-04"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-05"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/a2a-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-06"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/tools/mcp-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-08"
     resource: "https://www.elastic.co/security-labs/elastic-advances-llm-security"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "elastic-09"
     resource: "https://www.elastic.co/docs/solutions/security/ai/ai-assistant"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-11"
     resource: "https://www.elastic.co/docs/deploy-manage/users-roles/cluster-or-deployment-auth/submitting-requests-on-behalf-of-other-users"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-12"
     resource: "https://www.elastic.co/docs/deploy-manage/api-keys/elasticsearch-api-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-13"
     resource: "https://www.elastic.co/docs/manage-data/lifecycle/index-lifecycle-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-14"
     resource: "https://www.elastic.co/docs/explore-analyze/elastic-inference/inference-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-16"
     resource: "https://www.elastic.co/docs/reference/search-connectors/document-level-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-17"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/tools/custom-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-18"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-19"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/custom-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-20"
     resource: "https://www.elastic.co/docs/solutions/security/configure-elastic-defend"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-21"
     resource: "https://www.elastic.co/docs/solutions/security/ai/attack-discovery"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-22"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/limitations-known-issues"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-23"
     resource: "https://www.elastic.co/docs/explore-analyze/workflows"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-24"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/agents-and-workflows"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-25"
     resource: "https://www.elastic.co/trust"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-26"
     resource: "https://www.elastic.co/docs/reference/kibana/connectors-kibana/mcp-action-type"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-27"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-01"
     resource: "https://www.elastic.co/trust"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-02"
     resource: "https://www.elastic.co/blog/achieving-irap-protected-level-assessment-elastic-cloud"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "elastic-r18-03"
     resource: "https://www.elastic.co/blog/elastic-cloud-serverless-achieves-major-compliance-certifications"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "elastic-r18-04"
     resource: "https://www.elastic.co/docs/solutions/security/endpoint-response-actions/isolate-host"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-05"
     resource: "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-invalidate-api-key"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-06"
     resource: "https://www.elastic.co/docs/solutions/observability/applications/llm-observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-07"
     resource: "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/collect-traces"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-08"
     resource: "https://www.elastic.co/observability-labs/blog/llm-agentic-ai-observability-amazon-bedrock-agentcore"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "elastic-r18-09"
     resource: "https://www.elastic.co/observability-labs/blog/ai-agent-observability-audit-trail"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "elastic-r18-10"
     resource: "https://www.elastic.co/docs/explore-analyze/machine-learning/anomaly-detection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "elastic-r18-11"
     resource: "https://www.elastic.co/docs/deploy-manage/security/logging-configuration/security-event-audit-logging"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Elastic cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,125 +15,156 @@ sources:
     resource: "https://developer.broadcom.com/xapis/vmware-private-ai-service-api/latest/api/v1/compatibility/openai/v1/agents/post/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-527a24ad8692"
     resource: "https://developer.broadcom.com/xapis/vmware-private-ai-service-api/latest/api/v1/compatibility/openai/v1/agents/get/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8446819e4356"
     resource: "https://blogs.vmware.com/cloud-foundation/2024/05/07/whats-new-in-the-vmware-private-ai-foundation-with-nvidia-ga-release/"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-bf270fd11569"
     resource: "https://github.com/vmware/vcf-security-and-compliance-guidelines/blob/main/security-design/vcf-91-securing-ai-workloads.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-01"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/private-ai-release-notes/vmware-private-ai-services-release-notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-02"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-release-notes/vmware-private-ai-services-release-notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-03"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/private-ai-release-notes/vmware-private-ai-foundation-with-nvidia-91-release-notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-04"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-release-notes/vmware-private-ai-foundation-with-nvidia-90-release-notes.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-05"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/design/design-library/private-ai-platform-detailed-design/private-ai-services.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-06"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/deploying-private-ai-foundation-with-nvidia/installing-and-configuring-private-ai-services/identity-and-access-management-requirements-for-private-ai-services.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-07"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-08"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-09"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/storing-ml-models-in-vmware-private-ai-foundation.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-10"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/storing-ml-models-in-vmware-private-ai-foundation/validate-approve-and-upload-an-ml-model.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-11"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/adding-mcp-servers-for-real-time-data-access-and-specialized-ai-capabilities.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-12"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/adding-mcp-servers-for-real-time-data-access-and-specialized-ai-capabilities/connect-to-an-mcp-server.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-13"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/adding-mcp-servers-for-real-time-data-access-and-specialized-ai-capabilities/exploring-the-mcp-tools-avaiable-in-your-namespace.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-14"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/deploy-an-agent-for-a-rag-application.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-15"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/adding-context-to-model-responses-by-using-knowledge-bases.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-16"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/adding-context-to-model-responses-by-using-knowledge-bases/add-a-data-source-for-a-knowledge-base.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-17"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/adding-context-to-model-responses-by-using-knowledge-bases/considerations-when-using-knowledge-bases.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-18"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/deploying-model-endpoints.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-19"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/observing-the-performance-of-private-ai-services-components.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-20"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x/what-is-private-ai-services/tracing-agent-operation-and-knowledge-base-indexing.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-21"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/generate-api-tokens-for-local-accounts.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-22"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/connect-to-a-remote-model-running-in-the-cloud.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-23"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-1/what-is-private-ai-services/share-a-model-with-other-private-ai-services-instances.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-24"
     resource: "https://techdocs.broadcom.com/us/en/vmware-cis/private-ai/foundation-with-nvidia/9-0/private-ai-foundation-9-x.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "vmware-private-ai-25"
     resource: "https://blogs.vmware.com/cloud-foundation/2026/05/05/streamline-simplify-and-protect-all-your-ai-workloads-with-vcf-9-1/"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
   - id: "vmware-private-ai-26"
     resource: "https://docs.nvidia.com/ai-enterprise/release-7/latest/index.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the VMware Private AI Foundation with NVIDIA cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

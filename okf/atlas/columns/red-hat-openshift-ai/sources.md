@@ -15,117 +15,146 @@ sources:
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/developer-preview-features_relnotes"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-1a06d06abc53"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/govern_llm_access_with_models-as-a-service/deploy-and-manage-models-as-a-service"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-30c5c755c993"
     resource: "https://docs.redhat.com/en/documentation/red_hat_connectivity_link/1.3/html/registering_mcp_servers_and_creating_policies/mcp-gateway-revoke-mcp-server-tool-access"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8bf8c8df17d8"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/new-features-and-enhancements_relnotes"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f171780af500"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/enabling_ai_safety_with_guardrails/enabling-ai-safety-with-nemo-guardrails_nemo-guardrails"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-02"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/release_notes/index"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-03"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.4/html-single/release_notes/index"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-04"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/govern_llm_access_with_models-as-a-service/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-05"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/working_with_the_mcp_catalog/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-06"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/enabling_ai_safety_with_guardrails/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-07"
     resource: "https://docs.redhat.com/en/documentation/red_hat_connectivity_link/1.4/html-single/mcp_gateway/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-08"
     resource: "https://docs.redhat.com/en/documentation/red_hat_connectivity_link/1.4/html-single/register_mcp_servers_and_create_policies/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-11"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/working_with_ogx/ogx-apis_rag"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-12"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/working_with_ogx/ogx-security-guide_rag"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-13"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/working_with_model_registries/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-14"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/managing_model_registries/managing-model-registry-permissions_managing-model-registries"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-15"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/monitoring_your_ai_systems/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-16"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/evaluating_ai_systems/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-17"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/working_with_mlflow/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-18"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/working_with_machine_learning_features/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-19"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/managing_openshift_ai/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-20"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html-single/working_with_the_model_catalog/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-21"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/manage_and_govern_model_catalog_sources/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-22"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/deploying_models/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-23"
     resource: "https://docs.redhat.com/en/documentation/red_hat_ai_inference_server/latest"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-24"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/creating_a_workbench/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-25"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/managing_resources/index"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "red-hat-openshift-ai-26"
     resource: "https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Red Hat OpenShift AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,269 +15,339 @@ sources:
     resource: "https://support.claude.com/en/articles/9970975-access-audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-02"
     resource: "https://support.claude.com/en/articles/13015708-access-the-compliance-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-03"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-04"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-05"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-sessions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-06"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-content-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-07"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-org-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-08"
     resource: "https://platform.claude.com/docs/en/manage-claude/inference-hooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-09"
     resource: "https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-10"
     resource: "https://support.claude.com/en/articles/13200993-restrict-access-to-claude-with-ip-allowlisting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-11"
     resource: "https://support.claude.com/en/articles/13198485-enforce-network-level-access-control-with-tenant-restrictions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-12"
     resource: "https://support.claude.com/en/articles/13930458-set-up-role-based-permissions-on-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-13"
     resource: "https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-14"
     resource: "https://support.claude.com/en/articles/13132885-set-up-single-sign-on-sso"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-15"
     resource: "https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-16"
     resource: "https://support.claude.com/en/articles/14625619-claim-and-migrate-accounts-on-your-domain"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-17"
     resource: "https://support.claude.com/en/articles/13163631-configuring-session-security-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-18"
     resource: "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-19"
     resource: "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-20"
     resource: "https://support.claude.com/en/articles/14479288-claude-cowork-architecture-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-21"
     resource: "https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-22"
     resource: "https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-23"
     resource: "https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-24"
     resource: "https://code.claude.com/docs/en/server-managed-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-25"
     resource: "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-26"
     resource: "https://support.claude.com/en/articles/12592343-enabling-and-using-the-desktop-extension-allowlist"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-27"
     resource: "https://support.claude.com/en/articles/15537633-authorize-mcp-connectors-for-your-entire-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-28"
     resource: "https://support.claude.com/en/articles/15402193-restrict-verified-domain-connectors-to-your-enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-29"
     resource: "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-30"
     resource: "https://support.claude.com/en/articles/15927065-get-started-with-skill-and-plugin-scanning"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-31"
     resource: "https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-32"
     resource: "https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-33"
     resource: "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-34"
     resource: "https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-35"
     resource: "https://support.claude.com/en/articles/12157520-claude-code-usage-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-36"
     resource: "https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-37"
     resource: "https://support.claude.com/en/articles/15330651-claude-enterprise-admin-api-reference-guide"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-38"
     resource: "https://platform.claude.com/docs/en/manage-claude/analytics-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-39"
     resource: "https://support.claude.com/en/articles/15422948-enable-us-only-inference-for-your-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-40"
     resource: "https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-41"
     resource: "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-42"
     resource: "https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "claude-enterprise-43"
     resource: "https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-44"
     resource: "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-45"
     resource: "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-46"
     resource: "https://support.claude.com/en/articles/15694740-manage-model-access-for-your-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-47"
     resource: "https://platform.claude.com/docs/en/manage-claude/access-transparency"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-48"
     resource: "https://support.claude.com/en/articles/13346720-export-your-organization-s-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-49"
     resource: "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-50"
     resource: "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-51"
     resource: "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-52"
     resource: "https://support.claude.com/en/articles/9927533-control-project-sharing-for-your-organization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-53"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-faq"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-54"
     resource: "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-55"
     resource: "https://support.claude.com/en/articles/14546867-set-organization-instructions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-56"
     resource: "https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-57"
     resource: "https://support.claude.com/en/articles/15167101-get-started-with-claude-compliance-api-integrations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-58"
     resource: "https://support.claude.com/en/articles/15505325-what-are-customer-managed-encryption-keys-cmek"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-59"
     resource: "https://support.claude.com/en/articles/9266767-what-is-the-team-plan"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-60"
     resource: "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-enterprise-61"
     resource: "https://code.claude.com/docs/en/cloud-environments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-51665b652e20"
     resource: "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5194c9296ca8"
     resource: "https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5f97cd27c480"
     resource: "https://code.claude.com/docs/en/sandboxing"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c059e689c495"
     resource: "https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e4bdeb479512"
     resource: "https://www.anthropic.com/research/how-we-contain-claude"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Claude business plans cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -808,4 +878,4 @@ Every source the Claude business plans cells cite, with its tier from the knowle
 - URL: https://www.anthropic.com/research/how-we-contain-claude
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c4-2](c4-2.md)
+- Cited by: [c2-5](c2-5.md), [c4-2](c4-2.md)

@@ -15,133 +15,172 @@ sources:
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-owners-sponsors-managers"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-27129af659a3"
     resource: "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-shadow-ai-discovery"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-42bc01e23e96"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities"
     locator: "registry entry"
     tier: null
-  - id: "confirm-6c471177ffbd"
-    resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-on-behalf-of-oauth-flow"
+    source_kind: "vendor-docs"
+  - id: "confirm-fbae4e636fe9"
+    resource: "https://learn.microsoft.com/en-us/entra/id-governance/agent-sponsor-tasks"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-01"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/what-is-agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-02"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-use-entra-agent-identities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-03"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/agent-blueprint"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-04"
     resource: "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-05"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-oauth-protocols"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-06"
     resource: "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-07"
     resource: "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-08"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/identity-professional/sign-in-audit-logs-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-09"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-10"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-owners-sponsors-managers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-11"
     resource: "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-secure-web-ai-gateway-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-12"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/security-for-ai-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-13"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-on-behalf-of-oauth-flow"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-14"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/how-to-validate-agent-tokens-downstream-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-15"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/microsoft-entra-sdk-for-agent-identities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-16"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/whats-new-agent-id"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "microsoft-entra-agent-id-17"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-registry-convergence"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-18"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/agent-access-packages"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-19"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/concept-agent-identity-deletion"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-20"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-21"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/best-practices-agent-id"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-r18-01"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/disable-agent-identities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-r18-02"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/concept-agent-identity-deletion"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-r18-03"
     resource: "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-secure-web-ai-gateway-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-r18-a1"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-r18-a2"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "microsoft-entra-agent-id-r18-a3"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-entra-agent-id-r18-a4"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Entra Agent ID cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -170,13 +209,13 @@ Every source the Microsoft Entra Agent ID cells cite, with its tier from the kno
 - Checked: not recorded
 - Cited by: [c4-4](c4-4.md)
 
-### confirm-6c471177ffbd
+### confirm-fbae4e636fe9
 
 - Title: Quoted by the confirm agents
-- URL: https://learn.microsoft.com/en-us/entra/agent-id/agent-on-behalf-of-oauth-flow
+- URL: https://learn.microsoft.com/en-us/entra/id-governance/agent-sponsor-tasks
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c4-2](c4-2.md)
+- Cited by: [c6-6](c6-6.md)
 
 ### microsoft-entra-agent-id-01
 

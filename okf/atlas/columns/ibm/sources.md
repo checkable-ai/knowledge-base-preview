@@ -15,213 +15,266 @@ sources:
     resource: "https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=workflows-adding-user-activities"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5afcff315917"
     resource: "https://www.ibm.com/new/announcements/new-in-ibm-watsonx-governance-govern-ai-agents-as-you-build-expand-accountability-and-streamline-compliance"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5e2413e590bb"
     resource: "https://www.ibm.com/docs/en/watsonx/saas?topic=watsonx-security-foundation-models"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-853a78902e8c"
     resource: "https://www.ibm.com/docs/en/watsonx/saas?topic=governing-ai"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-cfbf54d15ff3"
     resource: "https://www.ibm.com/docs/en/watsonx/w-and-w/2.4.x?topic=solution-model-risk-governance-workflows"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e82df0757524"
     resource: "https://www.ibm.com/docs/en/watsonx/w-and-w/2.2.0?topic=ai-using-governed-agentic-catalog"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "ibm-01"
     resource: "https://developer.watson-orchestrate.ibm.com/connections/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-02"
     resource: "https://www.ibm.com/docs/en/SSAVQO/manage/credentials.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-03"
     resource: "https://developer.watson-orchestrate.ibm.com/connections/oauth2_token_lifecycle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-04"
     resource: "https://developer.watson-orchestrate.ibm.com/tutorials/workday_sso_connections/sso-diagram-concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-05"
     resource: "https://developer.watson-orchestrate.ibm.com/agents/connect_agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-06"
     resource: "https://developer.watson-orchestrate.ibm.com/controls/managing_controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-07"
     resource: "https://developer.watson-orchestrate.ibm.com/plugins/plugins"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-08"
     resource: "https://developer.watson-orchestrate.ibm.com/llm/model_policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-09"
     resource: "https://developer.watson-orchestrate.ibm.com/llm/managing_llm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-10"
     resource: "https://developer.watson-orchestrate.ibm.com/agents/import_agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-11"
     resource: "https://developer.watson-orchestrate.ibm.com/agents/build_agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-12"
     resource: "https://developer.watson-orchestrate.ibm.com/tools/create_tool"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-13"
     resource: "https://developer.watson-orchestrate.ibm.com/tools/toolkits/remote_mcp_toolkits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-14"
     resource: "https://developer.watson-orchestrate.ibm.com/tools/toolkits/local_mcp_toolkits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-15"
     resource: "https://developer.watson-orchestrate.ibm.com/tools/flows/user_activities_node"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-16"
     resource: "https://developer.watson-orchestrate.ibm.com/traces/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-17"
     resource: "https://developer.watson-orchestrate.ibm.com/llm/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-18"
     resource: "https://developer.watson-orchestrate.ibm.com/evaluate/llm_vulnerability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-19"
     resource: "https://developer.watson-orchestrate.ibm.com/evaluate/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-20"
     resource: "https://developer.watson-orchestrate.ibm.com/sdk/context"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-21"
     resource: "https://developer.watson-orchestrate.ibm.com/workspaces/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-22"
     resource: "https://www.ibm.com/docs/en/SSAVQO/security/activity_tracker.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-23"
     resource: "https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=users-roles-watsonx-orchestrate"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-24"
     resource: "https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=memory-managing-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-25"
     resource: "https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=operating-agentic-control-plane"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-26"
     resource: "https://www.ibm.com/new/announcements/new-in-ibm-watsonx-orchestrate-expanded-third-party-agent-management-and-agent-identities"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "ibm-27"
     resource: "https://www.ibm.com/docs/SSLSRPV_2.2.x/wsj/analyze-data/gov-agent-catalog.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-28"
     resource: "https://www.ibm.com/docs/SSLSRPV_2.2.x/wsj/analyze-data/gov-agent-tool-agent-lifecycle.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-29"
     resource: "https://www.ibm.com/docs/en/SSLSRPV_latest/svc-watsonxgov/wxgov_reference.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-30"
     resource: "https://www.ibm.com/docs/SSYOK8/wsj/analyze-data/xgov-overview.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-31"
     resource: "https://ibm.com/docs/SSLSRPV_2.2.x/fixlist/watsonxgov-fixlist.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "ibm-32"
     resource: "https://www.ibm.com/docs/SSYOK8/wsj/getting-started/whats-new-wx.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "ibm-33"
     resource: "https://ibm.github.io/watsonx-ai-python-sdk/v1.7.1/model_gateway.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-34"
     resource: "https://www.ibm.com/docs/en/SSYOK8/wsj/analyze-data/fm-security.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-36"
     resource: "https://developer.watson-orchestrate.ibm.com/tutorials/ci_cd/deployment-cicd-approach-3"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-37"
     resource: "https://developer.watson-orchestrate.ibm.com/apis/agent-releases/switch-current-agent-version-of-an-environment-to-a-new-version"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-38"
     resource: "https://developer.watson-orchestrate.ibm.com/apis/agents/get-list-of-connections-from-all-tools-associated-with-an-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-39"
     resource: "https://developer.watson-orchestrate.ibm.com/tools/log_behavior"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-40"
     resource: "https://developer.watson-orchestrate.ibm.com/agents/agent_design/mcp_integration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-41"
     resource: "https://developer.watson-orchestrate.ibm.com/notices/spbd"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-r18-01"
     resource: "https://developer.watson-orchestrate.ibm.com/tools/create_tool"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-r18-02"
     resource: "https://developer.watson-orchestrate.ibm.com/apis/orchestrate-agent/cancel-an-orchestrate-assistant-run"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-r18-03"
     resource: "https://developer.watson-orchestrate.ibm.com/apis/agent-releases/undeploy-a-released-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-r18-04"
     resource: "https://www.ibm.com/cloud/compliance/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-r18-05"
     resource: "https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/regional-datactr.html?context=wx"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ibm-r18-06"
     resource: "https://www.hostingcertification.gov.au/certified-service-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the IBM watsonx cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -256,7 +309,7 @@ Every source the IBM watsonx cells cite, with its tier from the knowledge base's
 - URL: https://www.ibm.com/docs/en/watsonx/saas?topic=governing-ai
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c6-3](c6-3.md), [c6-5](c6-5.md), [c6-7](c6-7.md)
+- Cited by: [c6-5](c6-5.md), [c6-7](c6-7.md)
 
 ### confirm-cfbf54d15ff3
 

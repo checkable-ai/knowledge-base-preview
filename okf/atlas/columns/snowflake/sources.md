@@ -11,228 +11,319 @@ tags:
   - "data-ai-platforms"
   - "sources"
 sources:
+  - id: "confirm-5f148246a195"
+    resource: "https://docs.snowflake.com/en/user-guide/trust-center/notification-integrations"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-933d4dd5ce8b"
+    resource: "https://docs.snowflake.com/en/LIMITEDACCESS/developer-guide/cortex-sandboxes/concepts-and-security"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9b7164ff9d9f"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-cowork"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ee005e4c4996"
     resource: "https://www.snowflake.com/en/blog/ISO-IEC-42001-AI-certification/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-ef490c19ae78"
+    resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f33edf2d6674"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway/tools/admin-activity"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-fc1f8e9a15f9"
+    resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "snowflake-01"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-02"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-setup"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-03"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-04"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-code-execution-tool"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-05"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-monitor"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-06"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-versioning"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-07"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-08"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-10"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql-privileges-and-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-11"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/ai-func-cost-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-12"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql-regional-availability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-13"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cross-region-inference"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-14"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-threads"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-15"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-threads-rest-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-16"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-skills"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-17"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-intelligence"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-18"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-cowork/deploy-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-21"
     resource: "https://docs.snowflake.com/en/user-guide/trust-center/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-22"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/ai-observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-23"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-evaluations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-24"
     resource: "https://docs.snowflake.com/en/developer-guide/snowflake-ml/model-registry/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-25"
     resource: "https://docs.snowflake.com/en/developer-guide/external-network-access/external-network-access-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-26"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-inaccessible-tool-handling"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-27"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-manage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-28"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-run"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-29"
     resource: "https://docs.snowflake.com/en/sql-reference/sql/create-secret"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-30"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-31"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-32"
     resource: "https://docs.snowflake.com/en/user-guide/contacts-using"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-33"
     resource: "https://docs.snowflake.com/en/user-guide/classify-intro"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-34"
     resource: "https://docs.snowflake.com/en/sql-reference/functions/ai_redact"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-35"
     resource: "https://docs.snowflake.com/en/user-guide/intro-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-36"
     resource: "https://docs.snowflake.com/en/sql-reference/local/ai_observability_events"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-od-c3-1"
     resource: "https://docs.snowflake.com/user-guide/snowflake-cortex/cortex-ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-od-c3-2"
     resource: "https://docs.snowflake.com/user-guide/snowflake-cortex/cortex-ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-01"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-02"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway/cost-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-03"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-04"
     resource: "https://www.snowflake.com/en/blog/cortex-ai-gateway-control-plane-enterprise-ai/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-05"
     resource: "https://www.snowflake.com/en/news/press-releases/snowflake-advances-the-trusted-agentic-enterprise-era-with-unified-monitoring-and-cost-management/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-06"
     resource: "https://www.snowflake.com/en/news/press-releases/snowflake-announces-intent-to-acquire-natoma-providing-secure-connectivity-for-the-agentic-enterprise"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-07"
     resource: "https://docs.snowflake.com/en/user-guide/budgets/per-user-quotas"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-08"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql-privileges-and-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-09"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-guardrails"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-10"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-11"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-monitor"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-12"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/ai-func-cost-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-13"
     resource: "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-code-execution-tool"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-14"
     resource: "https://docs.snowflake.com/en/user-guide/intro-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-15"
     resource: "https://www.snowflake.com/en/blog/irap-protected-google-cloud/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "snowflake-r18-16"
     resource: "https://docs.snowflake.com/en/user-guide/intro-regions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Snowflake cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-5f148246a195
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.snowflake.com/en/user-guide/trust-center/notification-integrations
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c7-2](c7-2.md)
+
+### confirm-933d4dd5ce8b
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.snowflake.com/en/LIMITEDACCESS/developer-guide/cortex-sandboxes/concepts-and-security
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-7](c2-7.md)
 
 ### confirm-9b7164ff9d9f
 
@@ -250,6 +341,14 @@ Every source the Snowflake cells cite, with its tier from the knowledge base's s
 - Checked: not recorded
 - Cited by: [c6-13](c6-13.md)
 
+### confirm-ef490c19ae78
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-2](c3-2.md)
+
 ### confirm-f33edf2d6674
 
 - Title: Quoted by the confirm agents
@@ -257,6 +356,14 @@ Every source the Snowflake cells cite, with its tier from the knowledge base's s
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c7-9](c7-9.md)
+
+### confirm-fc1f8e9a15f9
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-4](c2-4.md)
 
 ### snowflake-01
 

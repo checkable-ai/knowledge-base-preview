@@ -15,157 +15,201 @@ sources:
     resource: "https://smbtech.au/news/atlassian-expands-rovo-with-studio-workspace-autonomous-max-mode-and-enterprise-governance-controls/"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
   - id: "atlassian-rovo-02"
     resource: "https://support.atlassian.com/studio/docs/understand-rovo-agent-accounts/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-03"
     resource: "https://support.atlassian.com/studio/docs/configure-a-rovo-agents-identity/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-04"
     resource: "https://support.atlassian.com/organization-administration/docs/manage-agents-in-your-organization/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-05"
     resource: "https://support.atlassian.com/organization-administration/docs/manage-default-access-for-future-agents/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-06"
     resource: "https://support.atlassian.com/studio/docs/manage-who-can-create-in-studio/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-07"
     resource: "https://support.atlassian.com/studio/docs/best-practices-to-automate-agents-safely/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-08"
     resource: "https://support.atlassian.com/studio/docs/add-tools-to-rovo-agents/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-09"
     resource: "https://support.atlassian.com/studio/docs/create-and-edit-rovo-agents/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-10"
     resource: "https://www.atlassian.com/trust/ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-11"
     resource: "https://support.atlassian.com/rovo/docs/rovo-data-privacy-and-usage-guidelines/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-12"
     resource: "https://support.atlassian.com/organization-administration/docs/atlassian-hosted-llms/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-13"
     resource: "https://support.atlassian.com/organization-administration/docs/activate-atlassian-intelligence-for-products/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-14"
     resource: "https://support.atlassian.com/organization-administration/docs/gain-insights-into-rovo-ai-activity/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-15"
     resource: "https://support.atlassian.com/rovo/docs/review-live-conversations-with-your-rovo-agent/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-16"
     resource: "https://support.atlassian.com/rovo/docs/what-is-rovo-memory-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-17"
     resource: "https://support.atlassian.com/organization-administration/docs/manage-external-mcp-servers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-18"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/control-atlassian-rovo-mcp-server-settings/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-19"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/monitor-atlassian-rovo-mcp-server-activity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-20"
     resource: "https://support.atlassian.com/organization-administration/docs/manage-blocklist/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-21"
     resource: "https://support.atlassian.com/atlassian-ai-gateway/docs/set-up-agent2agent-connections/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-22"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/manage-a2a-connections-in-admin-hub/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-23"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/accessing-audit-log-activities/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-24"
     resource: "https://community.atlassian.com/learning/lesson/monitor-rovo-using-insights"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-25"
     resource: "https://support.atlassian.com/rovo/docs/use-tools-in-rovo-dev-cli/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-26"
     resource: "https://support.atlassian.com/rovo/docs/manage-rovo-dev-cli-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-27"
     resource: "https://support.atlassian.com/rovo/docs/rovo-dev-rollout/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-28"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-29"
     resource: "https://www.atlassian.com/trust/ai/transparency"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-30"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/learn-more-about-audit-log-webhooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-31"
     resource: "https://support.atlassian.com/security-and-access-policies/docs/what-is-guard-detect"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-r18-01"
     resource: "https://support.atlassian.com/rovo/docs/manage-rovo-dev-cli-settings/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-r18-02"
     resource: "https://support.atlassian.com/organization-administration/docs/manage-rovo-access/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-r18-03"
     resource: "https://support.atlassian.com/rovo/docs/rovo-dev-rollout/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-r18-04"
     resource: "https://www.atlassian.com/trust/compliance/resources/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-r18-05"
     resource: "https://www.atlassian.com/trust/ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "atlassian-rovo-r18-06"
     resource: "https://www.atlassian.com/trust/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-ad26deece25d"
     resource: "https://support.atlassian.com/rovo/docs/rovo-agent-permissions-and-governance/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-e89fa1355d52"
+    resource: "https://www.atlassian.com/software/guard/guide"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Atlassian Rovo cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -473,3 +517,11 @@ Every source the Atlassian Rovo cells cite, with its tier from the knowledge bas
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c6-6](c6-6.md)
+
+### confirm-e89fa1355d52
+
+- Title: Quoted by the confirm agents
+- URL: https://www.atlassian.com/software/guard/guide
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-3](c3-3.md)

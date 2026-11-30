@@ -15,109 +15,142 @@ sources:
     resource: "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-19e3b4c7c4a0"
     resource: "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c75c232b13a2"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-27001"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ff0be3b78458"
     resource: "https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-01"
     resource: "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-02"
     resource: "https://learn.microsoft.com/en-us/purview/compliance-manager-assessments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-03"
     resource: "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-purview-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-04"
     resource: "https://learn.microsoft.com/en-us/purview/ai-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-05"
     resource: "https://learn.microsoft.com/en-us/purview/ai-agent-365"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-06"
     resource: "https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-07"
     resource: "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-08"
     resource: "https://learn.microsoft.com/en-us/purview/developer/secure-ai-with-purview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-09"
     resource: "https://learn.microsoft.com/en-us/purview/audit-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-10"
     resource: "https://learn.microsoft.com/en-us/purview/dspm-for-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-11"
     resource: "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-12"
     resource: "https://learn.microsoft.com/en-us/purview/compliance-manager-improvement-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-13"
     resource: "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-14"
     resource: "https://learn.microsoft.com/en-us/purview/audit-solutions-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-15"
     resource: "https://learn.microsoft.com/en-us/purview/unified-catalog"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-16"
     resource: "https://learn.microsoft.com/en-us/purview/ai-azure-foundry"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-r18-01"
     resource: "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-r18-02"
     resource: "https://learn.microsoft.com/en-us/purview/ai-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-r18-a1"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-r18-a2"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "microsoft-purview-r18-a3"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-purview-r18-a4"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Purview (DSPM for AI, Compliance Manager) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

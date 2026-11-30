@@ -15,201 +15,261 @@ sources:
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/agent-owners-sponsors-managers"
     locator: "registry entry"
     tier: 1
-  - id: "confirm-19e3b4c7c4a0"
-    resource: "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory"
-    locator: "registry entry"
-    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-1b8a95751e65"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-3f6cef0228fa"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-details"
     locator: "registry entry"
     tier: null
-  - id: "confirm-5655e396bceb"
-    resource: "https://learn.microsoft.com/en-us/windows-365/enterprise/report-resource-performance"
+    source_kind: "vendor-docs"
+  - id: "confirm-6043d5078661"
+    resource: "https://support.microsoft.com/en-us/windows/ai/ai-features/experimental-agentic-features"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6442fe587b86"
     resource: "https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-sc-agents-step2"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7231801d1d33"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-772a577390a2"
+    resource: "https://learn.microsoft.com/en-us/windows-365/agents/device-management-cloud-pcs-agents"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-87b683af1d8e"
     resource: "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-93cea7073958"
+    resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a0ae71eac4db"
     resource: "https://learn.microsoft.com/en-us/windows-365/agents/security-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c9a34f4c1cfc"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/govern-agents-identities-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d14a5ad61032"
     resource: "https://learn.microsoft.com/en-us/purview/compliance-manager-improvement-actions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-de3ec3faff3f"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ec888edd996a"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f598ef3c6d2d"
     resource: "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f5fc11b6a322"
     resource: "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-actions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-fe5798a8d250"
     resource: "https://learn.microsoft.com/en-us/purview/compliance-manager-assessments"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "ms-a2a"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-agent-agent-to-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-analytics"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-architecture"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture-data-protection-auditing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-audit"
     resource: "https://learn.microsoft.com/en-us/purview/audit-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-changes"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new/"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "ms-cloudpc"
     resource: "https://learn.microsoft.com/en-us/windows-365/agents/security-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-consumption"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-consumption"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-credentials"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-no-maker-authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-discovery"
     resource: "https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-data-leak-shadow-ai-step1"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-evals"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-intro"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-govern"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-identity"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/govern-agents-identities-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-memory"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-privacy"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-release"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase3"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-retention"
     resource: "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-review"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/human-supervision-computer-use"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-user-auth"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-windows"
     resource: "https://learn.microsoft.com/en-us/windows/security/book/operating-system-agentic-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "ms-zones"
     resource: "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-01"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-02"
     resource: "https://learn.microsoft.com/en-us/entra/agent-id/disable-agent-identities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-03"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-05"
     resource: "https://learn.microsoft.com/en-us/compliance/anz/blueprint-copilot-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-06"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-ccsl-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-07"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "windows-m365-r18-08"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-09"
     resource: "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-10"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-workload-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-11"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-commitments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-12"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/enterprise/o365-data-locations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-13"
     resource: "https://learn.microsoft.com/en-us/purview/retention-policies-copilot"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "windows-m365-r18-14"
     resource: "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft 365 Copilot cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -221,14 +281,6 @@ Every source the Microsoft 365 Copilot cells cite, with its tier from the knowle
 - Source tier: 1
 - Checked: 2026-10-07
 - Cited by: [c6-6](c6-6.md)
-
-### confirm-19e3b4c7c4a0
-
-- Title: Quoted by the confirm agents
-- URL: https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory
-- Source tier: not yet rated
-- Checked: not recorded
-- Cited by: [c6-10](c6-10.md)
 
 ### confirm-1b8a95751e65
 
@@ -246,13 +298,13 @@ Every source the Microsoft 365 Copilot cells cite, with its tier from the knowle
 - Checked: not recorded
 - Cited by: [c5-5](c5-5.md)
 
-### confirm-5655e396bceb
+### confirm-6043d5078661
 
 - Title: Quoted by the confirm agents
-- URL: https://learn.microsoft.com/en-us/windows-365/enterprise/report-resource-performance
+- URL: https://support.microsoft.com/en-us/windows/ai/ai-features/experimental-agentic-features
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c5-4](c5-4.md)
+- Cited by: [c1-1](c1-1.md)
 
 ### confirm-6442fe587b86
 
@@ -270,6 +322,14 @@ Every source the Microsoft 365 Copilot cells cite, with its tier from the knowle
 - Checked: not recorded
 - Cited by: [c4-3](c4-3.md)
 
+### confirm-772a577390a2
+
+- Title: Quoted by the confirm agents
+- URL: https://learn.microsoft.com/en-us/windows-365/agents/device-management-cloud-pcs-agents
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c5-4](c5-4.md)
+
 ### confirm-87b683af1d8e
 
 - Title: Quoted by the confirm agents
@@ -277,6 +337,14 @@ Every source the Microsoft 365 Copilot cells cite, with its tier from the knowle
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c5-2](c5-2.md)
+
+### confirm-93cea7073958
+
+- Title: Quoted by the confirm agents
+- URL: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c7-2](c7-2.md)
 
 ### confirm-a0ae71eac4db
 

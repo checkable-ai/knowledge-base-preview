@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id opentelemetry-genai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 The OpenTelemetry specification for GenAI client, agent, memory, retrieval, tool and MCP spans, metrics, events and entities, now maintained in the semantic-conventions-genai repository with all signals at Development status.

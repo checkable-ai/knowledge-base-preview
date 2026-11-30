@@ -15,113 +15,141 @@ sources:
     resource: "https://bigid.com/shadow-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-02"
     resource: "https://bigid.com/identity-security/non-human-identity-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-03"
     resource: "https://bigid.com/solutions/ai-agent-governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-04"
     resource: "https://bigid.com/nist-ai-rmf/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-05"
     resource: "https://bigid.com/protect-ai-prompts/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-07"
     resource: "https://bigid.com/blog/autodiscovery-for-ai/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "bigid-08"
     resource: "https://bigid.com/ai-security-governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-09"
     resource: "https://bigid.com/agentiq/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-10"
     resource: "https://bigid.com/mcp-server/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-11"
     resource: "https://bigid.com/rag-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-12"
     resource: "https://bigid.com/blog/eliminate-blind-spots-in-your-ai-data-security/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "bigid-13"
     resource: "https://bigid.com/retention/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-14"
     resource: "https://bigid.com/compliance/eu-ai-act/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-15"
     resource: "https://bigid.com/privacy-impact-assessment-app/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-16"
     resource: "https://bigid.com/data-access-governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-17"
     resource: "https://bigid.com/blog/bigid-and-splunk-automated-sensitive-classification/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "bigid-18"
     resource: "https://channeldrive.in/artificial-intelligence/bigid-extends-data-access-governance-to-ai-agents/"
     locator: "registry entry"
     tier: 4
+    source_kind: "third-party"
   - id: "bigid-19"
     resource: "https://bigid.com/data-activity-monitoring/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-od-c3-3"
     resource: "https://home.bigid.com/download-mcp-server-for-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-od-c6-10"
     resource: "https://home.bigid.com/download-data-and-ai-solution-brief"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-r18-01"
     resource: "https://bigid.com/solutions/ai-agent-governance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-r18-02"
     resource: "https://bigid.com/identity-security/non-human-identity-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-r18-03"
     resource: "https://bigid.com/certifications-and-assessments/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "bigid-r18-04"
     resource: "https://bigid.com/trust-center/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-5ad5333e4973"
     resource: "https://aijourn.com/bigid-becomes-the-first-and-only-dspm-provider-to-bring-next-gen-data-labeling-to-vector-dbs-for-secure-ai-access/"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-78975e70e2e3"
     resource: "https://www.prnewswire.com/news-releases/bigid-launches-shadow-ai-discovery-to-uncover-rogue-models-and-risky-ai-data-302523317.html"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
   - id: "confirm-a00dd3c3311d"
     resource: "https://channeldrive.in/artificial-intelligence/bigid-extends-data-access-governance-to-ai-agents/"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the BigID AI governance and agentic access control cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

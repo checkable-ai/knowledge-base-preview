@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id kong-ai-gateway"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Kong AI Gateway 2.x on Kong Konnect, which governs LLM, MCP and A2A traffic through AI Model, AI MCP Server and AI Agent entities and AI Policies, plus the Konnect Catalog entries for AI models, MCP servers, agents (beta) and the MCP Registry (tech preview).
@@ -28,7 +30,8 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | Verdict | Cells |
 | --- | --- |
 | covered | 12 |
-| not-covered | 34 |
+| not-covered | 32 |
+| out-of-scope | 2 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -54,9 +57,9 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
 | [Agent Provisioning](c1-4.md) | Authorisation | covered | verified | yes |
-| [Agent Orchestration](c2-1.md) | Runtime | not-covered | verified | yes |
+| [Agent Orchestration](c2-1.md) | Runtime | out-of-scope | verified | yes |
 | [Inference](c2-2.md) | Runtime | covered | verified | yes |
-| [Execution Environment](c2-3.md) | Runtime | not-covered | verified | yes |
+| [Execution Environment](c2-3.md) | Runtime | out-of-scope | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | not-covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | not-covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | not-covered | verified | yes |

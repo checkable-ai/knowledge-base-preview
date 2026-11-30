@@ -15,117 +15,152 @@ sources:
     resource: "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-sentinel-integration"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-01"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-02"
     resource: "https://learn.microsoft.com/en-us/purview/ai-agent-365"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-03"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-04"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/data-connectors-reference"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-05"
     resource: "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/best-practices-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-06"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-lake-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-07"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-08"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-09"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/automation/playbook-recommendations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-10"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-get-started"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-11"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-agent-creation-tool"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-12"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/roles"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-13"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-access"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-14"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/ci-cd"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-15"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-application-card"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-16"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/auditing-lake-activities"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-17"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/geographical-availability-data-residency"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-18"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-create-custom-tool"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-19"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-20"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/connect-microsoft-365-defender"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-21"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-graph-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-r18-01"
     resource: "https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-r18-02"
     resource: "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-r18-a1"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-r18-a2"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "microsoft-sentinel-r18-a3"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-soc-2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-sentinel-r18-a4"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Sentinel cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

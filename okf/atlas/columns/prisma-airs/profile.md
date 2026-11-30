@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id prisma-airs"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Palo Alto Networks AI security platform managed from Strata Cloud Manager. This research covers AI Runtime (network and API intercept, MCP server), AI Supply Chain Security (Model Security, Skill Security), AI Red Teaming, AI Gateway, AI Agent Discovery and the Cortex AISPM discovery integration, as documented on 2026-10-09.
@@ -27,9 +29,9 @@ Column group: AI security. Facts are agent-run. Cells listed as eligible are the
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 8 |
-| not-covered | 30 |
-| out-of-scope | 8 |
+| covered | 10 |
+| not-covered | 29 |
+| out-of-scope | 7 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -51,12 +53,12 @@ Column group: AI security. Facts are agent-run. Cells listed as eligible are the
 | --- | --- | --- | --- | --- |
 | [Agent ID](c4-1.md) | Identity | not-covered | verified | yes |
 | [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
-| [Delegation (OBO)](c4-3.md) | Identity | not-covered | verified | yes |
+| [Delegation (OBO)](c4-3.md) | Identity | covered | verified | yes |
 | [A2A](c4-4.md) | Identity | covered | verified | yes |
 | [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
-| [Agent Remote Scopes](c1-2.md) | Authorisation | not-covered | verified | yes |
+| [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
-| [Agent Provisioning](c1-4.md) | Authorisation | out-of-scope | verified | yes |
+| [Agent Provisioning](c1-4.md) | Authorisation | not-covered | verified | yes |
 | [Agent Orchestration](c2-1.md) | Runtime | out-of-scope | verified | yes |
 | [Inference](c2-2.md) | Runtime | covered | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | out-of-scope | verified | yes |

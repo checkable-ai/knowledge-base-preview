@@ -15,93 +15,116 @@ sources:
     resource: "https://neo4j.com/docs/mcp/current/authentication/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "neo4j-01"
     resource: "https://neo4j.com/docs/operations-manual/current/authentication-authorization/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-02"
     resource: "https://neo4j.com/docs/operations-manual/current/authentication-authorization/manage-privileges/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-03"
     resource: "https://neo4j.com/docs/operations-manual/current/authentication-authorization/property-based-access-control/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-04"
     resource: "https://neo4j.com/docs/operations-manual/current/authentication-authorization/dbms-administration/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-05"
     resource: "https://neo4j.com/docs/operations-manual/current/monitoring/logging/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-06"
     resource: "https://neo4j.com/docs/aura/aura-agent/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-07"
     resource: "https://neo4j.com/docs/reference/license/agent-ai-model/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-08"
     resource: "https://github.com/neo4j/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-09"
     resource: "https://neo4j.com/docs/mcp/current/configuration/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-10"
     resource: "https://neo4j.com/docs/aura/security/tool-auth/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-11"
     resource: "https://neo4j.com/docs/aura/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-12"
     resource: "https://www.neo4j.com/docs/aura/logging/log-forwarding/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-13"
     resource: "https://trust.neo4j.com"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-14"
     resource: "https://neo4j.com/labs/agent-memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-15"
     resource: "https://neo4j.com/blog/genai/a-tour-of-the-neo4j-agent-memory-service-nams/"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "neo4j-16"
     resource: "https://neo4j.com/docs/aura/metrics/metrics-integration/introduction"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-r18-01"
     resource: "https://github.com/neo4j/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-r18-02"
     resource: "https://neo4j.com/docs/aura/aura-agent/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-r18-03"
     resource: "https://neo4j.com/docs/operations-manual/current/authentication-authorization/manage-users/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-r18-04"
     resource: "https://neo4j.com/docs/cypher-manual/current/clauses/transaction-clauses/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "neo4j-r18-05"
     resource: "https://trust.neo4j.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Neo4j cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

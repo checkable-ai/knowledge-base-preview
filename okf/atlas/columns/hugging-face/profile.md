@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id hugging-face"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Open model and dataset registry with Team, Enterprise and Enterprise Plus plans. This research covers the Hub and its organisation security features, Inference Endpoints, Inference Providers, Spaces, Jobs and Sandboxes, and the agent tooling documented in the Hub docs.
@@ -27,9 +29,8 @@ Column group: Model hosting and inference. Facts are agent-run. Cells listed as 
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 6 |
-| not-covered | 39 |
-| partial | 1 |
+| covered | 8 |
+| not-covered | 38 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -63,7 +64,7 @@ Column group: Model hosting and inference. Facts are agent-run. Cells listed as 
 | [Agent In-Session Memory](c2-4.md) | Runtime | not-covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | not-covered | verified | yes |
-| [Execution Containment & Kill Switch](c2-7.md) | Runtime | partial | verified | yes |
+| [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
@@ -71,7 +72,7 @@ Column group: Model hosting and inference. Facts are agent-run. Cells listed as 
 | [HITL](c5-1.md) | Observability & Explainability | not-covered | verified | yes |
 | [Behavioural](c5-2.md) | Observability & Explainability | not-covered | verified | yes |
 | [Cost & Yield](c5-3.md) | Observability & Explainability | not-covered | verified | yes |
-| [Infrastructure](c5-4.md) | Observability & Explainability | not-covered | verified | yes |
+| [Infrastructure](c5-4.md) | Observability & Explainability | covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |
 | [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |

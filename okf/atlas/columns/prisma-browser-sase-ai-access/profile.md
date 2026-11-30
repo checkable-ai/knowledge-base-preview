@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id prisma-browser-sase-ai-access"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Palo Alto Networks enterprise browser (formerly Talon and Prisma Access Browser) and the AI Access Security service for Prisma Access and NGFW, covering employee GenAI app control and the agentic browsing controls announced in March 2026.
@@ -27,9 +29,9 @@ Column group: AI usage control (SASE, browser, DLP). Facts are agent-run. Cells 
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 2 |
+| covered | 6 |
 | not-covered | 28 |
-| out-of-scope | 16 |
+| out-of-scope | 12 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -48,14 +50,14 @@ Column group: AI usage control (SASE, browser, DLP). Facts are agent-run. Cells 
 | --- | --- | --- | --- | --- |
 | [Agent ID](c4-1.md) | Identity | not-covered | verified | yes |
 | [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
-| [Delegation (OBO)](c4-3.md) | Identity | not-covered | verified | yes |
-| [A2A](c4-4.md) | Identity | out-of-scope | verified | yes |
+| [Delegation (OBO)](c4-3.md) | Identity | covered | verified | yes |
+| [A2A](c4-4.md) | Identity | not-covered | verified | yes |
 | [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
-| [Agent Remote Scopes](c1-2.md) | Authorisation | not-covered | verified | yes |
-| [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |
+| [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
+| [Human Approval](c1-3.md) | Authorisation | covered | verified | yes |
 | [Agent Provisioning](c1-4.md) | Authorisation | not-covered | verified | yes |
 | [Agent Orchestration](c2-1.md) | Runtime | out-of-scope | verified | yes |
-| [Inference](c2-2.md) | Runtime | out-of-scope | verified | yes |
+| [Inference](c2-2.md) | Runtime | not-covered | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | not-covered | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | out-of-scope | verified | yes |
 | [Harness](c2-5.md) | Runtime | out-of-scope | verified | yes |
@@ -64,9 +66,9 @@ Column group: AI usage control (SASE, browser, DLP). Facts are agent-run. Cells 
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | covered | verified | yes |
-| [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | out-of-scope | verified | yes |
+| [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | not-covered | verified | yes |
-| [Behavioural](c5-2.md) | Observability & Explainability | out-of-scope | verified | yes |
+| [Behavioural](c5-2.md) | Observability & Explainability | not-covered | verified | yes |
 | [Cost & Yield](c5-3.md) | Observability & Explainability | out-of-scope | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | out-of-scope | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |
@@ -91,6 +93,6 @@ Column group: AI usage control (SASE, browser, DLP). Facts are agent-run. Cells 
 | [Data Lifecycle Governance](c6-10.md) | Governance | not-covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | not-covered | verified | yes |
 | [Third-Party Governance](c6-12.md) | Governance | not-covered | verified | yes |
-| [Independent Assurance & Authorisation](c6-13.md) | Governance | not-covered | verified | yes |
+| [Independent Assurance & Authorisation](c6-13.md) | Governance | covered | verified | yes |
 
 Sources are in the [source registry](sources.md).

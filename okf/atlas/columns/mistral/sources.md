@@ -15,189 +15,236 @@ sources:
     resource: "https://docs.mistral.ai/studio/agents/agent-tools/code_interpreter"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-50f77ca7b1a5"
     resource: "https://mistral.ai/news/ai-studio/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-5838092d1ffd"
     resource: "https://docs.mistral.ai/vibe/work/code-interpreter"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-96d0c921f02e"
     resource: "https://docs.mistral.ai/vibe/work/get-started"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f005a3c2ffac"
     resource: "https://docs.mistral.ai/studio/agents/learn/agent/guardrails"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "mistral-01"
     resource: "https://docs.mistral.ai/agents/introduction"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-02"
     resource: "https://docs.mistral.ai/studio/agents/agents-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-03"
     resource: "https://docs.mistral.ai/api/endpoint/beta/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-04"
     resource: "https://docs.mistral.ai/studio/agents/handoffs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-06"
     resource: "https://docs.mistral.ai/studio/connectors/management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-07"
     resource: "https://docs.mistral.ai/studio/connectors/confirmation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-08"
     resource: "https://docs.mistral.ai/studio/agents/agent-tools/code_interpreter"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-09"
     resource: "https://docs.mistral.ai/capabilities/guardrailing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-10"
     resource: "https://docs.mistral.ai/studio/observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-11"
     resource: "https://docs.mistral.ai/studio/workflows/getting-started/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-12"
     resource: "https://docs.mistral.ai/studio/workflows/building-workflows/durable_agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-13"
     resource: "https://docs.mistral.ai/admin/admin-api/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-14"
     resource: "https://docs.mistral.ai/admin/monitor-comply/audit-logs/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-15"
     resource: "https://docs.mistral.ai/admin/monitor-comply/audit-logs/reference"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-17"
     resource: "https://docs.mistral.ai/admin/identity-access/api-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-18"
     resource: "https://docs.mistral.ai/admin/identity-access/service-accounts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-19"
     resource: "https://docs.mistral.ai/admin/identity-access/workload-identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-20"
     resource: "https://docs.mistral.ai/admin/identity-access/connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-21"
     resource: "https://docs.mistral.ai/admin/billing-usage/usage-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-23"
     resource: "https://docs.mistral.ai/admin/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-24"
     resource: "https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-25"
     resource: "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-26"
     resource: "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-27"
     resource: "https://help.mistral.ai/en/articles/347638-do-you-have-soc-2-or-iso-27001-certification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-28"
     resource: "https://docs.mistral.ai/inference/model-lifecycle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-29"
     resource: "https://docs.mistral.ai/models/deployment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-30"
     resource: "https://docs.mistral.ai/vibe/work/knowledge"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-31"
     resource: "https://docs.mistral.ai/vibe/work/libraries"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-32"
     resource: "https://docs.mistral.ai/vibe/work/safety-and-approvals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-33"
     resource: "https://docs.mistral.ai/vibe/work/connectors/mcp-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-34"
     resource: "https://docs.mistral.ai/vibe/code/safety-approvals-permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-35"
     resource: "https://docs.mistral.ai/vibe/code/cli/admin-config"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-36"
     resource: "https://mistral.ai/news/ai-studio/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "mistral-38"
     resource: "https://docs.mistral.ai/vibe/work/connectors/knowledge-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-01"
     resource: "https://docs.mistral.ai/studio/agents/agent-tools/code_interpreter"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-02"
     resource: "https://docs.mistral.ai/vibe/code/vibe-code-web/sandbox-environment.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-03"
     resource: "https://docs.mistral.ai/vibe/code/vibe-code-web/limits-and-lifecycle.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-04"
     resource: "https://docs.mistral.ai/vibe/work/safety-and-approvals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-05"
     resource: "https://docs.mistral.ai/admin/identity-access/api-keys.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-06"
     resource: "https://help.mistral.ai/en/articles/347638-do-you-have-soc-2-or-iso-27001-certification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mistral-r18-07"
     resource: "https://trust.mistral.ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Mistral AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

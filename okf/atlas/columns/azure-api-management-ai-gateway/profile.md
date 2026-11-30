@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id azure-api-management-ai-gateway"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft's AI gateway capabilities in Azure API Management (LLM APIs, remote MCP servers, A2A agent APIs), the AI Gateway tier in public preview, and the Agent 365 integration, with Azure API Center as the registry.

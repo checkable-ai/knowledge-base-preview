@@ -14,9 +14,16 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id google-cloud"
+    source_kind: "kb-record"
+jurisdictions:
+  - "cth"
+  - "in"
+  - "us"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Google Cloud as an AI and agent platform: Gemini Enterprise Agent Platform (formerly Vertex AI, including Agent Runtime, formerly Agent Engine), Model Garden, Model Armor, Agent Development Kit, and supporting IAM, Agent Identity, VPC Service Controls, Cloud Audit Logs, Security Command Center AI Protection and Sensitive Data Protection, excluding the Gemini API and AI Studio surface.

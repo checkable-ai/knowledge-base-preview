@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id authzed-spicedb"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 AuthZed's Zanzibar-style fine-grained authorisation platform: open source SpiceDB, AuthZed Cloud, AuthZed Dedicated and SpiceDB Enterprise, plus its AI agent material (SpiceBox, spicedb-dev, Open Agent Primitives and MCP servers).

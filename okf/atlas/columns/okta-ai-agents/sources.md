@@ -15,113 +15,136 @@ sources:
     resource: "https://auth0.com/ai/docs/intro/delegated-authorization"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-791e70017407"
     resource: "https://help.okta.com/OIE/en-us/content/topics/ai-agents/agent-gateway.htm"
     locator: "registry entry"
     tier: null
-  - id: "confirm-a32315bfda58"
-    resource: "https://help.okta.com/OIE/en-us/content/topics/ai-agents/add-agent-gateway.htm"
-    locator: "registry entry"
-    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-b669d078dc93"
     resource: "https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-initiated-backchannel-authentication-flow/user-authorization-with-ciba"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-01"
     resource: "https://www.okta.com/products/govern-ai-agent-identity/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-02"
     resource: "https://www.okta.com/en-au/newsroom/press-releases/okta-brings-first-class-identity-to-ai-agents-with-agent-sso/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-03"
     resource: "https://www.okta.com/en-au/newsroom/press-releases/okta-signs-definitive-agreement-to-acquire-permiso-security/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-04"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agents.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-05"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-register.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-06"
     resource: "https://help.okta.com/oie/en-us/Content/topics/ai-agents/agent-gateway.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-07"
     resource: "https://developer.okta.com/docs/concepts/agent-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-08"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-discover.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-09"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-govern.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-10"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-connected-resource.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-11"
     resource: "https://support.okta.com/help/s/article/understanding-the-okta-for-ai-agents-kill-switch"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-12"
     resource: "https://www.okta.com/en-au/newsroom/press-releases/ai-innovations-oktane-2026/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-13"
     resource: "https://auth0.com/docs/get-started/auth0-for-ai-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-14"
     resource: "https://auth0.com/docs/secure/tokens/token-vault"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-15"
     resource: "https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-initiated-backchannel-authentication-flow"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-16"
     resource: "https://www.okta.com/en-in/blog/identity-security/okta-ispm-ai-agent-discovery/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-17"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-access-cert.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-18"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/agent-gateway-activity.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-19"
     resource: "https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-secure.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-20"
     resource: "https://developer.okta.com/blog/2026/08/24/xaa-oidc-resource"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-r18-01"
     resource: "https://support.okta.com/help/s/article/understanding-the-okta-for-ai-agents-kill-switch"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-r18-02"
     resource: "https://help.okta.com/oie/en-us/Content/topics/ai-agents/agent-gateway.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "okta-ai-agents-r18-03"
     resource: "https://www.okta.com/blog/identity-security/auth0-okta-deliver-on-australian-government-standards/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Okta for AI Agents (with Auth0) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -140,15 +163,7 @@ Every source the Okta for AI Agents (with Auth0) cells cite, with its tier from 
 - URL: https://help.okta.com/OIE/en-us/content/topics/ai-agents/agent-gateway.htm
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c4-2](c4-2.md)
-
-### confirm-a32315bfda58
-
-- Title: Quoted by the confirm agents
-- URL: https://help.okta.com/OIE/en-us/content/topics/ai-agents/add-agent-gateway.htm
-- Source tier: not yet rated
-- Checked: not recorded
-- Cited by: [c2-5](c2-5.md)
+- Cited by: [c2-5](c2-5.md), [c4-2](c4-2.md), [c5-5](c5-5.md)
 
 ### confirm-b669d078dc93
 

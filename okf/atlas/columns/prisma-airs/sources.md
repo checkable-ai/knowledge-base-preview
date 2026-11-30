@@ -11,140 +11,191 @@ tags:
   - "ai-security"
   - "sources"
 sources:
+  - id: "confirm-14f2439d7947"
+    resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-agent-identity/agent-identity-security-configuration/agent-identity-register-agents-access-policies"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-6cd0311db18e"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ad98a66a1def"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-integrations"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-bd26ec9a1c93"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-inventory/agent-discovery/view-enterprise-agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-f5535394c423"
+    resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-agent-identity/agent-identity-security-configuration"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-f79c596bb220"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-inventory/agent-discovery"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "prisma-airs-01"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/getting-started/prisma-airs-platform-architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-02"
     resource: "https://pan.dev/prisma-airs/api/airuntimesecurity/airuntimesecurityapi/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-03"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-runtime-security/airs-api/api-intercept-create-configure-security-profile"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-04"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-runtime-security/airs-vm-firewall/detect-mcp-threats"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-05"
     resource: "https://docs.paloaltonetworks.com/ai-runtime-security/activation-and-onboarding/prisma-airs-mcp-server-for-centralized-ai-agent-security/understanding-the-prisma-airs-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-06"
     resource: "https://docs.paloaltonetworks.com/content/techdocs/en_US/prisma-airs/ai-gateway/ai-gateway-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-07"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-configs/manage-gateway-api-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-08"
     resource: "https://docs.paloaltonetworks.com/ai-runtime-security/administration/configure-ai-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-09"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-10"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-observability/view-ai-gateway-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-11"
     resource: "https://docs.paloaltonetworks.com/ai-runtime-security/ai-model-security/model-security-to-secure-your-ai-models/understanding-ai-model-security-rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-12"
     resource: "https://docs.paloaltonetworks.com/ai-runtime-security/ai-model-security/ai-supply-chain-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-13"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-red-teaming/identify-ai-system-risks-with-ai-red-teaming/get-started-with-prisma-airs-ai-red-teaming/scans"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-14"
     resource: "https://docs.paloaltonetworks.com/ai-runtime-security/administration/agent-discovery"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-15"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-inventory/ai-traffic-and-application-visibility"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-16"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-runtime-security/airs-api/prisma-airs-integration-with-cortex-aes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-17"
     resource: "https://docs.paloaltonetworks.com/ai-runtime-security/new-features/by-date/prisma-airs/august-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-airs-18"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/new-features/by-date/prisma-airs/september-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-airs-19"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/new-features/by-date/prisma-airs/july-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-airs-20"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/new-features/by-date/prisma-airs/february-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-airs-21"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-agent-identity/saas-agent-security-overview/onboard-saas-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-01"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/new-features/by-date/prisma-airs/september-2026"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-02"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/ai-runtime-security/airs-api/prisma-airs-integration-with-cortex-aes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-03"
     resource: "https://docs.paloaltonetworks.com/prisma-airs/getting-started/prisma-airs-platform-architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-04"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/certifications"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-05"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-06"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/iso-27000-series"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "prisma-airs-r18-07"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/soc"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Palo Alto Networks Prisma AIRS cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-14f2439d7947
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.paloaltonetworks.com/prisma-airs/ai-agent-identity/agent-identity-security-configuration/agent-identity-register-agents-access-policies
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-2](c1-2.md)
 
 ### confirm-6cd0311db18e
 
@@ -169,6 +220,14 @@ Every source the Palo Alto Networks Prisma AIRS cells cite, with its tier from t
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c6-1](c6-1.md)
+
+### confirm-f5535394c423
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.paloaltonetworks.com/prisma-airs/ai-agent-identity/agent-identity-security-configuration
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c4-3](c4-3.md)
 
 ### confirm-f79c596bb220
 

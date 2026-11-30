@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id vercel-platform"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Vercel core platform (deployments, access control, audit logs, secrets, firewall) and Vercel Agent (chat, investigations, code and security review). The AI SDK and AI Gateway are researched separately.
@@ -28,14 +30,14 @@ Column group: AI in production tools. Facts are agent-run. Cells listed as eligi
 | Verdict | Cells |
 | --- | --- |
 | covered | 13 |
-| escalated | 3 |
-| not-covered | 23 |
+| escalated | 1 |
+| not-covered | 25 |
 | partial | 7 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 3 |
-| verified | 43 |
+| contested | 1 |
+| verified | 45 |
 
 ## Products
 
@@ -60,7 +62,7 @@ Column group: AI in production tools. Facts are agent-run. Cells listed as eligi
 | [Inference](c2-2.md) | Runtime | escalated | contested | no |
 | [Execution Environment](c2-3.md) | Runtime | covered | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | covered | verified | yes |
-| [Harness](c2-5.md) | Runtime | escalated | contested | no |
+| [Harness](c2-5.md) | Runtime | not-covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | not-covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
@@ -68,7 +70,7 @@ Column group: AI in production tools. Facts are agent-run. Cells listed as eligi
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | partial | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | covered | verified | yes |
-| [Behavioural](c5-2.md) | Observability & Explainability | escalated | contested | no |
+| [Behavioural](c5-2.md) | Observability & Explainability | not-covered | verified | yes |
 | [Cost & Yield](c5-3.md) | Observability & Explainability | partial | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |

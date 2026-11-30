@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id hiddenlayer"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 HiddenLayer AI Security Platform (formerly AISec Platform), covering AI Discovery, AI Supply Chain Security (Model Scanner), AI Runtime Security including Agentic Runtime and Agent Harness Security, and AI Attack Simulation.

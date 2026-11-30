@@ -14,9 +14,14 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id openai-codex"
+    source_kind: "kb-record"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 OpenAI's coding agent across the Codex CLI, IDE extension, ChatGPT desktop app and Codex cloud, administered through ChatGPT Enterprise workspaces with Agent Security, managed requirements and the Compliance API.

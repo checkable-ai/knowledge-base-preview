@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id onetrust"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 OneTrust's SaaS AI governance solution for AI inventory, risk assessment, policy and compliance automation, covering the AI Governance product, its runtime controls (AI Policy Engine, AI Guard SDK, CORIE) and the linked Third-Party Management module as documented on onetrust.com and developer.onetrust.com.
@@ -27,8 +29,8 @@ Column group: AI governance and risk. Facts are agent-run. Cells listed as eligi
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 13 |
-| not-covered | 20 |
+| covered | 15 |
+| not-covered | 18 |
 | out-of-scope | 13 |
 
 | Verification state | Cells |
@@ -71,7 +73,7 @@ Column group: AI governance and risk. Facts are agent-run. Cells listed as eligi
 | [Behavioural](c5-2.md) | Observability & Explainability | covered | verified | yes |
 | [Cost & Yield](c5-3.md) | Observability & Explainability | not-covered | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | out-of-scope | verified | yes |
-| [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |
+| [Connectivity](c5-5.md) | Observability & Explainability | covered | verified | yes |
 | [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
@@ -89,7 +91,7 @@ Column group: AI governance and risk. Facts are agent-run. Cells listed as eligi
 | [Ownership & Accountability](c6-6.md) | Governance | covered | verified | yes |
 | [Risk Assessment & Classification](c6-7.md) | Governance | covered | verified | yes |
 | [Change & Release Governance](c6-8.md) | Governance | not-covered | verified | yes |
-| [Exceptions & Risk Acceptance](c6-9.md) | Governance | not-covered | verified | yes |
+| [Exceptions & Risk Acceptance](c6-9.md) | Governance | covered | verified | yes |
 | [Data Lifecycle Governance](c6-10.md) | Governance | not-covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | covered | verified | yes |
 | [Third-Party Governance](c6-12.md) | Governance | covered | verified | yes |

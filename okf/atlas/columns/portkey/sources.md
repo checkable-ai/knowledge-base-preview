@@ -15,217 +15,271 @@ sources:
     resource: "https://portkey.ai/docs/product/enterprise-offering/otel/analytics"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9e7a47ecb044"
     resource: "https://portkey.ai/docs/product/observability/logs.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ede4c9377ae1"
     resource: "https://portkey.ai/docs/enterprise/security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "portkey-01"
     resource: "https://portkey.ai/docs/introduction/what-is-portkey"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-03"
     resource: "https://portkey.ai/docs/_llms/latest/docs.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-05"
     resource: "https://portkey.ai/docs/product/enterprise-offering/security-portkey.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-06"
     resource: "https://portkey.ai/docs/product/enterprise-offering/audit-logs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-07"
     resource: "https://portkey.ai/docs/product/enterprise-offering/org-management/user-roles-and-permissions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-08"
     resource: "https://portkey.ai/docs/product/enterprise-offering/org-management/api-keys-authn-and-authz.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-09"
     resource: "https://portkey.ai/docs/product/enterprise-offering/org-management/api-key-rotation.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-10"
     resource: "https://portkey.ai/docs/product/mcp-gateway.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-11"
     resource: "https://portkey.ai/docs/product/mcp-gateway/authorization.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-12"
     resource: "https://portkey.ai/docs/product/mcp-gateway/tool-provisioning.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-13"
     resource: "https://portkey.ai/docs/product/mcp-gateway/guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-14"
     resource: "https://portkey.ai/docs/product/mcp-gateway/authentication/identity-forwarding.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-15"
     resource: "https://portkey.ai/docs/product/mcp-gateway/authentication/client-credentials.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-16"
     resource: "https://portkey.ai/docs/product/agent-gateway.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-17"
     resource: "https://portkey.ai/docs/product/agent-gateway/registry.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-18"
     resource: "https://portkey.ai/docs/product/guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-19"
     resource: "https://portkey.ai/docs/product/guardrails/list-of-guardrail-checks.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-20"
     resource: "https://portkey.ai/docs/product/guardrails/pii-redaction.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-21"
     resource: "https://portkey.ai/docs/product/guardrails/start-hooks.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-22"
     resource: "https://portkey.ai/docs/product/administration/enforce-orgnization-level-guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-23"
     resource: "https://portkey.ai/docs/product/model-catalog/workload-identity-federation.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-24"
     resource: "https://portkey.ai/docs/product/enterprise-offering/secret-references.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-25"
     resource: "https://portkey.ai/docs/product/open-source.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-26"
     resource: "https://portkey.ai/docs/product/product-feature-comparison.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-27"
     resource: "https://portkey.ai/docs/product/coding-agent.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-28"
     resource: "https://portkey.ai/docs/product/administration/configuring-request-logging.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-29"
     resource: "https://portkey.ai/docs/product/mcp-gateway/observability.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-30"
     resource: "https://portkey.ai/docs/product/mcp-gateway/access-control.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-31"
     resource: "https://portkey.ai/docs/product/mcp-gateway/mcp-registry.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-32"
     resource: "https://portkey.ai/docs/product/mcp-gateway/rate-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-33"
     resource: "https://portkey.ai/docs/product/agent-gateway/servers.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-34"
     resource: "https://portkey.ai/docs/product/enterprise-offering/budget-policies.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-36"
     resource: "https://portkey.ai/docs/product/enterprise-offering/org-management/scim/scim.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-37"
     resource: "https://portkey.ai/docs/product/enterprise-offering/kms.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-38"
     resource: "https://portkey.ai/docs/product/enterprise-offering/org-management/workspaces.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-39"
     resource: "https://portkey.ai/docs/product/observability/logs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-41"
     resource: "https://portkey.ai/docs/product/model-catalog.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-42"
     resource: "https://portkey.ai/docs/product/model-catalog/integrations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-43"
     resource: "https://portkey.ai/docs/product/ai-gateway.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-45"
     resource: "https://portkey.ai/docs/product/guardrails/capabilities.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-46"
     resource: "https://portkey.ai/docs/product/administration/enforce-default-config.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-47"
     resource: "https://portkey.ai/docs/product/administration/enforce-saved-only-config.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-48"
     resource: "https://portkey.ai/docs/product/enterprise-offering.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-49"
     resource: "https://portkey.ai/docs/product/enterprise-offering/access-control-management.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-50"
     resource: "https://github.com/Portkey-AI/gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-53"
     resource: "https://portkey.ai/docs/product/observability/traces.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-54"
     resource: "https://portkey.ai/docs/self-hosting/prometheus-metrics.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-55"
     resource: "https://portkey.ai/docs/product/prompt-engineering-studio/prompt-versioning.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-56"
     resource: "https://portkey.ai/docs/product/ai-gateway/canary-testing.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "portkey-57"
     resource: "https://portkey.ai/docs/product/observability/logs-export.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Portkey (now Prisma AIRS AI Gateway) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

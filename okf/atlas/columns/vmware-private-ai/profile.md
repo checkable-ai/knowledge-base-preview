@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id vmware-private-ai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Broadcom's private AI stack on VMware Cloud Foundation 9.0 and 9.1, covering Private AI Services 2.1 and 3.0 (Model Gallery, Model Runtime, Data Indexing and Retrieval, MCP Tool Gallery, Agent Builder, observability), deep learning VMs, GPU monitoring and NVIDIA AI Enterprise as bundled.

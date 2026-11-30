@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id gitlab-duo-agent-platform"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 GitLab's agent and flow orchestration layer (Agentic Chat, foundational, custom and external agents, flows, AI Catalog, AI governance features) on GitLab.com, Self-Managed and Dedicated, including Duo Agent Platform Self-Hosted.

@@ -15,137 +15,171 @@ sources:
     resource: "https://labs.snyk.io/experiments/skill-scan/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-cfae7dfcec6b"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/continuous-offensive-security-cos/targets"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-fb9c8d5d680a"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/agent-supply-chain-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-02"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/access-and-authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-03"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/platform-surfaces/inventory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-04"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/platform-surfaces/policies-and-issues"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-05"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/platform-surfaces/reports"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-06"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/platform-surfaces/evo-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-08"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/ai-spm/ai-asset-visibility"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-09"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/ai-spm/risk-intelligence"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-10"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-11"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/activation-and-deployment"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-12"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/agent-supply-chain-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-13"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/agent-behavior-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-14"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/agent-behavior-governance/mcp-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-15"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/trusted-output-assurance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-16"
     resource: "https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/directives"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-17"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/continuous-offensive-security-cos"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-19"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/continuous-offensive-security-cos/targets/define-the-target-scope"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-20"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/continuous-offensive-security-cos/findings-and-reports/reports"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-21"
     resource: "https://docs.snyk.io/agent-security/cloud-ai-platforms/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-22"
     resource: "https://docs.snyk.io/agent-security/cloud-ai-platforms/anthropics-claude-enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-23"
     resource: "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-24"
     resource: "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom-test"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-25"
     resource: "https://github.com/snyk/agent-scan"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-26"
     resource: "https://snyk.io/evo/continuous-offensive-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-28"
     resource: "https://unpkg.com/snyk@1.1307.0/help/cli-commands/ai-red-teaming.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-29"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/ai-spm/risk-intelligence/framework-mappings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-r18-01"
     resource: "https://docs.snyk.io/agent-security/evo-by-snyk/agentic-development-security-ads/agent-behavior-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-r18-03"
     resource: "https://github.com/snyk/agent-scan"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-r18-04"
     resource: "https://snyk.io/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-r18-05"
     resource: "https://docs.snyk.io/snyk-data-and-governance/regional-hosting-and-data-residency"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "snyk-ai-security-r18-06"
     resource: "https://snyk.io/blog/snyk-for-government-achieves-fedramp-moderate-authorization/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Snyk Evo and Agentic Development Security cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

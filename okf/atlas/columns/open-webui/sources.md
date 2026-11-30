@@ -15,129 +15,166 @@ sources:
     resource: "https://docs.openwebui.com/features/authentication-access/rbac/groups"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-5ac169a1547a"
+    resource: "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-dd2b94990b73"
     resource: "https://docs.openwebui.com/features/extensibility/mcp"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "open-webui-02"
     resource: "https://docs.openwebui.com/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-03"
     resource: "https://docs.openwebui.com/enterprise/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-04"
     resource: "https://docs.openwebui.com/enterprise/architecture"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-05"
     resource: "https://docs.openwebui.com/features/authentication-access/rbac"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-06"
     resource: "https://docs.openwebui.com/features/authentication-access/rbac/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-07"
     resource: "https://docs.openwebui.com/features/authentication-access/rbac/groups"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-09"
     resource: "https://docs.openwebui.com/features/authentication-access/api-keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-10"
     resource: "https://docs.openwebui.com/features/extensibility/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-11"
     resource: "https://docs.openwebui.com/features/extensibility/plugin/functions/filter"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-12"
     resource: "https://docs.openwebui.com/features/extensibility/plugin/tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-13"
     resource: "https://docs.openwebui.com/features/open-terminal/advanced/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-14"
     resource: "https://docs.openwebui.com/features/chat-conversations/chat-features/code-execution"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-15"
     resource: "https://docs.openwebui.com/features/chat-conversations/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-16"
     resource: "https://docs.openwebui.com/reference/monitoring/otel"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-18"
     resource: "https://docs.openwebui.com/security/chat-data-privacy-and-encryption"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-20"
     resource: "https://docs.openwebui.com/getting-started/advanced-topics/hardening"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-21"
     resource: "https://docs.openwebui.com/features/administration/evaluation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-22"
     resource: "https://docs.openwebui.com/features/administration/analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-23"
     resource: "https://docs.openwebui.com/features/administration/webhooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-27"
     resource: "https://docs.openwebui.com/features/open-terminal/terminals"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-28"
     resource: "https://docs.openwebui.com/features/open-terminal/terminals/orchestration/policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-29"
     resource: "https://docs.openwebui.com/features/workspace/models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-32"
     resource: "https://docs.openwebui.com/security/security-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-33"
     resource: "https://docs.openwebui.com/security/supply-chain-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-34"
     resource: "https://docs.openwebui.com/features/extensibility/plugin"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-35"
     resource: "https://docs.openwebui.com/features/chat-conversations/chat-features/automations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-36"
     resource: "https://docs.openwebui.com/features/chat-conversations/chat-features/subagents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-38"
     resource: "https://docs.openwebui.com/features/extensibility/community"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "open-webui-39"
     resource: "https://docs.openwebui.com/enterprise/sovereign-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Open WebUI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -149,6 +186,14 @@ Every source the Open WebUI cells cite, with its tier from the knowledge base's 
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c7-8](c7-8.md)
+
+### confirm-5ac169a1547a
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-2](c2-2.md)
 
 ### confirm-dd2b94990b73
 

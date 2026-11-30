@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id arctic-wolf-aurora"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Arctic Wolf is a managed detection and response vendor. This research covers the Aurora Superintelligence Platform, the Aurora Agentic SOC (the Swarm of Experts agents and AI Trust Engine), Aurora AI including the Aurora Security Assistant, and the Unified Portal controls around them.
@@ -27,15 +29,15 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 2 |
-| escalated | 7 |
+| covered | 5 |
+| escalated | 4 |
 | not-covered | 30 |
 | partial | 7 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 7 |
-| verified | 39 |
+| contested | 4 |
+| verified | 42 |
 
 ## Products
 
@@ -64,13 +66,13 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 | [Execution Environment](c2-3.md) | Runtime | not-covered | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | partial | verified | yes |
 | [Harness](c2-5.md) | Runtime | not-covered | verified | yes |
-| [Agent Persistent Memory](c2-6.md) | Runtime | escalated | contested | no |
-| [Execution Containment & Kill Switch](c2-7.md) | Runtime | escalated | contested | no |
+| [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
+| [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | escalated | contested | no |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
-| [HITL](c5-1.md) | Observability & Explainability | not-covered | verified | yes |
+| [HITL](c5-1.md) | Observability & Explainability | covered | verified | yes |
 | [Behavioural](c5-2.md) | Observability & Explainability | partial | verified | yes |
 | [Cost & Yield](c5-3.md) | Observability & Explainability | not-covered | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | not-covered | verified | yes |
@@ -93,7 +95,7 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 | [Risk Assessment & Classification](c6-7.md) | Governance | not-covered | verified | yes |
 | [Change & Release Governance](c6-8.md) | Governance | not-covered | verified | yes |
 | [Exceptions & Risk Acceptance](c6-9.md) | Governance | not-covered | verified | yes |
-| [Data Lifecycle Governance](c6-10.md) | Governance | escalated | contested | no |
+| [Data Lifecycle Governance](c6-10.md) | Governance | covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | not-covered | verified | yes |
 | [Third-Party Governance](c6-12.md) | Governance | escalated | contested | no |
 | [Independent Assurance & Authorisation](c6-13.md) | Governance | escalated | contested | no |

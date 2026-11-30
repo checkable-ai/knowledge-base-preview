@@ -15,97 +15,121 @@ sources:
     resource: "https://www.arize.com/docs/ax/security-and-settings/compliance/arize-audit-log.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-03"
     resource: "https://arize.com/docs/ax/security-and-settings/llm-security/guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-05"
     resource: "https://arize.com/docs/ax/instrument/track-costs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-06"
     resource: "https://arize.com/docs/ax/observe/production-monitoring.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-07"
     resource: "https://arize.com/docs/ax/concepts/prompts/versioning-and-tags.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-08"
     resource: "https://arize.com/docs/ax/evaluate/human-review.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-09"
     resource: "https://arize.com/docs/ax/instrument/mask-and-redact-data.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-10"
     resource: "https://arize.com/docs/ax/instrument/agent-trajectory.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-11"
     resource: "https://arize.com/docs/ax/security-and-settings/compliance/delete-traces-with-sensitive-data.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-12"
     resource: "https://arize.com/docs/ax/concepts/evaluators/online-vs-offline.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-13"
     resource: "https://arize.com/docs/ax/integrations/python-agent-frameworks/model-context-protocol/mcp-tracing.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-15"
     resource: "https://www.arize.com/docs/ax/selfhosting/architecture/platform-options.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-16"
     resource: "https://arize.com/docs/phoenix/settings/data-retention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-19"
     resource: "https://arize.com/docs/phoenix/tracing/how-to-tracing/cost-tracking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-20"
     resource: "https://arize.com/docs/phoenix/prompt-engineering/how-to-prompts/tag-a-prompt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-r18-01"
     resource: "https://arize.com/docs/ax/security-and-settings/compliance.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-r18-02"
     resource: "https://arize.com/trust-center/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "arize-r18-03"
     resource: "https://arize.com/docs/ax/security-and-settings/llm-security/guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-479781ce5639"
     resource: "https://arize.com/docs/api-clients/ag/presets"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-4b6690e8c6de"
     resource: "https://arize.com/docs/phoenix/settings/data-retention"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9dc3a9f3cea5"
     resource: "https://arize.com/docs/ax/agents/connect-your-harness"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c51e522d8a18"
     resource: "https://arize.com/docs/ax/observe/production-monitoring"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c7a9433886e6"
     resource: "https://arize.com/docs/phoenix/pxi-advanced"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Arize cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

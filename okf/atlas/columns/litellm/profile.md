@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id litellm"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 LiteLLM is an open-source, self-hosted AI gateway (proxy) from BerriAI that fronts model providers, MCP servers and A2A agents. This research covers the open-source proxy and the features gated behind a LiteLLM Enterprise licence, as documented on docs.litellm.ai.
@@ -27,8 +29,8 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 12 |
-| not-covered | 29 |
+| covered | 14 |
+| not-covered | 27 |
 | out-of-scope | 5 |
 
 | Verification state | Cells |
@@ -61,11 +63,11 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Execution Environment](c2-3.md) | Runtime | out-of-scope | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | not-covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
-| [Agent Persistent Memory](c2-6.md) | Runtime | not-covered | verified | yes |
+| [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
-| [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
+| [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | not-covered | verified | yes |
 | [Behavioural](c5-2.md) | Observability & Explainability | not-covered | verified | yes |

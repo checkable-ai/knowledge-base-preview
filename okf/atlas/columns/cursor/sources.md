@@ -15,165 +15,221 @@ sources:
     resource: "https://cursor.com/docs/agent/projects"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-1e8745426122"
     resource: "https://cursor.com/docs/cloud-agent/security-network"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-22d70d8b7794"
+    resource: "https://cursor.com/docs/agent/security/run-modes"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-c6ff26b062ef"
+    resource: "https://cursor.com/docs/agent/security"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-d9f6b7169897"
+    resource: "https://cursor.com/docs/subagents"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-eaeb4ae92dc3"
     resource: "https://cursor.com/docs/cloud-agent/security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "cursor-01"
     resource: "https://cursor.com/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-02"
     resource: "https://cursor.com/docs/enterprise/llm-safety-and-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-03"
     resource: "https://cursor.com/docs/enterprise/model-and-integration-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-04"
     resource: "https://cursor.com/docs/enterprise/compliance-and-monitoring"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-05"
     resource: "https://cursor.com/docs/enterprise/privacy-and-data-governance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-06"
     resource: "https://cursor.com/docs/cloud-agent/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-07"
     resource: "https://cursor.com/docs/cloud-agent/identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-08"
     resource: "https://cursor.com/docs/hooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-09"
     resource: "https://cursor.com/docs/agent/security/run-modes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-10"
     resource: "https://cursor.com/docs/enterprise/identity-and-access-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-11"
     resource: "https://cursor.com/docs/enterprise/opentelemetry-export"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-12"
     resource: "https://cursor.com/docs/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-13"
     resource: "https://cursor.com/docs/account/enterprise/service-accounts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-14"
     resource: "https://cursor.com/help/security-and-privacy/marketplace-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-15"
     resource: "https://cursor.com/docs/security-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-16"
     resource: "https://cursor.com/docs/enterprise/security-hardening"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-17"
     resource: "https://cursor.com/docs/account/teams/admin-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-18"
     resource: "https://cursor.com/docs/agent/agent-review"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-19"
     resource: "https://cursor.com/docs/cloud-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-20"
     resource: "https://cursor.com/docs/cloud-agent/api/endpoints"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-21"
     resource: "https://cursor.com/docs/models-and-pricing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-22"
     resource: "https://cursor.com/docs/rules"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-23"
     resource: "https://cursor.com/docs/cloud-agent/security-network"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-24"
     resource: "https://cursor.com/docs/cloud-agent/automations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-25"
     resource: "https://cursor.com/docs/account/enterprise/cyber-safeguards"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-26"
     resource: "https://cursor.com/docs/enterprise/network-configuration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-27"
     resource: "https://cursor.com/docs/account/teams/analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-28"
     resource: "https://cursor.com/docs/integrations/cursor-blame"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-29"
     resource: "https://cursor.com/help/security-and-privacy/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-30"
     resource: "https://cursor.com/docs/agent/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-31"
     resource: "https://edge.amplifying.ai/research/state-of-coding-agents"
     locator: "registry entry"
     tier: 3
+    source_kind: "third-party"
   - id: "cursor-r18-01"
     resource: "https://cursor.com/docs/agent/security/run-modes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-r18-02"
     resource: "https://cursor.com/docs/cloud-agent/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-r18-03"
     resource: "https://cursor.com/docs/cloud-agent/security-network"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-r18-04"
     resource: "https://cursor.com/docs/cloud-agent/api/endpoints"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-r18-05"
     resource: "https://cursor.com/help/security-and-privacy/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cursor-r18-06"
     resource: "https://cursor.com/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Cursor cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -193,6 +249,30 @@ Every source the Cursor cells cite, with its tier from the knowledge base's sour
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c6-10](c6-10.md)
+
+### confirm-22d70d8b7794
+
+- Title: Quoted by the confirm agents
+- URL: https://cursor.com/docs/agent/security/run-modes
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-2](c3-2.md)
+
+### confirm-c6ff26b062ef
+
+- Title: Quoted by the confirm agents
+- URL: https://cursor.com/docs/agent/security
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-7](c2-7.md)
+
+### confirm-d9f6b7169897
+
+- Title: Quoted by the confirm agents
+- URL: https://cursor.com/docs/subagents
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-1](c2-1.md)
 
 ### confirm-eaeb4ae92dc3
 

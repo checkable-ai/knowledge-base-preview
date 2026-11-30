@@ -15,97 +15,121 @@ sources:
     resource: "https://www.heidihealth.com/llms.txt"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ae9c4ea8282d"
     resource: "https://www.heidihealth.com/en-au/blog/heidi-ii-is-here"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e622d6e7093e"
     resource: "https://support.heidihealth.com/en/articles/16995206-getting-started-with-heidi-home"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "heidi-health-01"
     resource: "https://www.heidihealth.com/llms.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-03"
     resource: "https://www.heidihealth.com/blog/heidi-ii-is-here"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "heidi-health-04"
     resource: "https://support.heidihealth.com/en/articles/16995206-getting-started-with-heidi-home"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-05"
     resource: "https://support.heidihealth.com/en/articles/17211762-routines"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-06"
     resource: "https://support.heidihealth.com/en/articles/17212197-approving-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-07"
     resource: "https://support.heidihealth.com/en/articles/17212228-connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-08"
     resource: "https://support.heidihealth.com/en/articles/14648425-getting-started-with-heidi-ii"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-09"
     resource: "https://support.heidihealth.com/en/articles/17240261-data-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-10"
     resource: "https://support.heidihealth.com/en/articles/14648423-how-heidi-protects-your-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-11"
     resource: "https://support.heidihealth.com/en/articles/8885107-data-security-at-heidi-health"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-13"
     resource: "https://support.heidihealth.com/en/articles/14648705-admins-organisation-settings-and-provisioning"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-14"
     resource: "https://support.heidihealth.com/en/articles/15528181-log-out-your-organisation-s-members-remotely"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-16"
     resource: "https://support.heidihealth.com/en/articles/17020377-how-do-usage-limits-work-on-clinician-and-practice-seats"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-18"
     resource: "https://www.heidihealth.com/compliance/app"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-20"
     resource: "https://www.heidihealth.com/solutions/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-r18-01"
     resource: "https://www.heidihealth.com/blog/heidi-ii-is-here"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-r18-02"
     resource: "https://www.heidihealth.com/en-au/blog/heidi-compliance-lightning-faqs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-r18-03"
     resource: "https://www.heidihealth.com/en-au/blog/iso-27001-certification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-r18-04"
     resource: "https://www.heidihealth.com/blog/iso-42001-certification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "heidi-health-r18-05"
     resource: "https://www.heidihealth.com/compliance/app"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Heidi Health AI Care Partner cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

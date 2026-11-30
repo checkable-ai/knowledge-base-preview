@@ -15,53 +15,71 @@ sources:
     resource: "https://microsoft.github.io/PyRIT/1.1.0/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-03"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/code/framework"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-04"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/scanner/scanner"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-05"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/code/memory/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-06"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/gui/gui"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-08"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/code/scenarios/scenarios"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-10"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-11"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-ai-red-teaming-cloud"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-r18-01"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-r18-02"
     resource: "https://microsoft.github.io/PyRIT/1.1.0/code/targets/prompt-targets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-r18-03"
     resource: "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-ai-red-teaming-cloud"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "pyrit-r18-04"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft PyRIT cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -14,9 +14,19 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id kiro"
+    source_kind: "kb-record"
+jurisdictions:
+  - "ca"
+  - "eu-lu"
+  - "in"
+  - "jp"
+  - "nsw"
+  - "nz"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 AWS agentic coding product, successor to the Amazon Q Developer IDE plugins, covering Kiro IDE, Kiro CLI, Kiro Web (cloud sandbox agent), the open-source Kiro Crew agent and the Kiro Enterprise console.

@@ -15,37 +15,49 @@ sources:
     resource: "https://openai.com/business/frontier/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "openai-frontier-01"
     resource: "https://openai.com/index/introducing-openai-frontier/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-frontier-02"
     resource: "https://openai.com/business/frontier/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-frontier-03"
     resource: "https://openai.com/security-and-privacy/"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "openai-frontier-04"
     resource: "https://trust.openai.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-frontier-05"
     resource: "https://openai.com/enterprise-privacy/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-frontier-06"
     resource: "https://openai.com/business-data/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openai-frontier-07"
     resource: "https://developers.openai.com/llms.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OpenAI Frontier cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

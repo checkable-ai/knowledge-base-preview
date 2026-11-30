@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id splunk-enterprise-security"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Cisco's Splunk SIEM (ES 8.7, Essentials and Premier editions) with Splunk SOAR, UEBA, Splunk Security Content, its AI agents and Security AI Assistant, the Splunk MCP Server ES tools, and the Observability Cloud AI Agent Monitoring and AI Security Monitoring features that feed agent telemetry into Splunk.
@@ -27,10 +29,9 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 6 |
-| not-covered | 25 |
-| out-of-scope | 14 |
-| partial | 1 |
+| covered | 9 |
+| not-covered | 24 |
+| out-of-scope | 13 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -52,7 +53,7 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 | Control | Category | Verdict | State | Agent-eligible |
 | --- | --- | --- | --- | --- |
 | [Agent ID](c4-1.md) | Identity | not-covered | verified | yes |
-| [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
+| [Credential Brokerage](c4-2.md) | Identity | covered | verified | yes |
 | [Delegation (OBO)](c4-3.md) | Identity | covered | verified | yes |
 | [A2A](c4-4.md) | Identity | not-covered | verified | yes |
 | [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
@@ -62,7 +63,7 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 | [Agent Orchestration](c2-1.md) | Runtime | not-covered | verified | yes |
 | [Inference](c2-2.md) | Runtime | not-covered | verified | yes |
 | [Execution Environment](c2-3.md) | Runtime | not-covered | verified | yes |
-| [Agent In-Session Memory](c2-4.md) | Runtime | out-of-scope | verified | yes |
+| [Agent In-Session Memory](c2-4.md) | Runtime | covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | not-covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | out-of-scope | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
@@ -71,7 +72,7 @@ Column group: Security operations (SIEM, XDR). Facts are agent-run. Cells listed
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | out-of-scope | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | covered | verified | yes |
-| [Behavioural](c5-2.md) | Observability & Explainability | partial | verified | yes |
+| [Behavioural](c5-2.md) | Observability & Explainability | covered | verified | yes |
 | [Cost & Yield](c5-3.md) | Observability & Explainability | not-covered | verified | yes |
 | [Infrastructure](c5-4.md) | Observability & Explainability | covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |

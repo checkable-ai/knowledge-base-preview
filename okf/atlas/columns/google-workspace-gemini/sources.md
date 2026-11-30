@@ -15,113 +15,145 @@ sources:
     resource: "https://knowledge.workspace.google.com/admin/reports/workspace-studio-log-events"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-42bc95f5d7e5"
     resource: "https://knowledge.workspace.google.com/admin/security/about-dlp-for-gemini"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d3736d97cdd9"
     resource: "https://knowledge.workspace.google.com/admin/security/about-dlp-for-studio"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e729026de8cf"
     resource: "https://knowledge.workspace.google.com/admin/studio/manage-ws-flows-access-to-data"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-edc354f70cb4"
     resource: "https://knowledge.workspace.google.com/admin/studio/manage-work-agent-access-to-data"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-02"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-03"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/manage-access-to-gemini-features-in-workspace-services"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-04"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-the-gemini-app-on-or-off"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-05"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-06"
     resource: "https://knowledge.workspace.google.com/admin/reports/gemini-for-workspace-log-events"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-08"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/about-ai-usage-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-09"
     resource: "https://knowledge.workspace.google.com/admin/compliance/set-up-advanced-settings-for-data-regions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-10"
     resource: "https://knowledge.workspace.google.com/admin/studio/manage-ws-flows-access-to-data"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-11"
     resource: "https://workspaceupdates.googleblog.com/2026/08/new-enterprise-security-controls-for-Workspace-Studio-enable-expanded-collaboration-use-cases.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "google-workspace-gemini-12"
     resource: "https://knowledge.workspace.google.com/admin/studio/get-started-workspace-studio-set-up-guide-for-admins"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-13"
     resource: "https://workspace.google.com/blog/identity-and-security/defend-against-agentic-risks-with-multi-layered-protections-in-google-workspace-studio"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-14"
     resource: "https://workspaceupdates.googleblog.com/2025/07/gemini-audit-logs-reporting-api-audit-and-security-invesitgation-tools.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "google-workspace-gemini-15"
     resource: "https://workspace.google.com/blog/ai-and-machine-learning/enterprise-security-controls-google-workspace-gemini"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-16"
     resource: "https://knowledge.workspace.google.com/admin/security/about-dlp-for-studio"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-17"
     resource: "https://workspace.google.com/security/ai-privacy/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-18"
     resource: "https://cloud.google.com/security/compliance/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "google-workspace-gemini-19"
     resource: "https://workspace.google.com/blog/identity-and-security/dpia-support-for-google-workspace-with-gemini"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-20"
     resource: "https://knowledge.workspace.google.com/admin/security/about-dlp-for-gemini"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-21"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/manage-gemini-in-workspace-conversation-history-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-22"
     resource: "https://knowledge.workspace.google.com/admin/studio/stop-a-workspace-studio-flow-as-an-admin"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-23"
     resource: "https://knowledge.workspace.google.com/admin/generative-ai/explore-the-ai-control-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-workspace-gemini-24"
     resource: "https://workspaceupdates.googleblog.com/2026/05/securely-manage-AI-and-agent-access-to-Workspace-data-with-the-AI-control-center.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
+jurisdictions:
+  - "cth"
+  - "in"
+  - "us"
+  - "us-ca"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Google Workspace with Gemini cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

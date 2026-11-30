@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id workday"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Workday's agent platform: Workday Illuminate agents, Agent System of Record (ASOR) with Agent Gateway and Agent Security, and Sana for Workday, as documented in the Workday AI admin guide in 2026.

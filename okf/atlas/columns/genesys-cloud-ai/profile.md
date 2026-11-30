@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id genesys-cloud-ai"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 AI capabilities inside the Genesys Cloud contact-centre platform, covering AI Studio (agentic virtual agents and AI Guides), Genesys Virtual Agent, Genesys Cloud Copilot and Agent Copilot, plus the platform controls they rely on.
@@ -27,8 +29,8 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 6 |
-| not-covered | 35 |
+| covered | 7 |
+| not-covered | 34 |
 | out-of-scope | 5 |
 
 | Verification state | Cells |
@@ -51,7 +53,7 @@ Column group: Enterprise and workplace agents. Facts are agent-run. Cells listed
 | [Agent ID](c4-1.md) | Identity | not-covered | verified | yes |
 | [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
 | [Delegation (OBO)](c4-3.md) | Identity | covered | verified | yes |
-| [A2A](c4-4.md) | Identity | not-covered | verified | yes |
+| [A2A](c4-4.md) | Identity | covered | verified | yes |
 | [Agent Local Scopes](c1-1.md) | Authorisation | out-of-scope | verified | yes |
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | not-covered | verified | yes |

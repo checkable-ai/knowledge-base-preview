@@ -15,113 +15,141 @@ sources:
     resource: "https://www.forcepoint.com/certifications/cloud-security-certifications"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7f0d7d1c43f2"
     resource: "https://www.forcepoint.com/product/data-security-posture-management-dspm"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "forcepoint-01"
     resource: "https://www.forcepoint.com/product/dspm-data-security-posture-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-02"
     resource: "https://www.forcepoint.com/ai-data-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-03"
     resource: "https://www.forcepoint.com/use-case/agentic-ai-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-04"
     resource: "https://www.forcepoint.com/use-case/shadow-ai-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-05"
     resource: "https://www.forcepoint.com/use-case/ai-usage-monitoring"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-06"
     resource: "https://www.forcepoint.com/use-case/dlp-for-ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-07"
     resource: "https://www.forcepoint.com/use-case/microsoft-copilot-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-08"
     resource: "https://www.forcepoint.com/newsroom/2026/forcepoint-defines-how-agentic-enterprises-control-data-ai-data-security-launch"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-09"
     resource: "https://www.forcepoint.com/newsroom/2026/forcepoint-extends-unified-ai-and-data-security-claude-enterprise-stopping-risk"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-10"
     resource: "https://www.forcepoint.com/newsroom/2026/forcepoint-secures-ai-adoption-and-data-everywhere-new-aria-ai-assistant-and-endpoint"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-11"
     resource: "https://www.forcepoint.com/newsroom/2026/f5-and-forcepoint-partner-secure-enterprise-ai-data-creation-runtime-operations"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-12"
     resource: "https://help.forcepoint.com/fpdsc/en-us/online-help/guid-e5cdd73b-1cb6-4b6c-9b9d-8d9837a6801a.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-13"
     resource: "https://help.forcepoint.com/fpdsc/en-us/online-help/guid-c2b4c49c-5b4c-4664-8eca-059a59e7dc59.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-14"
     resource: "https://help.forcepoint.com/fpdsc/en-us/online-help/guid-67f88b4e-9ff3-49cc-8298-f44d754c2b04.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-15"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-869d54b8-00fd-4306-9004-ddd628fbf441.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-16"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-ce2380e6-cbfb-4304-b6c4-cbf253883409.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-17"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-020f70bb-9b4d-439b-82d1-6dd60846fbd4.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-18"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-72cc9621-a0a0-47ca-bdd4-efd951924e9e.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-19"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-35dc3249-cda1-49c5-9906-69bde650224f.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-20"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-f5621ecf-e38f-42bd-ba52-083bf191af67.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-21"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-69177718-3816-4bcf-af80-549935356a27.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "forcepoint-22"
     resource: "https://help.forcepoint.com/dspm/en-us/onlinehelp/guid-09211029-2a58-4efc-8eb9-ccdf37dc7264.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-23"
     resource: "https://help.forcepoint.com/fpone/cloud-web/release_notes/guid-9ec8d93e-5561-411b-994e-376424de6a90.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-24"
     resource: "https://help.forcepoint.com/fpone/cloud-web/release_notes/guid-f57fdabe-dbc7-4704-8381-a855ed9e4d0f.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "forcepoint-25"
     resource: "https://help.forcepoint.com/dlp/10.4.2/release-notes/guid-e35363a9-04d9-478e-b566-916cedf5ec3a.html"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Forcepoint DSPM, DLP and AI Security cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

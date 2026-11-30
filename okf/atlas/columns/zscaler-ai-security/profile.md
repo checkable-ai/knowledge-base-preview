@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id zscaler-ai-security"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Zscaler AI security portfolio on the Zero Trust Exchange. This research covers AI Guard (users and apps), AI Asset Management, AI Red Teaming from the SPLX acquisition, AI Protect additions, and the AI Broker for Agents, Endpoint AI Security and AI Access Graph announced in June 2026.
@@ -27,8 +29,8 @@ Column group: AI usage control (SASE, browser, DLP). Facts are agent-run. Cells 
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 7 |
-| not-covered | 28 |
+| covered | 8 |
+| not-covered | 27 |
 | out-of-scope | 11 |
 
 | Verification state | Cells |
@@ -53,7 +55,7 @@ Column group: AI usage control (SASE, browser, DLP). Facts are agent-run. Cells 
 | [Credential Brokerage](c4-2.md) | Identity | out-of-scope | verified | yes |
 | [Delegation (OBO)](c4-3.md) | Identity | out-of-scope | verified | yes |
 | [A2A](c4-4.md) | Identity | not-covered | verified | yes |
-| [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
+| [Agent Local Scopes](c1-1.md) | Authorisation | covered | verified | yes |
 | [Agent Remote Scopes](c1-2.md) | Authorisation | covered | verified | yes |
 | [Human Approval](c1-3.md) | Authorisation | out-of-scope | verified | yes |
 | [Agent Provisioning](c1-4.md) | Authorisation | not-covered | verified | yes |

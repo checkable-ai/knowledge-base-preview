@@ -15,145 +15,181 @@ sources:
     resource: "https://code.claude.com/docs/en/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-03"
     resource: "https://code.claude.com/docs/en/managed-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-04"
     resource: "https://code.claude.com/docs/en/sandboxing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-05"
     resource: "https://code.claude.com/docs/en/monitoring-usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-06"
     resource: "https://code.claude.com/docs/en/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-07"
     resource: "https://code.claude.com/docs/en/data-usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-08"
     resource: "https://code.claude.com/docs/en/model-config"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-09"
     resource: "https://code.claude.com/docs/en/claude-apps-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-10"
     resource: "https://code.claude.com/docs/en/analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-11"
     resource: "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-12"
     resource: "https://code.claude.com/docs/en/hooks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-13"
     resource: "https://code.claude.com/docs/en/plugins/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-14"
     resource: "https://code.claude.com/docs/en/plugins/org"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-15"
     resource: "https://code.claude.com/docs/en/server-managed-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-16"
     resource: "https://code.claude.com/docs/en/self-hosted-environments-identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-17"
     resource: "https://code.claude.com/docs/en/agent-teams"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-18"
     resource: "https://code.claude.com/docs/en/sub-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-19"
     resource: "https://code.claude.com/docs/en/sessions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-20"
     resource: "https://code.claude.com/docs/en/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-21"
     resource: "https://code.claude.com/docs/en/authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-22"
     resource: "https://code.claude.com/docs/en/legal-and-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-23"
     resource: "https://code.claude.com/docs/en/permission-modes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-25"
     resource: "https://code.claude.com/docs/en/admin-setup"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-26"
     resource: "https://code.claude.com/docs/en/costs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-27"
     resource: "https://code.claude.com/docs/en/managed-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-r18-01"
     resource: "https://code.claude.com/docs/en/sandboxing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-r18-02"
     resource: "https://code.claude.com/docs/en/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-r18-03"
     resource: "https://code.claude.com/docs/en/admin-setup"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-r18-04"
     resource: "https://code.claude.com/docs/en/claude-apps-gateway-config"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-r18-05"
     resource: "https://code.claude.com/docs/en/legal-and-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "claude-code-r18-06"
     resource: "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-64a70eaf031c"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7b0e64d48534"
     resource: "https://code.claude.com/docs/en/permissions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-80ee58656d67"
     resource: "https://code.claude.com/docs/en/agent-teams"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e843f93261f0"
     resource: "https://code.claude.com/docs/en/hooks-guide"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Claude Code cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

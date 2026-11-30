@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id promptfoo"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Promptfoo is an open-source LLM eval and red teaming tool with a commercial Enterprise platform, and this research covers the open-source CLI, ModelAudit, code scanning and documented Enterprise features including guardrails and MCP Proxy.

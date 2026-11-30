@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id uipath"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 UiPath Automation Cloud agentic platform covering Agents (Agent Builder in Studio Web), Maestro orchestration, AI Trust Layer, Automation Ops governance, Orchestrator, Action Center, Automation Hub and the Delegate desktop agent.

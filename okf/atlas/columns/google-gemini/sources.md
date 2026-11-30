@@ -15,221 +15,276 @@ sources:
     resource: "https://aistudio.google.com/docs/interactions-overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-35c435cc69db"
     resource: "https://jules.google/docs/code/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-667bf50de82e"
+    resource: "https://aistudio.google.com/docs/background-execution"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7ad09e9075d5"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/configure-personalization"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8857b70b4aae"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/protect-sensitive-data"
     locator: "registry entry"
     tier: null
-  - id: "confirm-bace3a1d5395"
-    resource: "https://aistudio.google.com/docs/agent-environment"
-    locator: "registry entry"
-    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-bb1d5910ce27"
     resource: "https://aistudio.google.com/docs/agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c0af40fb5651"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/workflow-builder/share-chat-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e51ec00e8f69"
     resource: "https://aistudio.google.com/docs/models"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-eb85d9328605"
     resource: "https://aistudio.google.com/docs/agent-credentials"
     locator: "registry entry"
     tier: null
-  - id: "confirm-ecc38b37d0b6"
-    resource: "https://aistudio.google.com/docs/antigravity-agent"
-    locator: "registry entry"
-    tier: null
+    source_kind: "vendor-docs"
   - id: "google-gemini-01"
     resource: "https://ai.google.dev/gemini-api/terms"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-02"
     resource: "https://ai.google.dev/gemini-api/docs/rate-limits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-03"
     resource: "https://ai.google.dev/gemini-api/docs/models"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-04"
     resource: "https://ai.google.dev/gemini-api/docs/safety-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-05"
     resource: "https://ai.google.dev/gemini-api/docs/code-execution"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-06"
     resource: "https://ai.google.dev/gemini-api/docs/api-key"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-07"
     resource: "https://ai.google.dev/gemini-api/docs/logs-datasets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-08"
     resource: "https://ai.google.dev/gemini-api/docs/billing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-09"
     resource: "https://ai.google.dev/gemini-api/docs/interactions-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-10"
     resource: "https://ai.google.dev/gemini-api/docs/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-11"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/set-up-usage-audit-logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-12"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/audit-logging"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-13"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/enable-model-armor"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-14"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/register-and-manage-an-a2a-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-15"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/agents-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-16"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/agent-designer/share-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-17"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/compliance-security-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-18"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/security-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-19"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/view-analytics"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-20"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/connectors/configure-allowed-data-sources"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-21"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/iam-policy-for-apps-and-data-stores"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-22"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/workflow-builder/use-connector-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-23"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/introduction-to-connectors-and-data-stores"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-24"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/personalization"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-25"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/manage-web-app-features"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-26"
     resource: "https://geminicli.com/docs/cli/enterprise/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-27"
     resource: "https://geminicli.com/docs/cli/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-28"
     resource: "https://geminicli.com/docs/cli/telemetry/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-29"
     resource: "https://geminicli.com/docs/reference/policy-engine/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-30"
     resource: "https://geminicli.com/docs/cli/trusted-folders/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-31"
     resource: "https://geminicli.com/docs/cli/session-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-32"
     resource: "https://geminicli.com/docs/extensions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-33"
     resource: "https://geminicli.com/docs/cli/checkpointing/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-34"
     resource: "https://geminicli.com/docs/tools/memory/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-35"
     resource: "https://jules.google/docs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-01"
     resource: "https://geminicli.com/docs/cli/sandbox/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-02"
     resource: "https://geminicli.com/docs/cli/enterprise/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-03"
     resource: "https://ai.google.dev/gemini-api/docs/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-04"
     resource: "https://ai.google.dev/gemini-api/docs/interactions-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-05"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/agents-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-06"
     resource: "https://docs.cloud.google.com/gemini/enterprise/docs/compliance-security-controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-gemini-r18-07"
     resource: "https://cloud.google.com/security/compliance/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "google-gemini-r18-08"
     resource: "https://cloud.google.com/security/compliance/iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "google-gemini-r18-09"
     resource: "https://jules.google/docs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "cth"
+  - "in"
+  - "us"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Google Gemini cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -250,6 +305,14 @@ Every source the Google Gemini cells cite, with its tier from the knowledge base
 - Checked: not recorded
 - Cited by: [c5-1](c5-1.md)
 
+### confirm-667bf50de82e
+
+- Title: Quoted by the confirm agents
+- URL: https://aistudio.google.com/docs/background-execution
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-1](c2-1.md)
+
 ### confirm-7ad09e9075d5
 
 - Title: Quoted by the confirm agents
@@ -266,21 +329,13 @@ Every source the Google Gemini cells cite, with its tier from the knowledge base
 - Checked: not recorded
 - Cited by: [c7-8](c7-8.md)
 
-### confirm-bace3a1d5395
-
-- Title: Quoted by the confirm agents
-- URL: https://aistudio.google.com/docs/agent-environment
-- Source tier: not yet rated
-- Checked: not recorded
-- Cited by: [c2-7](c2-7.md)
-
 ### confirm-bb1d5910ce27
 
 - Title: Quoted by the confirm agents
 - URL: https://aistudio.google.com/docs/agents
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c1-2](c1-2.md), [c2-3](c2-3.md), [c2-5](c2-5.md)
+- Cited by: [c1-2](c1-2.md), [c2-3](c2-3.md), [c2-5](c2-5.md), [c2-7](c2-7.md)
 
 ### confirm-c0af40fb5651
 
@@ -305,14 +360,6 @@ Every source the Google Gemini cells cite, with its tier from the knowledge base
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c4-2](c4-2.md)
-
-### confirm-ecc38b37d0b6
-
-- Title: Quoted by the confirm agents
-- URL: https://aistudio.google.com/docs/antigravity-agent
-- Source tier: not yet rated
-- Checked: not recorded
-- Cited by: [c2-1](c2-1.md)
 
 ### google-gemini-01
 

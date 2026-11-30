@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id vercel-ai-gateway"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Vercel's hosted AI Gateway at ai-gateway.vercel.sh, one endpoint to hundreds of models with failover, budgets, zero token markup and AWS Marketplace purchase. Excludes the Vercel AI SDK, which Core records separately as vercel-ai-sdk.
@@ -27,16 +29,16 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 3 |
-| escalated | 2 |
+| covered | 4 |
+| escalated | 1 |
 | not-covered | 33 |
 | out-of-scope | 4 |
 | partial | 4 |
 
 | Verification state | Cells |
 | --- | --- |
-| contested | 2 |
-| verified | 44 |
+| contested | 1 |
+| verified | 45 |
 
 ## Products
 
@@ -65,7 +67,7 @@ Column group: AI and MCP gateways. Facts are agent-run. Cells listed as eligible
 | [Harness](c2-5.md) | Runtime | not-covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | out-of-scope | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
-| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | escalated | contested | no |
+| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |

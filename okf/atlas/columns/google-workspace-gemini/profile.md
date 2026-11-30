@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id google-workspace-gemini"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Gemini features built into Google Workspace (Gmail, Docs, Sheets, Drive, Meet, Chat), the Gemini app as a Workspace core service, Workspace Intelligence, Google Workspace Studio flows and the Admin console AI controls. Does not cover the Gemini API or Gemini Enterprise.

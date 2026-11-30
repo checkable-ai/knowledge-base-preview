@@ -15,93 +15,116 @@ sources:
     resource: "https://www.promptfoo.dev/blog/SOC2-compliance/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "promptfoo-01"
     resource: "https://www.promptfoo.dev/docs/red-team/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-03"
     resource: "https://www.promptfoo.dev/docs/model-audit/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-04"
     resource: "https://www.promptfoo.dev/docs/enterprise/audit-logging/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-05"
     resource: "https://www.promptfoo.dev/docs/enterprise/guardrails/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-06"
     resource: "https://www.promptfoo.dev/mcp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-08"
     resource: "https://www.promptfoo.dev/docs/enterprise/findings/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-09"
     resource: "https://www.promptfoo.dev/docs/red-team/mcp-security-testing/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-10"
     resource: "https://www.promptfoo.dev/docs/code-scanning/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-11"
     resource: "https://www.promptfoo.dev/docs/red-team/configuration/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-12"
     resource: "https://www.promptfoo.dev/docs/tracing/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-13"
     resource: "https://www.promptfoo.dev/docs/red-team/plugins/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-14"
     resource: "https://www.promptfoo.dev/docs/configuration/expected-outputs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-15"
     resource: "https://www.promptfoo.dev/docs/enterprise/webhooks/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-17"
     resource: "https://www.promptfoo.dev/docs/providers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-18"
     resource: "https://www.promptfoo.dev/docs/red-team/discovery/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-19"
     resource: "https://www.promptfoo.dev/docs/providers/a2a/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-20"
     resource: "https://www.promptfoo.dev/docs/red-team/plugins/mcp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-r18-01"
     resource: "https://www.promptfoo.dev/mcp/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-r18-02"
     resource: "https://www.promptfoo.dev/docs/guides/sandboxed-code-evals/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-r18-03"
     resource: "https://trust.promptfoo.dev/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "promptfoo-r18-04"
     resource: "https://www.promptfoo.dev/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Promptfoo cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

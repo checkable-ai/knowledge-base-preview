@@ -15,69 +15,86 @@ sources:
     resource: "https://productresources.collibra.com/docs/collibra/2026.08/Content/AIGovernance/co_about-ai-governance.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-02"
     resource: "https://productresources.collibra.com/docs/collibra/latest/Content/AICommandCenter/co_aicc-registry.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-03"
     resource: "https://productresources.collibra.com/docs/collibra/latest/Content/AICommandCenter/ta_register-ai-agent.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-04"
     resource: "https://productresources.collibra.com/docs/collibra/2026.08/Content/AIGovernance/co_ai-gov-assessments.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-05"
     resource: "https://productresources.collibra.com/docs/collibra/2026.08/Content/AIGovernance/co_ai-gov-product-pages.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-07"
     resource: "https://productresources.collibra.com/docs/collibra/2026.08/Content/Assets/LifecycleMgmt/co_lifecycle-tracker.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-08"
     resource: "https://productresources.collibra.com/docs/collibra/2026.08/Content/CollibraAssessments/Assessments-workflow/to_assessments-approval-workflow.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-09"
     resource: "https://productresources.collibra.com/docs/collibra/latest/Content/AICommandCenter/ta_aicc-edit-trust-score.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-10"
     resource: "https://productresources.collibra.com/docs/collibra/2026.08/Content/Catalog/IntegrateAIModels/AnthropicAI/co_about-anthropic-integration.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-12"
     resource: "https://www.collibra.com/products/ai-command-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-13"
     resource: "https://www.collibra.com/products/innovations"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "collibra-14"
     resource: "https://www.collibra.com/company/newsroom/press-releases/collibra-launches-new-capabilities-to-reduce-the-hallucination-tax-on-enterprise-ai"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "collibra-15"
     resource: "https://www.collibra.com/company/newsroom/press-releases/collibra-acquires-trail-ml-to-automate-ai-governance-from-policy-to-production"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "collibra-16"
     resource: "https://www.collibra.com/blog/your-ai-policy-exists-does-anything-check-it"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "collibra-r18-01"
     resource: "https://www.collibra.com/products/ai-command-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "collibra-r18-02"
     resource: "https://www.collibra.com/company/trust-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Collibra AI Command Center cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

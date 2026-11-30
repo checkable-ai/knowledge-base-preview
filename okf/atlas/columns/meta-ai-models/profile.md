@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id meta-ai-models"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Meta's hosted Meta Model API (Muse Spark, Muse Image, Muse Voice Transcribe, SAM 3.1), the Muse Code agent CLI, the open-weight Llama and Muse Glimmer models, and the Purple Llama safeguard tools (Llama Guard, Prompt Guard, LlamaFirewall, CodeShield, CyberSecEval).
@@ -27,10 +29,10 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 9 |
-| not-covered | 28 |
+| covered | 11 |
+| not-covered | 27 |
 | out-of-scope | 6 |
-| partial | 3 |
+| partial | 2 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -65,9 +67,9 @@ Column group: Frontier AI providers. Facts are agent-run. Cells listed as eligib
 | [Agent In-Session Memory](c2-4.md) | Runtime | covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
-| [Execution Containment & Kill Switch](c2-7.md) | Runtime | partial | verified | yes |
+| [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
-| [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
+| [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | not-covered | verified | yes |

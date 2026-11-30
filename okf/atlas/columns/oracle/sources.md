@@ -15,169 +15,211 @@ sources:
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/governance.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-03"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/agents.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-04"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/iam-policies.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-05"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/applications.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-06"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/projects.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-07"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/guardrails.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-08"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/limit-model-access.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-10"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/tool-support.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-11"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/get-started-agents.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-12"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/routing-profile.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-13"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai-agents/overview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-14"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai-agents/api-calling-tool-guidelines.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-15"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai-agents/create-endpoint.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-16"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/about-retirement.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-17"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/data-handling.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-18"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/metric-details.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-19"
     resource: "https://docs.oracle.com/en-us/iaas/Content/Audit/Concepts/auditoverview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-20"
     resource: "https://docs.oracle.com/en-us/iaas/Content/Audit/Tasks/settingretentionperiod.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-21"
     resource: "https://docs.oracle.com/en-us/iaas/cloud-guard/using/index.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-22"
     resource: "https://docs.oracle.com/iaas/Content/generative-ai-agents/iam-policies.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-23"
     resource: "https://docs.oracle.com/en-us/iaas/Content/secret-management/Concepts/secret-rules.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-24"
     resource: "https://docs.oracle.com/en-us/iaas/Content/Billing/Concepts/costanalysisoverview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-25"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/app-authentication.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-26"
     resource: "https://docs.oracle.com/en-us/iaas/data-safe/doc/oracle-data-safe-overview.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-27"
     resource: "https://docs.oracle.com/en-us/iaas/Content/ComplianceDocuments/Concepts/compliancedocsoverview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-28"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/api-keys.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-29"
     resource: "https://docs.oracle.com/en-us/iaas/Content/Tagging/Concepts/taggingoverview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-31"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/imported-models.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-32"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deployment-permissions.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-33"
     resource: "https://docs.oracle.com/iaas/releasenotes/generative-ai-agents/features-2025-july.htm"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "oracle-r18-01"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/code-interpreter.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-02"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/applications.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-03"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/list-applications.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-04"
     resource: "https://www.oracle.com/au/government/govcloud/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-05"
     resource: "https://www.oracle.com/au/news/announcement/oracle-strengthens-australias-digital-economy-with-a-new-government-cloud-2023-08-07/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "oracle-r18-06"
     resource: "https://www.hostingcertification.gov.au/certified-service-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-07"
     resource: "https://www.oracle.com/au/corporate/cloud-compliance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-08"
     resource: "https://docs.oracle.com/en-us/iaas/Content/ComplianceDocuments/Concepts/compliancedocsoverview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-09"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai/model-endpoint-regions.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-10"
     resource: "https://docs.oracle.com/en-us/iaas/Content/generative-ai-agents/overview.htm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "oracle-r18-12"
     resource: "https://www.oracle.com/au/corporate/irap-and-essential-eight-for-oracle-cloud-applications/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Oracle Cloud cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

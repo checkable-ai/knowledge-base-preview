@@ -15,97 +15,121 @@ sources:
     resource: "https://noma.security/products/ai-spm"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ac3f5b0b4e2e"
     resource: "https://noma.security/solutions/mcp-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "noma-security-01"
     resource: "https://noma.security/products/ai-spm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-02"
     resource: "https://noma.security/products/agent-access-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-03"
     resource: "https://noma.security/products/ai-dr"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-04"
     resource: "https://noma.security/products/ai-red-teaming"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-05"
     resource: "https://noma.security/solutions/mcp-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-06"
     resource: "https://noma.security/solutions/ai-supply-chain-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-07"
     resource: "https://noma.security/solutions/agentic-identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-08"
     resource: "https://noma.security/solutions/ai-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-09"
     resource: "https://noma.security/solutions/ai-asset-discovery"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-10"
     resource: "https://noma.security/solutions/agent-control-plane"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-11"
     resource: "https://noma.security/solutions/agent-behavior-runtime-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-12"
     resource: "https://noma.security/platform/endpoint-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-13"
     resource: "https://noma.security/solutions/coding-assistant-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-14"
     resource: "https://github.com/Noma-Security/claude-marketplace"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-16"
     resource: "https://noma.security/platform/saas-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-17"
     resource: "https://aws.amazon.com/blogs/aws/aws-security-hub-extended-offers-full-stack-enterprise-security-with-curated-partner-solutions/"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "noma-security-r18-01"
     resource: "https://noma.security/solutions/agent-behavior-runtime-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-r18-02"
     resource: "https://noma.security/products/ai-dr"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-r18-03"
     resource: "https://noma.security/products/agent-access-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-r18-04"
     resource: "https://github.com/Noma-Security/claude-marketplace"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "noma-security-r18-05"
     resource: "https://trust.noma.security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Noma Security cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

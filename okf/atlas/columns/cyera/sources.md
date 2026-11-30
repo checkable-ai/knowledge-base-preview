@@ -15,97 +15,121 @@ sources:
     resource: "https://www.cyera.com/platform/agent-guardian"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-02"
     resource: "https://www.cyera.com/blog/introducing-cyera-agent-guardian-secure-everything-ai-can-see-and-do"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-03"
     resource: "https://www.cyera.com/latest-releases/agent-guardian"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cyera-04"
     resource: "https://www.cyera.com/press-releases/cyera-launches-agent-guardian-to-secure-the-autonomous-workforce"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cyera-05"
     resource: "https://www.cyera.com/platform/ai-runtime-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-06"
     resource: "https://www.cyera.com/platform/ai-spm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-07"
     resource: "https://www.cyera.com/platform/ai-activity-tracking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-08"
     resource: "https://www.cyera.com/platform/access-trail"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-09"
     resource: "https://www.cyera.com/platform/browser-shield"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-10"
     resource: "https://www.cyera.com/platform/dspm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-11"
     resource: "https://www.cyera.com/integrations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-12"
     resource: "https://www.cyera.com/platform/identity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-14"
     resource: "https://www.oasis.security/agentic-access-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-15"
     resource: "https://www.oasis.security/blog/introducing-oasis-agentic-access-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-16"
     resource: "https://www.oasis.security/product"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-17"
     resource: "https://www.oasis.security/solutions/ai"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-18"
     resource: "https://www.oasis.security/solutions/secret-rotation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-19"
     resource: "https://www.cyera.com/press-releases/cyera-acquires-ryft-to-extend-its-agentic-ai-security-platform"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "cyera-r18-01"
     resource: "https://security.cyera.io/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-r18-02"
     resource: "https://www.cyera.com/platform/ai-runtime-protection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-r18-03"
     resource: "https://www.cyera.com/latest-releases/agent-guardian"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-r18-04"
     resource: "https://cyera.com/secure-ai-adoption"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "cyera-r18-05"
     resource: "https://www.oasis.security/blog/introducing-oasis-agentic-access-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Cyera (with Oasis) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

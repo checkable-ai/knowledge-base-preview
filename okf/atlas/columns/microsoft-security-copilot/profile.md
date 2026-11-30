@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id microsoft-security-copilot"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft Security Copilot, the generative AI security assistant and agents (including the Phishing and Security Alert Triage agents in Defender, and Entra, Intune and Purview agents) billed in Security Compute Units, with its roles, plugins, data privacy settings and audit log. Core's microsoft-sentinel entry does not cover it.

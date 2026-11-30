@@ -14,9 +14,17 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id azure"
+    source_kind: "kb-record"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft Foundry agents and supporting Azure identity, gateway, data and security services. Runtime and preview boundaries are recorded per finding.
@@ -28,8 +36,8 @@ Column group: Cloud platforms. Facts are agent-run. Cells listed as eligible are
 | Verdict | Cells |
 | --- | --- |
 | covered | 31 |
-| not-covered | 13 |
-| partial | 2 |
+| not-covered | 12 |
+| partial | 3 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -62,7 +70,7 @@ Column group: Cloud platforms. Facts are agent-run. Cells listed as eligible are
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
-| [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | covered | verified | yes |
+| [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | partial | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | covered | verified | yes |
 | [Behavioural](c5-2.md) | Observability & Explainability | covered | verified | yes |
@@ -70,7 +78,7 @@ Column group: Cloud platforms. Facts are agent-run. Cells listed as eligible are
 | [Infrastructure](c5-4.md) | Observability & Explainability | covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | covered | verified | yes |
 | [Administrative Audit](c7-1.md) | Agentic MLSecOps | covered | verified | yes |
-| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |
+| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | partial | verified | yes |
 | [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | not-covered | verified | yes |

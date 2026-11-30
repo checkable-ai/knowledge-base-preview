@@ -15,165 +15,206 @@ sources:
     resource: "https://www.palantir.com/docs/foundry/chatbot-studio/tools/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-03"
     resource: "https://www.palantir.com/docs/foundry/chatbot-studio/core-concepts/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-04"
     resource: "https://www.palantir.com/docs/foundry/chatbot-studio/session-logging/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-05"
     resource: "https://www.palantir.com/docs/foundry/chatbot-studio/getting-started/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-06"
     resource: "https://www.palantir.com/docs/foundry/aip/aip-security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-07"
     resource: "https://www.palantir.com/docs/foundry/aip/control-llm-data-access-with-markings/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-08"
     resource: "https://www.palantir.com/docs/foundry/aip/llm-capacity-management/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-09"
     resource: "https://www.palantir.com/docs/foundry/agents/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-10"
     resource: "https://www.palantir.com/docs/foundry/agents/scoped-permissions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-11"
     resource: "https://www.palantir.com/docs/foundry/agents/sources/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-12"
     resource: "https://www.palantir.com/docs/foundry/agents/publish-and-call/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-13"
     resource: "https://www.palantir.com/docs/foundry/ontology-mcp/authentication-and-authorization/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-14"
     resource: "https://www.palantir.com/docs/foundry/ontology-mcp/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-15"
     resource: "https://www.palantir.com/docs/foundry/aip-observability/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-16"
     resource: "https://www.palantir.com/docs/foundry/security/audit-logs-overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-17"
     resource: "https://www.palantir.com/docs/foundry/aip-evals/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-18"
     resource: "https://www.palantir.com/docs/foundry/checkpoints/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-19"
     resource: "https://www.palantir.com/docs/foundry/approvals/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-20"
     resource: "https://www.palantir.com/docs/foundry/retention/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-21"
     resource: "https://www.palantir.com/docs/foundry/aip/bring-your-own-model/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-22"
     resource: "https://www.palantir.com/docs/foundry/developer-console/application-restrictions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-23"
     resource: "https://www.palantir.com/docs/foundry/security/markings/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-24"
     resource: "https://www.palantir.com/docs/foundry/action-types/permissions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-25"
     resource: "https://www.palantir.com/docs/foundry/action-types/submission-criteria/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-27"
     resource: "https://www.palantir.com/docs/foundry/sensitive-data-scanner/create-match-actions/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-28"
     resource: "https://www.palantir.com/docs/foundry/api/aip-agents-v2-resources/agents/agent-basics/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-29"
     resource: "https://www.palantir.com/docs/foundry/compute-modules/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-30"
     resource: "https://www.palantir.com/docs/foundry/administration/configure-egress/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-31"
     resource: "https://www.palantir.com/docs/foundry/model-integration/objectives/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-32"
     resource: "https://www.palantir.com/docs/foundry/manage-models/review-model/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-33"
     resource: "https://www.palantir.com/docs/foundry/aip/supported-llms/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-34"
     resource: "https://www.palantir.com/docs/foundry/resource-management/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-35"
     resource: "https://www.palantir.com/docs/foundry/palantir-mcp/security/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-37"
     resource: "https://www.palantir.com/docs/foundry/agents/branching/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-38"
     resource: "https://www.palantir.com/docs/foundry/action-types/action-log/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-r18-01"
     resource: "https://www.palantir.com/docs/foundry/administration/configure-egress/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-r18-02"
     resource: "https://www.palantir.com/docs/foundry/compute-modules/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-r18-03"
     resource: "https://www.palantir.com/docs/foundry/aip/enable-aip-features/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palantir-aip-r18-04"
     resource: "https://www.nasdaq.com/press-release/palantir-achieves-information-security-registered-assessors-program-irap-protected"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "palantir-aip-r18-05"
     resource: "https://www.palantir.com/docs/foundry/security/overview/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Palantir AIP cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

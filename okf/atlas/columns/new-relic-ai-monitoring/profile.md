@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id new-relic-ai-monitoring"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 New Relic's APM extension for AI applications, covering AI Monitoring (APM agents and OpenTelemetry GenAI ingestion), agent and tool monitoring (Agentic AI Monitoring), model inventory, eBPF AI monitoring and the AI Evaluation public preview.

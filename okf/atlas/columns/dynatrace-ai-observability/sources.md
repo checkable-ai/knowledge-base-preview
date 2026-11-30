@@ -15,65 +15,81 @@ sources:
     resource: "https://www.dynatrace.com/solutions/ai-observability/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-02"
     resource: "https://docs.dynatrace.com/docs/observe/dynatrace-for-ai-observability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-03"
     resource: "https://docs.dynatrace.com/docs/observe/dynatrace-for-ai-observability/frequently-asked-questions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-04"
     resource: "https://docs.dynatrace.com/docs/observe/dynatrace-for-ai-observability/ai-observability-app"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-05"
     resource: "https://docs.dynatrace.com/docs/observe/dynatrace-for-ai-observability/terms-and-concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-06"
     resource: "https://docs.dynatrace.com/docs/observe/dynatrace-for-ai-observability/integrations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-07"
     resource: "https://docs.dynatrace.com/docs/observe/dynatrace-for-ai-observability/get-started/llm-judge-evaluation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-08"
     resource: "https://docs.dynatrace.com/docs/observe/application-observability/distributed-tracing/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-09"
     resource: "https://www.dynatrace.com/company/trust-center/data-protection/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-10"
     resource: "https://docs.dynatrace.com/docs/manage/data-privacy-and-security/configuration/audit-logs-grail"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-11"
     resource: "https://www.dynatrace.com/news/blog/dynatrace-release-radar-06-26/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-12"
     resource: "https://www.dynatrace.com/news/blog/dynatrace-expands-ai-coding-agent-monitoring/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-r18-02"
     resource: "https://www.dynatrace.com/company/trust-center/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-r18-03"
     resource: "https://www.dynatrace.com/news/blog/dynatrace-on-microsoft-azure-achieves-protected-status-in-australian-government-irap-assessment/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "dynatrace-ai-observability-r18-04"
     resource: "https://www.dynatrace.com/news/blog/dynatrace-achieves-iso-iec-42001-certification/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Dynatrace AI Observability cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

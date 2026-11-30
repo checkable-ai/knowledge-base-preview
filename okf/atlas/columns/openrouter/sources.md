@@ -15,93 +15,116 @@ sources:
     resource: "https://openrouter.ai/docs/guides/features/zdr"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-237f6dbe16a0"
     resource: "https://openrouter.ai/docs/guides/privacy/data-collection"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e435dfc86454"
     resource: "https://openrouter.ai/docs/guides/features/guardrails"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "openrouter-01"
     resource: "https://openrouter.ai/docs/guides/features/guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-02"
     resource: "https://openrouter.ai/docs/guides/privacy/data-collection.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-03"
     resource: "https://openrouter.ai/docs/guides/features/zdr.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-04"
     resource: "https://openrouter.ai/docs/guides/overview/auth/management-api-keys.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-05"
     resource: "https://openrouter.ai/docs/guides/overview/auth/security-settings.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-07"
     resource: "https://openrouter.ai/docs/guides/features/scim-mappings.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-08"
     resource: "https://openrouter.ai/docs/guides/overview/auth/workload-identity-federation.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-09"
     resource: "https://openrouter.ai/docs/guides/features/workspaces.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-10"
     resource: "https://openrouter.ai/docs/guides/features/broadcast.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-11"
     resource: "https://openrouter.ai/docs/guides/features/in-region-routing.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-12"
     resource: "https://openrouter.ai/docs/guides/features/presets.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-13"
     resource: "https://openrouter.ai/docs/guides/features/guardrails/prompt-injection.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-14"
     resource: "https://openrouter.ai/docs/agent-sdk/call-model/tool-approval-state.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-15"
     resource: "https://openrouter.ai/docs/guides/features/logs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-16"
     resource: "https://openrouter.ai/docs/guides/routing/private-endpoints.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-17"
     resource: "https://openrouter.ai/docs/guides/routing/model-fallbacks.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-18"
     resource: "https://openrouter.ai/docs/guides/features/sovereign-ai.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-19"
     resource: "https://trust.openrouter.ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "openrouter-20"
     resource: "https://openrouter.ai/docs/_llms/docs.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the OpenRouter cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

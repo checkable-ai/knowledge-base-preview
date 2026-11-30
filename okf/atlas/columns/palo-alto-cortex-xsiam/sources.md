@@ -15,153 +15,191 @@ sources:
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/cloud-security/rules-and-policies"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7cd526b3d394"
     resource: "https://www.paloaltonetworks.com/blog/security-operations/a-quarter-of-innovation-with-koi-agentic-endpoint-security/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c30ae90d2ac9"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-cloud-posture-management/cortex-cloud-ai-security/what-is-cortex-cloud-ai-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d34fec21a65c"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/agentic-assistant-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-dd52c84cb078"
     resource: "https://www.paloaltonetworks.com/blog/security-operations/cortex-xdr-6-0/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-01"
     resource: "https://www.paloaltonetworks.com/blog/security-operations/whats-new-in-cortex-july-2026.md/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-02"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-03"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/agentic-assistant-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-04"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agentic-assistant-components-and-concepts"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-05"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-06"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/manage-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-07"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agentic-assistant-role-based-access-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-08"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/expand-agent-capabilities-with-mcp-integrations"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-09"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/automations/agentic-response-preview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-10"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-mcp-server/install-the-cortex-mcp-server"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-11"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/ai-assets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-12"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/cloud-security/cortex-cloud-ai-security/what-is-cortex-cloud-ai-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-13"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/cloud-security/cortex-cloud-ai-security/supported-services-in-cortex-cloud-ai-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-14"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-15"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents/view-agent-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-16"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/manage-knowledge-sources-preview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-17"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/forward-logs-and-data-from-cortex-xsiam-to-external-services/monitor-administrative-activity"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-18"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports/dashboard-reference/command-center-reference/cortex-agentic-assistant-dashboard"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-19"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xdr-5.x-rn/release-information/features-introduced-in-2026-xdr-5x/july-2026/release-highlights"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-20"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam-rn/cortex-xsiam-release-information/features-introduced-in-2026-xsiam/july-2026/release-highlights"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-21"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam-rn/cortex-xsiam-release-information/features-introduced-in-2026-xsiam/july-2026/feature-enhancements"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-22"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/threat-management/analytics/ai-detection-and-response-in-cortex-xsiam-beta"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-23"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xdr-5.x/learn-about-cortex-xdr-5.x/agentic-ai-in-cortex-xdr"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-24"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-agentix/learn-about-cortex-agentix/agentic-ai-in-cortex-agentix/agentic-assistant-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-01"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/response-actions/isolate-an-endpoint"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-02"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/agentic-assistant-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-03"
     resource: "https://www.paloaltonetworks.com/blog/security-operations/whats-new-in-cortex-july-2026.md/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-04"
     resource: "https://start.paloaltonetworks.com/irapassessment.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-05"
     resource: "https://paloaltonetworks.com.au/company/press/2022/palo-alto-networks-cloud-security-platform-receives-irap-assessment"
     locator: "registry entry"
     tier: 2
+    source_kind: "third-party"
   - id: "palo-alto-cortex-xsiam-r18-06"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/cortex-xsiam-federal-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-07"
     resource: "https://www.paloaltonetworks.com/legal-notices/trust-center/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "palo-alto-cortex-xsiam-r18-08"
     resource: "https://cortex-docs.paloaltonetworks.com/cortex-xdr-5.x-rn/release-information/features-introduced-in-2026-xdr-5x/july-2026/release-highlights"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Cortex XSIAM, Cortex XDR and Cortex AgentiX cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

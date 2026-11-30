@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id vanta-ai-governance"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Vanta compliance automation platform as used for AI governance, covering the early access AI Governance product, ISO 42001, EU AI Act and NIST AI RMF framework support, and the core risk, policy, issue and third-party risk modules those frameworks rely on.
@@ -27,8 +29,8 @@ Column group: AI governance and risk. Facts are agent-run. Cells listed as eligi
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 9 |
-| not-covered | 30 |
+| covered | 11 |
+| not-covered | 28 |
 | out-of-scope | 7 |
 
 | Verification state | Cells |
@@ -87,13 +89,13 @@ Column group: AI governance and risk. Facts are agent-run. Cells listed as eligi
 | [Posture & Reporting](c6-3.md) | Governance | covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | covered | verified | yes |
 | [AI Lifecycle Management](c6-5.md) | Governance | not-covered | verified | yes |
-| [Ownership & Accountability](c6-6.md) | Governance | not-covered | verified | yes |
+| [Ownership & Accountability](c6-6.md) | Governance | covered | verified | yes |
 | [Risk Assessment & Classification](c6-7.md) | Governance | covered | verified | yes |
 | [Change & Release Governance](c6-8.md) | Governance | not-covered | verified | yes |
 | [Exceptions & Risk Acceptance](c6-9.md) | Governance | not-covered | verified | yes |
 | [Data Lifecycle Governance](c6-10.md) | Governance | not-covered | verified | yes |
 | [Assurance & Compliance Evidence](c6-11.md) | Governance | covered | verified | yes |
-| [Third-Party Governance](c6-12.md) | Governance | not-covered | verified | yes |
+| [Third-Party Governance](c6-12.md) | Governance | covered | verified | yes |
 | [Independent Assurance & Authorisation](c6-13.md) | Governance | covered | verified | yes |
 
 Sources are in the [source registry](sources.md).

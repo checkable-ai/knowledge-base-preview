@@ -15,57 +15,71 @@ sources:
     resource: "https://www.macquariecloudservices.com/data-ai/launch-ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-03"
     resource: "https://www.macquariecloudservices.com/data-ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-04"
     resource: "https://www.macquariegovernment.com/why-us/certifications-and-accreditations-irap/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-05"
     resource: "https://www.macquariegovernment.com/cyber-security/secure-cloud/protected-cloud/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-06"
     resource: "https://www.macquariegovernment.com/cyber-security/secure-cloud/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-07"
     resource: "https://www.macquariegovernment.com/security-operations-centre/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-08"
     resource: "https://www.macquariegovernment.com/blog/macquarie-government-launches-microsoft-azure-practice-for-state-federal-agencies/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-10"
     resource: "https://www.macquariecloudservices.com/why-us/compliance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-11"
     resource: "https://www.macquariecloudservices.com/cyber-security/managed-soc/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-r18-01"
     resource: "https://www.macquariecloudservices.com/data-ai/launch-ai/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-r18-02"
     resource: "https://www.macquariegovernment.com/why-us/certifications-and-accreditations-irap/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-r18-04"
     resource: "https://www.macquariecloudservices.com/why-us/compliance/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "macquarie-technology-group-r18-05"
     resource: "https://www.hostingcertification.gov.au/certified-service-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Macquarie Technology Group (Macquarie Government and Cloud Services) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

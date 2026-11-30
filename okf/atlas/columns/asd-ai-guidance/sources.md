@@ -15,41 +15,51 @@ sources:
     resource: "https://www.cyber.gov.au/ism/2026-09"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-03"
     resource: "https://www.cyber.gov.au/sites/default/files/2026-10/Information%20security%20manual%20%28September%202026%29.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-04"
     resource: "https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-05"
     resource: "https://www.cyber.gov.au/advisory/agentic-ai-harnesses"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-06"
     resource: "https://www.cyber.gov.au/publication/engaging-with-artificial-intelligence"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-07"
     resource: "https://www.cyber.gov.au/publication/deploying-ai-systems-securely"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-08"
     resource: "https://www.cyber.gov.au/publication/ai-data-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "asd-ai-guidance-09"
     resource: "https://www.cyber.gov.au/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-b1ae41249a04"
     resource: "https://raw.githubusercontent.com/AustralianCyberSecurityCentre/ism-oscal/main/ISM_catalog.yaml"
     locator: "registry entry"
     tier: null
+    source_kind: "third-party"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the ASD ACSC AI security guidance and ISM cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

@@ -15,89 +15,111 @@ sources:
     resource: "https://www.wiz.io/blog/wiz-blue-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a7ae92e34056"
     resource: "https://www.wiz.io/trust-center"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d4a5f1631fc7"
     resource: "https://www.wiz.io/blog/wiz-service-catalog-updates"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "wiz-01"
     resource: "https://www.wiz.io/solutions/ai-spm"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "wiz-02"
     resource: "https://www.wiz.io/blog/wiz-ai-spm-secures-ai-agents"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-03"
     resource: "https://www.wiz.io/blog/complete-ai-application-visibility-wiz"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-04"
     resource: "https://www.wiz.io/blog/reducing-ai-risk-across-ai-applications"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-05"
     resource: "https://www.wiz.io/blog/ai-endpoint-visibility-ai-security"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-06"
     resource: "https://www.wiz.io/blog/wiz-releases-model-scanning"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-07"
     resource: "https://www.wiz.io/blog/ai-threat-readiness-pillar-4"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-08"
     resource: "https://www.wiz.io/platform/wiz-defend"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "wiz-09"
     resource: "https://www.wiz.io/solutions/runtime-sensor"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "wiz-10"
     resource: "https://www.wiz.io/blog/securing-software-age-of-agentic-coding"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-12"
     resource: "https://www.wiz.io/solutions/red-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "wiz-13"
     resource: "https://www.wiz.io/environments/anthropic-claude"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "wiz-14"
     resource: "https://www.wiz.io/blog/wiz-launches-ai-spm-for-openai"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-15"
     resource: "https://www.wiz.io/solutions/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "wiz-16"
     resource: "https://www.wiz.io/blog/ai-threat-readiness-pillar-2"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-17"
     resource: "https://www.wiz.io/blog/ai-threat-readiness-pillar-3"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-18"
     resource: "https://www.wiz.io/blog/reducing-risk-through-service-ownership"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "wiz-19"
     resource: "https://www.wiz.io/blog/wiz-cloudflare-ai-security-integration"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Wiz cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

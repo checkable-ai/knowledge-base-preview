@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id neo4j"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Neo4j makes a graph database used to ground agents, and this research covers Neo4j Enterprise Edition and AuraDB access control and logging, Aura Agent, the official Neo4j MCP server and the Neo4j Labs Agent Memory project.

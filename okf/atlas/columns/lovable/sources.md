@@ -15,189 +15,241 @@ sources:
     resource: "https://docs.lovable.dev/features/agent-mode.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-1da57353b1f7"
     resource: "https://docs.lovable.dev/integrations/chat-connectors"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-26b49fb2f580"
     resource: "https://docs.lovable.dev/integrations/admin-controls"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2aa98519f660"
     resource: "https://lovable.dev/blog/lovable-security"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-2d3a7afd1767"
     resource: "https://docs.lovable.dev/introduction/lovable-for-enterprise.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-51d7ab2fcf83"
+    resource: "https://docs.lovable.dev/features/security-center"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-cdd058a20414"
     resource: "https://docs.lovable.dev/integrations/desktop-app"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-db236ddfa86e"
     resource: "https://docs.lovable.dev/integrations/lovable-mcp-server"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-ea15471d8861"
     resource: "https://docs.lovable.dev/features/database-performance.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "lovable-01"
     resource: "https://docs.lovable.dev/llms.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-02"
     resource: "https://docs.lovable.dev/introduction/lovable-for-enterprise.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-03"
     resource: "https://docs.lovable.dev/features/security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-04"
     resource: "https://docs.lovable.dev/features/security-view.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-05"
     resource: "https://docs.lovable.dev/features/trust-center.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-07"
     resource: "https://docs.lovable.dev/features/privacy-and-security-settings.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-08"
     resource: "https://docs.lovable.dev/features/workspace-policies.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-09"
     resource: "https://docs.lovable.dev/features/action-center.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-10"
     resource: "https://docs.lovable.dev/features/eu-inference.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-11"
     resource: "https://docs.lovable.dev/features/security-center.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-12"
     resource: "https://docs.lovable.dev/features/security-insights.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-13"
     resource: "https://docs.lovable.dev/features/audit-logs.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-14"
     resource: "https://docs.lovable.dev/features/data-exports.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-15"
     resource: "https://docs.lovable.dev/features/business/data-opt-out.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-17"
     resource: "https://docs.lovable.dev/features/business/scim.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-20"
     resource: "https://docs.lovable.dev/features/people.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-22"
     resource: "https://docs.lovable.dev/features/collaboration.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-23"
     resource: "https://docs.lovable.dev/features/project-visibility.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-26"
     resource: "https://docs.lovable.dev/features/enterprise-managed-auth.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-27"
     resource: "https://docs.lovable.dev/integrations/admin-controls.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-28"
     resource: "https://docs.lovable.dev/integrations/security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-29"
     resource: "https://docs.lovable.dev/integrations/mcp-registries.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-30"
     resource: "https://docs.lovable.dev/integrations/chat-connectors.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-31"
     resource: "https://docs.lovable.dev/integrations/custom-mcp.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-32"
     resource: "https://docs.lovable.dev/features/memory.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-33"
     resource: "https://docs.lovable.dev/features/knowledge.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-34"
     resource: "https://docs.lovable.dev/features/skills.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-35"
     resource: "https://docs.lovable.dev/features/agent-mode.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-36"
     resource: "https://docs.lovable.dev/features/subagents.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-37"
     resource: "https://docs.lovable.dev/features/api-keys.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-38"
     resource: "https://docs.lovable.dev/integrations/lovable-mcp-server.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-39"
     resource: "https://docs.lovable.dev/features/usage-limits-and-alerts.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-40"
     resource: "https://docs.lovable.dev/introduction/faq.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-42"
     resource: "https://docs.lovable.dev/integrations/aikido.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-45"
     resource: "https://docs.lovable.dev/features/build-secrets.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-47"
     resource: "https://docs.lovable.dev/features/agent-integrations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-49"
     resource: "https://docs.lovable.dev/features/database-access.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "lovable-52"
     resource: "https://lovable.dev/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Lovable cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -240,7 +292,15 @@ Every source the Lovable cells cite, with its tier from the knowledge base's sou
 - URL: https://docs.lovable.dev/introduction/lovable-for-enterprise.md
 - Source tier: not yet rated
 - Checked: not recorded
-- Cited by: [c2-2](c2-2.md), [c6-10](c6-10.md)
+- Cited by: [c2-2](c2-2.md), [c6-10](c6-10.md), [c6-6](c6-6.md)
+
+### confirm-51d7ab2fcf83
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.lovable.dev/features/security-center
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c6-3](c6-3.md)
 
 ### confirm-cdd058a20414
 

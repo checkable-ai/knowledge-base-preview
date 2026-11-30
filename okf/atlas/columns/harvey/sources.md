@@ -11,104 +11,206 @@ tags:
   - "enterprise-agents"
   - "sources"
 sources:
+  - id: "confirm-079b9bc0c02b"
+    resource: "https://developers.harvey.ai/guides/harvey_mcp"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-10a813fcbcfc"
+    resource: "https://help-harvey.vercel.app/articles/managing-agents"
+    locator: "registry entry"
+    tier: null
+    source_kind: "third-party"
+  - id: "confirm-5bc917ddf2ac"
+    resource: "https://help-harvey.vercel.app/articles/understanding-retention-policies"
+    locator: "registry entry"
+    tier: null
+    source_kind: "third-party"
+  - id: "confirm-9daeb1c7f084"
+    resource: "https://www.harvey.ai/blog/building-harveys-mcp-policy-engine"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-a13637633111"
+    resource: "https://help-harvey.vercel.app/articles/add-and-manage-custom-mcp-servers"
+    locator: "registry entry"
+    tier: null
+    source_kind: "third-party"
+  - id: "confirm-d2661fc127ea"
+    resource: "https://www.harvey.ai/blog/how-we-built-harvey-connector-library"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "harvey-01"
     resource: "https://www.harvey.ai/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-02"
     resource: "https://www.harvey.ai/platform/agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-03"
     resource: "https://www.harvey.ai/platform/command-center"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-05"
     resource: "https://developers.harvey.ai/guides/authentication"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-06"
     resource: "https://developers.harvey.ai/guides/audit_logs"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-07"
     resource: "https://developers.harvey.ai/guides/usage_history"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-08"
     resource: "https://developers.harvey.ai/guides/harvey_mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-09"
     resource: "https://developers.harvey.ai/guides/assistant"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-10"
     resource: "https://developers.harvey.ai/api-reference/ratelimits"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-11"
     resource: "https://help.harvey.ai/release-notes/category/agents"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-12"
     resource: "https://help.harvey.ai/release-notes/category/governance"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-13"
     resource: "https://help.harvey.ai/release-notes/category/model-updates"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-14"
     resource: "https://help.harvey.ai/release-notes/category/integrations"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-15"
     resource: "https://help.harvey.ai/release-notes/category/harvey-ii"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-16"
     resource: "https://help.harvey.ai/release-notes/category/vault"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-17"
     resource: "https://www.harvey.ai/platform/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-18"
     resource: "https://www.harvey.ai/legal/subprocessors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-19"
     resource: "https://www.harvey.ai/legal/ai-policy"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-r18-01"
     resource: "https://www.harvey.ai/security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-r18-02"
     resource: "https://www.harvey.ai/legal/subprocessors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-r18-03"
     resource: "https://help.harvey.ai/release-notes/category/harvey-ii"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "harvey-r18-04"
     resource: "https://developers.harvey.ai/llms.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "harvey-r18-05"
     resource: "https://www.hostingcertification.gov.au/certified-service-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Harvey cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-079b9bc0c02b
+
+- Title: Quoted by the confirm agents
+- URL: https://developers.harvey.ai/guides/harvey_mcp
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c4-4](c4-4.md)
+
+### confirm-10a813fcbcfc
+
+- Title: Quoted by the confirm agents
+- URL: https://help-harvey.vercel.app/articles/managing-agents
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-4](c1-4.md)
+
+### confirm-5bc917ddf2ac
+
+- Title: Quoted by the confirm agents
+- URL: https://help-harvey.vercel.app/articles/understanding-retention-policies
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-4](c2-4.md)
+
+### confirm-9daeb1c7f084
+
+- Title: Quoted by the confirm agents
+- URL: https://www.harvey.ai/blog/building-harveys-mcp-policy-engine
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-3](c1-3.md)
+
+### confirm-a13637633111
+
+- Title: Quoted by the confirm agents
+- URL: https://help-harvey.vercel.app/articles/add-and-manage-custom-mcp-servers
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-2](c1-2.md)
+
+### confirm-d2661fc127ea
+
+- Title: Quoted by the confirm agents
+- URL: https://www.harvey.ai/blog/how-we-built-harvey-connector-library
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-5](c2-5.md), [c3-2](c3-2.md), [c6-2](c6-2.md), [c7-5](c7-5.md)
 
 ### harvey-01
 

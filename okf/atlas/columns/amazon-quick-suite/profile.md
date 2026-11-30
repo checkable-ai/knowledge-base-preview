@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id amazon-quick-suite"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Amazon Web Services' Amazon Quick (previously Amazon Quick Suite), an agentic workplace assistant covering chat and custom agents, Spaces and knowledge bases (Quick Index), Quick Flows, Quick Automate, Quick Sight dashboards, Quick Desktop, extensions, MCP and other connectors, and the account admin, identity, audit and security controls.

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id nice-cognigy"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 NiCE's Cognigy.AI agent platform for voice and chat customer service agents, covering AI Agent and Flow building, Knowledge AI, Simulator, Snapshots, MCP and A2A endpoints, Agent Copilot, Live Agent, Insights and AI Ops Center, as documented on docs.cognigy.com. Documentation checked 2026-10-18, deployment untested.

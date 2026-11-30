@@ -15,89 +15,111 @@ sources:
     resource: "https://docs.sdk.credo.ai/core-concepts/models/"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "credo-ai-01"
     resource: "https://www.credo.ai/product"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-02"
     resource: "https://www.credo.ai/solutions/vendor-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-03"
     resource: "https://docs.sdk.credo.ai/core-concepts/policy-packs/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-04"
     resource: "https://docs.sdk.credo.ai/core-concepts/workflow/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-05"
     resource: "https://docs.sdk.credo.ai/core-concepts/risks/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-06"
     resource: "https://docs.sdk.credo.ai/core-concepts/use-cases/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-07"
     resource: "https://docs.sdk.credo.ai/core-concepts/vendors/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-08"
     resource: "https://docs.sdk.credo.ai/core-concepts/models/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-09"
     resource: "https://credo-connect.readthedocs.io/en/latest/notebooks/quickstart.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-10"
     resource: "https://www.credo.ai/blog/the-era-of-ai-agents-has-arrived--and-your-governance-strategy-needs-to-catch-up"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "credo-ai-11"
     resource: "https://www.credo.ai/blog/announcing-general-availability-of-govern-ai-assistant-gaia-credo-ais-ai-governance-agent"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "credo-ai-13"
     resource: "https://www.credo.ai/lp/credo-ai-vs-servicenow"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-01"
     resource: "https://www.credo.ai/product"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-02"
     resource: "https://www.credo.ai/legal/soc-2-type-ii-compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-03"
     resource: "https://docs.sdk.credo.ai/api-reference/data-types/use-case"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-04"
     resource: "https://docs.sdk.credo.ai/api-reference/use-cases/controls"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-05"
     resource: "https://docs.sdk.credo.ai/api-reference/data-types/risk"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-06"
     resource: "https://www.credo.ai/products/ai-governance-insights-hub"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-07"
     resource: "https://www.credo.ai/blog/the-era-of-ai-agents-has-arrived--and-your-governance-strategy-needs-to-catch-up"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "credo-ai-r18-08"
     resource: "https://docs.sdk.credo.ai/api-reference/data-types/policy-control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Credo AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

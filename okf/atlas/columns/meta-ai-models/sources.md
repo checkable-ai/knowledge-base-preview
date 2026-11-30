@@ -15,205 +15,261 @@ sources:
     resource: "https://dev.meta.ai/docs/muse-code/configuration.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-064aa426adf8"
     resource: "https://dev.meta.ai/docs/muse-code/session-messaging"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-0d4206ef6de3"
     resource: "https://dev.meta.ai/docs/models"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-39742683d4a7"
+    resource: "https://dev.meta.ai/docs/muse-code/permissions"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7b41803da15d"
     resource: "https://dev.meta.ai/docs/muse-code/permissions.md"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-7d59338f6b91"
     resource: "https://dev.meta.ai/docs/muse-code/agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-04"
     resource: "https://dev.meta.ai/docs/authentication.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-05"
     resource: "https://dev.meta.ai/docs/pricing-rate-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-06"
     resource: "https://dev.meta.ai/docs/models.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-07"
     resource: "https://dev.meta.ai/docs/muse-code/permissions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-08"
     resource: "https://dev.meta.ai/docs/muse-code/configuration.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-09"
     resource: "https://dev.meta.ai/docs/muse-code/extending.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-10"
     resource: "https://dev.meta.ai/docs/muse-code/workflows.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-11"
     resource: "https://dev.meta.ai/docs/muse-code/auth.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-12"
     resource: "https://dev.meta.ai/docs/muse-code/session-messaging.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-13"
     resource: "https://dev.meta.ai/docs/muse-code/interactive.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-14"
     resource: "https://dev.meta.ai/docs/protocols/responses.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-15"
     resource: "https://dev.meta.ai/help/policies-and-privacy/zero-data-retention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-16"
     resource: "https://dev.meta.ai/help/usage-and-limits/api-usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-17"
     resource: "https://dev.meta.ai/help/billing/spend-limit-alert"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-18"
     resource: "https://dev.meta.ai/legal/terms-of-service"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-20"
     resource: "https://dev.meta.ai/help/accounts-and-login/managed-account"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-21"
     resource: "https://dev.meta.ai/help/about-model-api/llama-and-model-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-22"
     resource: "https://dev.meta.ai/help/api-keys/create-api-key"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-24"
     resource: "https://dev.meta.ai/docs/muse-glimmer/get-the-model.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-25"
     resource: "https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-26"
     resource: "https://dev.meta.ai/llama/llama-protections/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-27"
     resource: "https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/llama-guard-4/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-28"
     resource: "https://dev.meta.ai/llama/docs/deployment/security-in-production/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-30"
     resource: "https://dev.meta.ai/docs/cookbook/immutable-guardrails.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-31"
     resource: "https://dev.meta.ai/docs/cookbook/audit-agent-sessions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-32"
     resource: "https://dev.meta.ai/docs/cookbook/staged-approvals.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-33"
     resource: "https://dev.meta.ai/docs/cookbook/contained-execution.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-34"
     resource: "https://dev.meta.ai/docs/tool-calling.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-35"
     resource: "https://dev.meta.ai/products/connectors"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-36"
     resource: "https://dev.meta.ai/docs/muse-code/changelog.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "changelog"
   - id: "meta-ai-models-37"
     resource: "https://huggingface.co/meta-models/Muse-Glimmer-30B"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-38"
     resource: "https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-39"
     resource: "https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/prompt-guard/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-40"
     resource: "https://github.com/meta-llama/PurpleLlama/tree/main/SensitiveDocClassification"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-41"
     resource: "https://dev.meta.ai/llama/llama4/license/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-42"
     resource: "https://dev.meta.ai/docs/api-reference/status.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-43"
     resource: "https://dev.meta.ai/help"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-01"
     resource: "https://dev.meta.ai/docs/muse-code/permissions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-02"
     resource: "https://dev.meta.ai/docs/cookbook/contained-execution.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-03"
     resource: "https://dev.meta.ai/docs/cookbook/audit-agent-sessions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-04"
     resource: "https://dev.meta.ai/docs/api-reference/responses/cancel-response.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-05"
     resource: "https://dev.meta.ai/legal/terms-of-service"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-06"
     resource: "https://www.facebook.com/legal/terms/data_security_terms"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-07"
     resource: "https://dev.meta.ai/help"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "meta-ai-models-r18-11"
     resource: "https://www.hostingcertification.gov.au/certified-service-providers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Meta AI models (Llama, Muse Spark and Meta Model API) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -241,6 +297,14 @@ Every source the Meta AI models (Llama, Muse Spark and Meta Model API) cells cit
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c2-2](c2-2.md)
+
+### confirm-39742683d4a7
+
+- Title: Quoted by the confirm agents
+- URL: https://dev.meta.ai/docs/muse-code/permissions
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-7](c2-7.md), [c3-2](c3-2.md)
 
 ### confirm-7b41803da15d
 

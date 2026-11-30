@@ -15,81 +15,105 @@ sources:
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/triage-investigation-agent"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "google-security-operations-01"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/use-google-secops-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-02"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/triage-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-03"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/gemini-chronicle"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-04"
     resource: "https://docs.cloud.google.com/chronicle/docs/soar/respond/working-with-playbooks/agentic-automation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-05"
     resource: "https://docs.cloud.google.com/chronicle/docs/soar/respond/working-with-playbooks/assign-approval-links-in-actions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-06"
     resource: "https://docs.cloud.google.com/chronicle/docs/reference/audit-logging"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-07"
     resource: "https://docs.cloud.google.com/chronicle/docs/about/data-retention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-08"
     resource: "https://docs.cloud.google.com/chronicle/docs/reference/default-parsers"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-09"
     resource: "https://docs.cloud.google.com/chronicle/docs/administration/datarbac-overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-10"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-11"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/agentic-detection-engineering"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-12"
     resource: "https://docs.cloud.google.com/chronicle/docs/detection/risk-analytics-ueba-category"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-13"
     resource: "https://docs.cloud.google.com/chronicle/docs/detection/cloud-threats-category"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-r18-01"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/triage-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-r18-02"
     resource: "https://docs.cloud.google.com/chronicle/docs/soar/respond/working-with-playbooks/agentic-automation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-r18-03"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/use-google-secops-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-r18-04"
     resource: "https://docs.cloud.google.com/chronicle/docs/secops/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "google-security-operations-r18-05"
     resource: "https://cloud.google.com/security/compliance/irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
+jurisdictions:
+  - "cth"
+  - "in"
+  - "us"
+  - "us-ca"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Google Security Operations cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

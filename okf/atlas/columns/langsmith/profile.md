@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id langsmith"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 LangChain's agent tracing, evaluation and deployment platform, covering LangSmith Cloud, BYOC and self-hosted, including Agent Server, the LLM Gateway (beta), Sandboxes, Engine and Fleet.
@@ -27,8 +29,8 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 19 |
-| not-covered | 20 |
+| covered | 21 |
+| not-covered | 18 |
 | out-of-scope | 7 |
 
 | Verification state | Cells |
@@ -65,7 +67,7 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 | [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
 | [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
 | [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
-| [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
+| [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [HITL](c5-1.md) | Observability & Explainability | covered | verified | yes |
@@ -82,7 +84,7 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 | [Data & Feature Stores](c7-8.md) | Agentic MLSecOps | out-of-scope | verified | yes |
 | [AI Discovery](c7-9.md) | Agentic MLSecOps | out-of-scope | verified | yes |
 | [Automated AI Pen-Testing](c7-10.md) | Agentic MLSecOps | covered | verified | yes |
-| [Asset Registries & Inventory](c6-1.md) | Governance | not-covered | verified | yes |
+| [Asset Registries & Inventory](c6-1.md) | Governance | covered | verified | yes |
 | [Registration & Approval Workflows](c6-2.md) | Governance | not-covered | verified | yes |
 | [Posture & Reporting](c6-3.md) | Governance | not-covered | verified | yes |
 | [Policy Management](c6-4.md) | Governance | out-of-scope | verified | yes |

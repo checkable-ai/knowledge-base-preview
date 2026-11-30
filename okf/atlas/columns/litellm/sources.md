@@ -11,168 +11,234 @@ tags:
   - "ai-gateways"
   - "sources"
 sources:
+  - id: "confirm-174f0987ad8a"
+    resource: "https://docs.litellm.ai/docs/proxy/memory"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-2dccc2c965ca"
+    resource: "https://docs.litellm.ai/docs/mcp_guardrail"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-68eb03934214"
     resource: "https://docs.litellm.ai/docs/mcp"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-d9b316aac8bb"
     resource: "https://docs.litellm.ai/docs/proxy/access_management/agents"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "litellm-01"
     resource: "https://docs.litellm.ai/docs/proxy/virtual_keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-02"
     resource: "https://docs.litellm.ai/docs/enterprise"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-03"
     resource: "https://docs.litellm.ai/docs/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-04"
     resource: "https://docs.litellm.ai/docs/mcp_control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-05"
     resource: "https://docs.litellm.ai/docs/proxy/guardrails/quick_start"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-06"
     resource: "https://docs.litellm.ai/docs/proxy/multiple_admins"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-07"
     resource: "https://docs.litellm.ai/docs/a2a"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-08"
     resource: "https://docs.litellm.ai/docs/secret_managers/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-09"
     resource: "https://docs.litellm.ai/docs/proxy/token_auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-10"
     resource: "https://docs.litellm.ai/docs/proxy/prometheus"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-11"
     resource: "https://docs.litellm.ai/docs/proxy/reliability"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-12"
     resource: "https://docs.litellm.ai/docs/mcp_server_submissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-13"
     resource: "https://docs.litellm.ai/docs/proxy/guardrails/prompt_injection"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-14"
     resource: "https://docs.litellm.ai/docs/a2a_kill_switch"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-15"
     resource: "https://docs.litellm.ai/docs/a2a_iteration_budgets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-16"
     resource: "https://docs.litellm.ai/docs/mcp_obo_auth"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-17"
     resource: "https://docs.litellm.ai/docs/mcp_guardrail"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-18"
     resource: "https://docs.litellm.ai/docs/proxy/guardrails/pii_masking_v2"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-19"
     resource: "https://docs.litellm.ai/docs/proxy/logging"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-20"
     resource: "https://docs.litellm.ai/docs/proxy/alerting"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-21"
     resource: "https://docs.litellm.ai/docs/proxy/access_control"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-22"
     resource: "https://docs.litellm.ai/docs/proxy/model_management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-23"
     resource: "https://docs.litellm.ai/docs/proxy/guardrails/guardrail_policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-24"
     resource: "https://docs.litellm.ai/docs/proxy/tool_policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-25"
     resource: "https://docs.litellm.ai/docs/proxy/users"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-26"
     resource: "https://docs.litellm.ai/docs/proxy/cost_tracking"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-27"
     resource: "https://docs.litellm.ai/docs/a2a_agent_permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-28"
     resource: "https://docs.litellm.ai/docs/proxy/litellm_prompt_management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-29"
     resource: "https://docs.litellm.ai/docs/proxy/spend_logs_deletion"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-30"
     resource: "https://docs.litellm.ai/docs/proxy/ai_hub"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-01"
     resource: "https://docs.litellm.ai/docs/a2a_kill_switch"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-02"
     resource: "https://docs.litellm.ai/docs/a2a_iteration_budgets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-03"
     resource: "https://docs.litellm.ai/docs/sandbox"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-04"
     resource: "https://docs.litellm.ai/docs/harness/sandboxes"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-05"
     resource: "https://docs.litellm.ai/docs/proxy/virtual_keys"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-06"
     resource: "https://docs.litellm.ai/docs/enterprise/compliance"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "litellm-r18-07"
     resource: "https://docs.litellm.ai/docs/data_security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the LiteLLM cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
+
+### confirm-174f0987ad8a
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.litellm.ai/docs/proxy/memory
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c2-6](c2-6.md)
+
+### confirm-2dccc2c965ca
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.litellm.ai/docs/mcp_guardrail
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c3-3](c3-3.md)
 
 ### confirm-68eb03934214
 

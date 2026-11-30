@@ -15,109 +15,141 @@ sources:
     resource: "https://www.zscaler.com/products-and-solutions/ai-red-teaming"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-a2f82cacc425"
     resource: "https://www.zscaler.com/products-and-solutions/ai-access-graph"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-c1b9f9f09b9b"
     resource: "https://www.zscaler.com/blogs/product-insights/how-zscaler-secures-the-agentic-ai-era"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-c8828cb86179"
+    resource: "https://www.zscaler.com/blogs/product-insights/ai-endpoint-security-closes-zero-trust-gap"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-01"
     resource: "https://www.zscaler.com/products-and-solutions/ai-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-02"
     resource: "https://www.zscaler.com/products-and-solutions/ai-asset-management"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-03"
     resource: "https://www.zscaler.com/products-and-solutions/ai-access-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-04"
     resource: "https://www.zscaler.com/products-and-solutions/ai-guard-for-users"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-05"
     resource: "https://www.zscaler.com/resources/solution-briefs/zscaler-ai-guard.pdf"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-06"
     resource: "https://zscaler-sdk-python.readthedocs.io/en/latest/zs/aiguard/policy_detection.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-07"
     resource: "https://www.zscaler.com/press/zscaler-unveils-new-product-innovations-secure-agentic-ai"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-08"
     resource: "https://www.zscaler.com/press/zscaler-secures-enterprise-ai-lifecycle-acquisition-innovative-ai-security-pioneer-splx"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-09"
     resource: "https://www.zscaler.com/blogs/product-insights/zscaler-ai-protect-raises-the-bar-for-ai-security"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-10"
     resource: "https://www.zscaler.com/products-and-solutions/continuous-automated-red-teaming"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-11"
     resource: "https://docs.probe.splx.ai/ai-asset-management/getting-started.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-12"
     resource: "https://docs.probe.splx.ai/ai-asset-management/mcp-servers.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-13"
     resource: "https://docs.probe.splx.ai/ai-asset-management/ai-workflows.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-14"
     resource: "https://docs.probe.splx.ai/ai-asset-management/models.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-15"
     resource: "https://docs.probe.splx.ai/ai-red-teaming/probe/compliance.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-16"
     resource: "https://docs.probe.splx.ai/ai-red-teaming/remediation/policy-generator/zscaler-ai-guard.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-17"
     resource: "https://docs.probe.splx.ai/platform-api/ci-cd-with-api.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-19"
     resource: "https://docs.probe.splx.ai/llms-full.txt"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-r18-01"
     resource: "https://www.zscaler.com/products-and-solutions/ai-guard-for-users"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-r18-02"
     resource: "https://www.zscaler.com/blogs/product-insights/zscaler-ai-protect-raises-the-bar-for-ai-security"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-r18-03"
     resource: "https://www.zscaler.com/press/zscaler-unveils-new-product-innovations-secure-agentic-ai"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-r18-04"
     resource: "https://compliance.zscaler.com/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zscaler-ai-security-r18-05"
     resource: "https://www.zscaler.com/press/zscaler-completes-second-information-security-registered-assessors-program-irap-assessment"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Zscaler AI Security (with SPLX) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -145,6 +177,14 @@ Every source the Zscaler AI Security (with SPLX) cells cite, with its tier from 
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c1-2](c1-2.md)
+
+### confirm-c8828cb86179
+
+- Title: Quoted by the confirm agents
+- URL: https://www.zscaler.com/blogs/product-insights/ai-endpoint-security-closes-zero-trust-gap
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-1](c1-1.md)
 
 ### zscaler-ai-security-01
 

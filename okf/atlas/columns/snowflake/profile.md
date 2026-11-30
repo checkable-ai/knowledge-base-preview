@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id snowflake"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Snowflake Cortex AI (Cortex Agents, Cortex Analyst, Cortex Search, AI functions and Snowflake CoWork, formerly Snowflake Intelligence), Cortex AI Gateway including the Tools feature built from the Natoma MCP platform acquired in 2026, the Snowflake-managed MCP server, and the Horizon governance, RBAC, network, access history and Trust Center controls that apply to them.
@@ -27,9 +29,9 @@ Column group: Data and AI platforms. Facts are agent-run. Cells listed as eligib
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 18 |
-| not-covered | 26 |
-| partial | 2 |
+| covered | 21 |
+| not-covered | 24 |
+| partial | 1 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -67,8 +69,8 @@ Column group: Data and AI platforms. Facts are agent-run. Cells listed as eligib
 | [Agent In-Session Memory](c2-4.md) | Runtime | covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | covered | verified | yes |
 | [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
-| [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
-| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | partial | verified | yes |
+| [Execution Containment & Kill Switch](c2-7.md) | Runtime | covered | verified | yes |
+| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | partial | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
@@ -78,7 +80,7 @@ Column group: Data and AI platforms. Facts are agent-run. Cells listed as eligib
 | [Infrastructure](c5-4.md) | Observability & Explainability | not-covered | verified | yes |
 | [Connectivity](c5-5.md) | Observability & Explainability | not-covered | verified | yes |
 | [Administrative Audit](c7-1.md) | Agentic MLSecOps | not-covered | verified | yes |
-| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | not-covered | verified | yes |
+| [SOC Telemetry](c7-2.md) | Agentic MLSecOps | covered | verified | yes |
 | [Model Assurance](c7-3.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [Runtime Assurance](c7-4.md) | Agentic MLSecOps | not-covered | verified | yes |
 | [First-Party Tool Assurance](c7-5.md) | Agentic MLSecOps | not-covered | verified | yes |

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id onepassword-unified-access"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 1Password's access platform for humans, AI agents and machines, covering Credential Broker, Privileged Access (Apono), SaaS Manager, Device Trust, Enterprise Password Manager and the developer AI integrations as documented in October 2026.

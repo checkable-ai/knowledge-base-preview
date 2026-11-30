@@ -15,89 +15,117 @@ sources:
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-IRAP-Australia"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-01"
     resource: "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-02"
     resource: "https://learn.microsoft.com/en-us/dynamics365/sales/configure-requirements-for-sqa-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-03"
     resource: "https://learn.microsoft.com/en-us/dynamics365/guidance/reference-architectures/sales-qualification-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-04"
     resource: "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-autonomous-case-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-05"
     resource: "https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/faq-rai-ai-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-06"
     resource: "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/copilot-mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-07"
     resource: "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/mcp/mcp-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-08"
     resource: "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-setup"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-09"
     resource: "https://learn.microsoft.com/en-us/power-platform/admin/manage-dataverse-auditing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-10"
     resource: "https://learn.microsoft.com/en-us/dynamics365/sales/import-export-agent-solutions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-11"
     resource: "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agents-apps"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-12"
     resource: "https://learn.microsoft.com/en-us/dynamics365/sales/dynamics-365-ai-hub"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-13"
     resource: "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-r18-01"
     resource: "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-r18-02"
     resource: "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/mcp/mcp-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-r18-03"
     resource: "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-autonomous-case-agents"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-r18-04"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-ccsl-irap-australia"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "microsoft-dynamics-365-agents-r18-05"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-australia-irap"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "microsoft-dynamics-365-agents-r18-06"
     resource: "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "microsoft-dynamics-365-agents-r18-07"
     resource: "https://learn.microsoft.com/en-us/azure/compliance/offerings/cloud-services-in-audit-scope"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "cth"
+  - "eu-ie"
+  - "in"
+  - "jp"
+  - "us-wa"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Microsoft Dynamics 365 agents cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

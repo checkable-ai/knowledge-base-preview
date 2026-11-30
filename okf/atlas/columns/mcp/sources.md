@@ -15,73 +15,91 @@ sources:
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/index.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-02"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/changelog.md"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "mcp-03"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-04"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-05"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-06"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-07"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/cancellation.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-08"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/basic/index.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-09"
     resource: "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-10"
     resource: "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/local-server-security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-11"
     resource: "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-12"
     resource: "https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-13"
     resource: "https://modelcontextprotocol.io/extensions/tasks/overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-14"
     resource: "https://modelcontextprotocol.io/registry/about.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-15"
     resource: "https://modelcontextprotocol.io/registry/moderation-policy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-16"
     resource: "https://modelcontextprotocol.io/registry/versioning.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "mcp-18"
     resource: "https://modelcontextprotocol.io/specification/2026-07-28/client/roots.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Model Context Protocol cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

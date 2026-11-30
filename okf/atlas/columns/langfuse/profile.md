@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id langfuse"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Langfuse is an open-source (MIT, except ee folders) LLM engineering platform for tracing, evaluation and prompt management, and this research covers Langfuse Cloud (Hobby, Core, Pro, Enterprise) and self-hosted OSS and Enterprise Edition.
@@ -27,9 +29,9 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 
 | Verdict | Cells |
 | --- | --- |
-| covered | 4 |
-| not-covered | 31 |
-| out-of-scope | 11 |
+| covered | 7 |
+| not-covered | 27 |
+| out-of-scope | 12 |
 
 | Verification state | Cells |
 | --- | --- |
@@ -47,7 +49,7 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 | Control | Category | Verdict | State | Agent-eligible |
 | --- | --- | --- | --- | --- |
 | [Agent ID](c4-1.md) | Identity | not-covered | verified | yes |
-| [Credential Brokerage](c4-2.md) | Identity | not-covered | verified | yes |
+| [Credential Brokerage](c4-2.md) | Identity | covered | verified | yes |
 | [Delegation (OBO)](c4-3.md) | Identity | not-covered | verified | yes |
 | [A2A](c4-4.md) | Identity | not-covered | verified | yes |
 | [Agent Local Scopes](c1-1.md) | Authorisation | not-covered | verified | yes |
@@ -59,9 +61,9 @@ Column group: Observability and evaluation. Facts are agent-run. Cells listed as
 | [Execution Environment](c2-3.md) | Runtime | out-of-scope | verified | yes |
 | [Agent In-Session Memory](c2-4.md) | Runtime | not-covered | verified | yes |
 | [Harness](c2-5.md) | Runtime | out-of-scope | verified | yes |
-| [Agent Persistent Memory](c2-6.md) | Runtime | not-covered | verified | yes |
-| [Execution Containment & Kill Switch](c2-7.md) | Runtime | not-covered | verified | yes |
-| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
+| [Agent Persistent Memory](c2-6.md) | Runtime | covered | verified | yes |
+| [Execution Containment & Kill Switch](c2-7.md) | Runtime | out-of-scope | verified | yes |
+| [Model Gateway](c3-1.md) | Mediation / Policy Enforcement | covered | verified | yes |
 | [Tool Gateway](c3-2.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [Data Gateway](c3-3.md) | Mediation / Policy Enforcement | not-covered | verified | yes |
 | [A2A Gateway](c3-4.md) | Mediation / Policy Enforcement | out-of-scope | verified | yes |

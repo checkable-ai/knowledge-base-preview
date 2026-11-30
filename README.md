@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/img/hero-dark.svg">
-    <img src="docs/img/hero-light.svg" width="100%" alt="Checkable AI knowledge base preview. Every AI vendor says its platform is secure. See what 139 of them document, control by control. 139 platforms, 46 controls, November 2026 edition.">
+    <img src="docs/img/hero-light.svg" width="100%" alt="Checkable AI knowledge base preview. Every AI vendor says its platform is secure. See what 141 of them document, control by control. 141 platforms, 46 controls, December 2026 edition.">
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platforms-139-2f6b3a" alt="platforms: 139">
+  <img src="https://img.shields.io/badge/platforms-141-2f6b3a" alt="platforms: 141">
   <img src="https://img.shields.io/badge/controls-46-2f6b3a" alt="controls: 46">
-  <img src="https://img.shields.io/badge/edition-November%202026-5f5753" alt="edition: November 2026">
+  <img src="https://img.shields.io/badge/edition-December%202026-5f5753" alt="edition: December 2026">
   <img src="https://img.shields.io/badge/format-Open%20Knowledge%20Format%20v0.2-5f5753" alt="format: Open Knowledge Format v0.2">
   <img src="https://img.shields.io/badge/licence-MIT-5f5753" alt="licence: MIT">
 </p>
@@ -21,11 +21,11 @@
 
 Your team wants to switch on an AI agent. The risk team asks three questions: who approves what it does, where the
 data goes and what gets logged. Every vendor answers "enterprise grade", in its own words, spread over dozens of
-pages. This repository puts 139 AI platforms and tools next to the same 46 security controls, with one plain page for
+pages. This repository puts 141 AI platforms and tools next to the same 46 security controls, with one plain page for
 each answer, drawn from the vendor's own documentation.
 
 > [!NOTE]
-> **Edition: November 2026.** We recheck a core set of platforms daily. Every other platform is checked on demand. Each answer shows the date it was last checked. The live [AI Stack Check](https://checkableai.com/stack-check/) shows that date on every answer. The full knowledge base is available by enquiry.
+> **Edition: December 2026, a snapshot taken on 1 December 2026.** The files here are frozen at that date, so the counts are as they stood that day. The knowledge base keeps growing, and a new edition follows each month. We recheck a core set of platforms daily. Every other platform is checked on demand. Each answer shows the date it was last checked. The live [AI Stack Check](https://checkableai.com/stack-check/) shows that date on every answer. The full knowledge base is available by enquiry.
 
 A verdict says what a vendor documents in public. It is not a test of your own tenant, licence or settings, so those
 are for you to confirm. Every record is drawn from public sources, in nearly all cases the vendor's own
@@ -38,16 +38,16 @@ documentation, and confirmed before it is published. Each record names the sourc
 
 ## Free to read, the full knowledge base by enquiry
 
-This repository is free to read, copy and build on. It covers 139 platforms, from model makers and coding agents to
+This repository is free to read, copy and build on. It covers 141 platforms, from model makers and coding agents to
 cloud, identity, security and governance tools, which is enough to see how every record is made and to compare the
 platforms you use. The full knowledge base is available by enquiry, and our team reviews your stack against it after a
 short assessment. **[Make an enquiry](https://checkableai.com/enquire/)** and tell us which AI tools you use.
 
 | | This edition | Full knowledge base, by enquiry |
 |---|---|---|
-| Platforms and tools | 139 | Every platform in this edition and many more |
-| Findings | 6,390 records, November 2026 edition | Findings for every platform researched so far, each with the evidence behind its answer |
-| Kept current | A snapshot, dated November 2026. Each record shows the date it was last checked | We recheck a core set of platforms daily. Every other platform is checked on demand. Each answer shows the date it was last checked. Every change is reviewed by our team. |
+| Platforms and tools | 141 | Every platform in this edition and many more |
+| Findings | 6,482 records, December 2026 edition | Findings for every platform researched so far, each with the evidence behind its answer |
+| Kept current | A frozen snapshot, taken on 1 December 2026. Each record shows the date it was last checked | We recheck a core set of platforms daily. Every other platform is checked on demand. Each answer shows the date it was last checked. Every change is reviewed by our team. |
 | Review | You read the records yourself | Our team reviews your stack against the whole base after a short assessment |
 
 > [!IMPORTANT]

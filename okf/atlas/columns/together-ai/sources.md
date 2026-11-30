@@ -15,101 +15,126 @@ sources:
     resource: "https://www.together.ai/blog/soc-2-compliance"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "together-ai-01"
     resource: "https://docs.together.ai/docs/privacy-and-security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-02"
     resource: "https://docs.together.ai/docs/zero-data-retention.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-03"
     resource: "https://docs.together.ai/docs/roles-permissions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-04"
     resource: "https://docs.together.ai/docs/api-keys-authentication.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-06"
     resource: "https://docs.together.ai/docs/sso.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-07"
     resource: "https://docs.together.ai/docs/together-code-sandbox.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-08"
     resource: "https://docs.together.ai/docs/billing-spend-controls.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-09"
     resource: "https://docs.together.ai/docs/billing-cost-analytics.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-10"
     resource: "https://docs.together.ai/docs/serverless/rate-limits.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-11"
     resource: "https://docs.together.ai/docs/dedicated-endpoints/overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-12"
     resource: "https://docs.together.ai/docs/deprecations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-13"
     resource: "https://docs.together.ai/docs/dedicated-endpoints/monitoring.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-14"
     resource: "https://docs.together.ai/docs/ai-evaluations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-15"
     resource: "https://docs.together.ai/reference/tci-sessions.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-16"
     resource: "https://docs.together.ai/reference/tci-execute.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-17"
     resource: "https://docs.together.ai/docs/dedicated-endpoints/custom-models.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-20"
     resource: "https://docs.together.ai/docs/inference/batch/overview.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-22"
     resource: "https://docs.together.ai/docs/dedicated-endpoints/rollouts.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-23"
     resource: "https://www.together.ai/blog/soc-2-compliance"
     locator: "registry entry"
     tier: 4
+    source_kind: "vendor-docs"
   - id: "together-ai-r18-01"
     resource: "https://docs.together.ai/docs/together-code-sandbox.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-r18-02"
     resource: "https://docs.together.ai/docs/api-keys-authentication.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "together-ai-r18-03"
     resource: "https://together.ai/blog/soc-2-compliance"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "together-ai-r18-04"
     resource: "https://docs.together.ai/docs/privacy-and-security.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Together AI cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

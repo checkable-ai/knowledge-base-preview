@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id mistral"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 French frontier model maker. This research covers La Plateforme API (Mistral AI Studio), Le Chat Enterprise (now Vibe Chat and Work), the Agents and Conversations API, Mistral Workflows and self-deployment of open-weight models.

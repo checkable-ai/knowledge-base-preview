@@ -15,169 +15,214 @@ sources:
     resource: "https://platform.claude.com/docs/en/manage-claude/admin-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-budgets"
     resource: "https://platform.claude.com/docs/en/managed-agents/budgets"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-code-mcp"
     resource: "https://code.claude.com/docs/en/mcp"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-code-perm"
     resource: "https://code.claude.com/docs/en/permissions"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-code-sandbox"
     resource: "https://code.claude.com/docs/en/sandboxing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-compliance"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-api"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-custom"
     resource: "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-custom-tools"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-data"
     resource: "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-env"
     resource: "https://platform.claude.com/docs/en/managed-agents/environments"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-evals"
     resource: "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-events"
     resource: "https://platform.claude.com/docs/en/managed-agents/events-and-streaming"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-gateway"
     resource: "https://code.claude.com/docs/en/llm-gateway"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-managed"
     resource: "https://platform.claude.com/docs/en/managed-agents/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-mcp"
     resource: "https://platform.claude.com/docs/en/managed-agents/mcp-connector"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-memory"
     resource: "https://platform.claude.com/docs/en/managed-agents/memory"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-models"
     resource: "https://platform.claude.com/docs/en/models/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-monitor"
     resource: "https://code.claude.com/docs/en/monitoring-usage"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-multi"
     resource: "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-permissions"
     resource: "https://platform.claude.com/docs/en/managed-agents/permission-policies"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-sdk"
     resource: "https://code.claude.com/docs/en/agent-sdk/overview"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-self"
     resource: "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-security"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-settings"
     resource: "https://code.claude.com/docs/en/managed-settings"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-vault"
     resource: "https://platform.claude.com/docs/en/managed-agents/vaults"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-versions"
     resource: "https://platform.claude.com/docs/en/managed-agents/agent-setup"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "an-wif"
     resource: "https://platform.claude.com/docs/en/manage-claude/workload-identity-federation"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "anthropic-r18-01"
     resource: "https://code.claude.com/docs/en/sandboxing"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "anthropic-r18-02"
     resource: "https://platform.claude.com/docs/en/managed-agents/environments.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "anthropic-r18-03"
     resource: "https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "anthropic-r18-04"
     resource: "https://platform.claude.com/docs/en/managed-agents/session-operations.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "anthropic-r18-05"
     resource: "https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained"
     locator: "registry entry"
     tier: 1
+    source_kind: "assurance"
   - id: "confirm-030c4de89b55"
     resource: "https://support.claude.com/en/articles/15927065-get-started-with-skill-and-plugin-scanning"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-64a70eaf031c"
     resource: "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-727e85091fbe"
     resource: "https://platform.claude.com/docs/en/managed-agents/secure-deployment"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-86972328a911"
     resource: "https://platform.claude.com/docs/en/manage-claude/data-residency"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-8fd92cde1455"
     resource: "https://code.claude.com/docs/en/claude-apps-gateway-config"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9332683246db"
     resource: "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-9567fdb5e497"
     resource: "https://code.claude.com/docs/en/self-hosted-environments-reference"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-bbee5602d1e6"
     resource: "https://platform.claude.com/docs/en/managed-agents/agent-setup"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-cac6fb3d4c3c"
     resource: "https://platform.claude.com/docs/en/managed-agents/permission-policies"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-dc0e6ba55835"
     resource: "https://code.claude.com/docs/en/desktop"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e98c27229211"
     resource: "https://platform.claude.com/docs/en/managed-agents/overview"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions:
+  - "eu-ie"
+  - "us-ca"
+  - "worldwide"
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Anthropic cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.

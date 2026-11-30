@@ -15,141 +15,181 @@ sources:
     resource: "https://aws.amazon.com/quick/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-04"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/sec-agentic-security.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-05"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/sec-data-protection.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-06"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/incident-response-logging-and-monitoring.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-07"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/sec-compliance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-08"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/custom-permissions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-09"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/custom-permissions-governance.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-10"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/hitl-task-center.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-11"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/mcp-integration.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-12"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/outbound-connections.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-13"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/guardrails.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-14"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/best-practices-security.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-15"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/system-tools-desktop.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-16"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/security-sandbox-apps.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-18"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/monitoring-cloudwatch-logs.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-19"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/user-lifecycle-data-handling.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-20"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/data-encryption.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-21"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/regions.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-22"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/admin-controls.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-27"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/security-scp-admin.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-28"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/working-with-agents.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-29"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/using-amazon-quick-automations.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-30"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/quick-action-auth.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-31"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/int-actions-types.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-32"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/manage-ip-vpc.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-33"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/customer-managed-keys.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-34"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/using-quick-chat.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-35"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/aws-agent-registry-integration.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-36"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/action-connector-apis-supported-types.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-37"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/extension-access.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "amazon-quick-suite-38"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/using-amazon-quick-automate.html"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "confirm-45bdfa6e2657"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/sec-agentic-security.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+  - id: "confirm-66f5baeabfb4"
+    resource: "https://docs.aws.amazon.com/quick/latest/userguide/system-tools.html"
+    locator: "registry entry"
+    tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-75b69dc1efbe"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/monitoring-cloudtrail.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-78dd8b298370"
     resource: "https://docs.aws.amazon.com/quick/latest/userguide/custom-agents.html"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Amazon Quick Suite (Amazon Quick) cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
@@ -409,6 +449,14 @@ Every source the Amazon Quick Suite (Amazon Quick) cells cite, with its tier fro
 - Source tier: not yet rated
 - Checked: not recorded
 - Cited by: [c2-5](c2-5.md)
+
+### confirm-66f5baeabfb4
+
+- Title: Quoted by the confirm agents
+- URL: https://docs.aws.amazon.com/quick/latest/userguide/system-tools.html
+- Source tier: not yet rated
+- Checked: not recorded
+- Cited by: [c1-1](c1-1.md), [c2-7](c2-7.md)
 
 ### confirm-75b69dc1efbe
 

@@ -14,9 +14,11 @@ sources:
   - id: "atlas-catalogue"
     resource: "data/catalog.json"
     locator: "platforms, id microsoft-sentinel"
+    source_kind: "kb-record"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Microsoft cloud SIEM and SOAR run from the Defender portal, and this research covers Sentinel SIEM, the Sentinel data lake and graph, and the Sentinel MCP server, with Defender XDR and Purview noted only where they feed Sentinel.

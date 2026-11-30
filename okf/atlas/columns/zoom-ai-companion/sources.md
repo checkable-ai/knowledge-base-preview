@@ -15,121 +15,151 @@ sources:
     resource: "https://www.zoom.com/en/blog/zoomtopia2026-ai-governance-zoom-workplace/?cms_guid=false"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-74c675837f2c"
     resource: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085380"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e2ae5de78c67"
     resource: "https://www.zoom.com/en/products/ai-assistant/features/agent-builder/?cms_guid=false"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "confirm-e43ff0e93e7a"
     resource: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085693"
     locator: "registry entry"
     tier: null
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-01"
     resource: "https://library.zoom.com/ai/ai-whitepaper/administrative-controls.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-02"
     resource: "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-03"
     resource: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-04"
     resource: "https://library.zoom.com/ai/ai-whitepaper/security-framework.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-05"
     resource: "https://library.zoom.com/ai/ai-whitepaper/zoommate.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-06"
     resource: "https://library.zoom.com/ai/ai-whitepaper/user-transparency-and-notice.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-09"
     resource: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0081887"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-10"
     resource: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0079498"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-11"
     resource: "https://developers.zoom.us/docs/mcp/delete-mcp-client/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-14"
     resource: "https://developers.zoom.us/changelog/meeting-sdk/requiring-authorization-for-meetings-joined-outside-of-an-apps-account/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-15"
     resource: "https://www.zoom.com/en/blog/unified-build-flow-zoom-app-marketplace/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-16"
     resource: "https://developers.zoom.us/docs/integrations/end-user-auth/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-17"
     resource: "https://library.zoom.com/zoom-workplace/artificial-intelligence/artificial-intelligence-bluepaper/security-and-compliance/zoom-ai-companion"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-18"
     resource: "https://news.zoom.com/zooms-newest-ai-innovations-help-make-analytics-more-accessible-and-customer-experience-more-impactful/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-19"
     resource: "https://library.zoom.com/ai/ai-whitepaper/zoom-ai-features.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-01"
     resource: "https://library.zoom.com/ai/ai-whitepaper/zoommate.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-02"
     resource: "https://library.zoom.com/ai/ai-whitepaper/administrative-controls.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-03"
     resource: "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0081887"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-04"
     resource: "https://www.zoom.com/en/trust/legal-compliance/irap/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-05"
     resource: "https://library.zoom.com/ai/ai-whitepaper/security-framework.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-06"
     resource: "https://www.zoom.com/en/blog/zoom-completes-irap-assessment/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-07"
     resource: "https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-08"
     resource: "https://news.zoom.com/zoom-google-a2a-protocol/"
     locator: "registry entry"
     tier: 2
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-09"
     resource: "https://library.zoom.com/ai/ai-whitepaper/apis.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
   - id: "zoom-ai-companion-r18-10"
     resource: "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy.md"
     locator: "registry entry"
     tier: 1
+    source_kind: "vendor-docs"
+jurisdictions: []
 generated:
   by: "process:offerings-atlas-ingest"
-  at: "2026-11-18T00:00:00+10:00"
+  at: "2026-12-01T00:00:00+10:00"
 ---
 
 Every source the Zoom AI Companion cells cite, with its tier from the knowledge base's source register. Tier 1 and 2 sources can verify a claim within their subject. Tier 3 can only hold it as provisional.
